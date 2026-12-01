@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Get directions and studio guide</title>
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.gd-btn{background:#10316B;color:#FFFFFF;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:12px 20px;border-radius:999px}
+.gd-btn:hover{opacity:.85}
+.gd-link{background:none;border:0;padding:0;font:inherit;font-size:14px;font-weight:700;color:#10316B;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.gd-ov{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:32px;box-sizing:border-box}
+.gd-box{position:relative;max-width:min(1100px,100%);max-height:100%}
+.gd-box img{display:block;max-width:100%;max-height:calc(100vh - 64px);object-fit:contain}
+.gd-x{position:absolute;top:-16px;right:-16px;width:44px;height:44px;border-radius:50%;border:0;background:#FFFFFF;color:#10316B;font-size:22px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+</style>
+</helmet>
+<div style="font-family: Figtree, system-ui, sans-serif; display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
+  <a class="gd-btn" href="https://maps.app.goo.gl/2CgusJWq53xSY6pz5?g_st=ic">Get directions</a>
+  <button type="button" class="gd-link" onClick="{{show}}">See the guide</button>
+  <sc-if value="{{open}}" hint-placeholder-val="{{false}}">
+    <div class="gd-ov" role="dialog" aria-modal="true" aria-label="How to find the studio" onClick="{{hide}}">
+      <div class="gd-box">
+        <img src="/assets/74a3cbc2653e4b47117dba97f048522c.jpg" alt="How to find the studio. Left: from the street, take the sidewalk on the right of the clan association building. Right: enter through the door at the bottom right of the grey building, below the Beacon sign in the top-floor window.">
+        <button type="button" class="gd-x" aria-label="Close the guide" onClick="{{hide}}">×</button>
+      </div>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":360,"height":60}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { open: false };
+  }
+  renderVals() {
+    return {
+      open: this.state.open,
+      show: () => this.setState({ open: true }),
+      hide: () => this.setState({ open: false })
+    };
+  }
+}
+</script>
+</body>
+</html>

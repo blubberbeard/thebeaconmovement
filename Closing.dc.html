@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Beacon Movement · Closing band</title>
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600&amp;family=Figtree:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}a:hover{opacity:.8}
+@media (max-width:860px){.stack{grid-template-columns:minmax(0,1fr) !important}.cell{border-right:0 !important;border-bottom:1px solid #10316B}}
+</style>
+</helmet>
+<section id="book" class="stack" style="font-family: Figtree, system-ui, sans-serif; color: #10316B; display: grid; grid-template-columns: 2fr 1fr; border-bottom: 1px solid #10316B">
+  <div class="cell" style="background: #0B409C; color: #FFFFFF; padding: 72px 48px; display: flex; flex-direction: column; gap: 24px; border-right: 1px solid #10316B">
+    <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 60px; line-height: 1.02; letter-spacing: -0.03em">The first step is the hardest. <span style="color: #FFE867">We'll spot you.</span></h2>
+    <p style="margin: 0; font-size: 17px; line-height: 1.6; max-width: 560px">Not sure where to start? Book a $27 group class, or send us a question and a coach will point you to the right one.</p>
+    <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 8px">
+      <a href="{{href}}" style="background: #FFE867; color: #10316B; text-decoration: none; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 15px 22px; border-radius: 999px">{{label}}</a>
+      <a href="https://wa.me/6580602612" style="border: 1.5px solid #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 14px 22px; border-radius: 999px">WhatsApp a question</a>
+    </div>
+  </div>
+  <div style="background: #F2F7FF; padding: 72px 40px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+    <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Find us</span>
+    <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.45">
+      <span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">11 Yan Kit Road, Level 3<br>Singapore 088263</span>
+      <span>5-minute walk from Tanjong Pagar MRT</span>
+      <span>Parking in front of the studio, at 20 Yan Kit Road, or at Pinnacle@Duxton</span>
+      <span>Showers available · 7am - 9pm</span>
+    </div>
+    <dc-import name="Directions" hint-size="320px,44px"></dc-import>
+  </div>
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"label":{"editor":"text","default":"Try your first class · $27"},"href":{"editor":"text","default":"/group-classes"},"$preview":{"width":1440,"height":480}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      label: this.props.label ?? 'Try your first class · $27',
+      href: this.props.href ?? '/group-classes'
+    };
+  }
+}
+</script>
+</body>
+</html>

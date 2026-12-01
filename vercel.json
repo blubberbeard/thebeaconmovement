@@ -1,0 +1,36 @@
+{
+  "rewrites": [
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/rehab",
+      "destination": "/rehab.html"
+    },
+    {
+      "source": "/prehab",
+      "destination": "/prehab.html"
+    },
+    {
+      "source": "/performance",
+      "destination": "/performance.html"
+    },
+    {
+      "source": "/group-classes",
+      "destination": "/group-classes.html"
+    },
+    {
+      "source": "/term-pack",
+      "destination": "/term-pack.html"
+    },
+    {
+      "source": "/personal-training",
+      "destination": "/personal-training.html"
+    },
+    {
+      "source": "/corporate-wellness",
+      "destination": "/corporate-wellness.html"
+    }
+  ]
+}

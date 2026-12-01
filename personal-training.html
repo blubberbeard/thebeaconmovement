@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/b1631abb896ba553b23785261a8856d5.jpg">
+<title>Personal training · The Beacon Movement</title>
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600&amp;family=Figtree:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:inherit}a:hover{opacity:.8}
+.xps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.xp{position:relative;display:block;height:520px;overflow:hidden;color:#FFFFFF;text-decoration:none}
+.xp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.xp::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.65) 100%)}
+.xp:hover{opacity:1}.xp:hover img{transform:scale(1.05)}
+.xp-tx{position:absolute;left:32px;right:32px;bottom:32px;height:220px;z-index:1;display:flex;flex-direction:column;justify-content:flex-start;gap:8px}
+.xp-k{font-family:Sora,sans-serif;font-weight:600;font-size:18px;line-height:1.3;color:#FFE867}
+.xp-h{font-family:Sora,sans-serif;font-weight:600;font-size:52px;line-height:1;letter-spacing:-.035em}
+.xp-b{font-size:16px;line-height:1.5;opacity:.9}
+.xp-l{margin-top:auto;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:underline;text-underline-offset:5px}
+@media (prefers-reduced-motion:reduce){.xp img{transition:none}}
+.fas{display:flex;gap:32px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 56px 20px 0;scrollbar-width:thin}
+.fa{flex:0 0 260px;scroll-snap-align:start;display:flex;flex-direction:column;gap:8px;text-decoration:none}
+.fa:hover{opacity:1}
+.fa-arch{display:block;width:100%;aspect-ratio:3/4;border-radius:999px 999px 0 0;overflow:hidden;margin-bottom:10px}
+.fa-arch img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.fa:hover .fa-arch img{transform:scale(1.05)}
+.fa-k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#0B409C}
+.fa-t{font-family:Sora,sans-serif;font-weight:600;font-size:22px;line-height:1.2;letter-spacing:-.02em}
+.fa-l{font-size:16px;line-height:1.5}
+.incl{list-style:none;margin:0;padding:0;max-width:620px}
+.incl li{display:flex;gap:12px;padding:12px 0;border-top:1px solid rgba(255,255,255,.25);font-size:17px;line-height:1.45}
+.incl li::before{content:"✓";flex:none;color:#FFE867;font-weight:700}
+.opt-r{display:flex;flex-direction:column;gap:6px;padding:18px 0;border-top:1px solid rgba(255,255,255,.3)}
+.opt-r b{font-family:Sora,sans-serif;font-weight:600;font-size:36px;letter-spacing:-.03em}
+.opt-r span{font-size:17px;line-height:1.5}
+@media (prefers-reduced-motion:reduce){.fa-arch img{transition:none}}
+@media (max-width:860px){
+  .xps{grid-template-columns:minmax(0,1fr)}
+  .hero-in{padding:40px 24px !important}
+  .hero-h{font-size:56px !important}
+  .tiles{grid-template-columns:minmax(0,1fr) !important}
+  .stack,.g2,.g3{grid-template-columns:minmax(0,1fr) !important}
+  .cell{border-right:0 !important;border-bottom:1px solid #10316B}
+  .hero-h{font-size:44px !important}
+}
+.tiles{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:48px;margin:0 -48px;padding:36px 48px 56px;align-items:flex-start;scrollbar-width:thin}
+.tl{flex:none;position:relative;box-sizing:border-box;width:420px;height:420px;border-radius:28px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;color:#10316B;text-decoration:none;scroll-snap-align:start;transform:translateY(var(--y,0px)) rotate(var(--r,0deg));transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
+.tl:hover{opacity:1;transform:translateY(calc(var(--y,0px) - 8px)) rotate(0);box-shadow:0 20px 44px rgba(16,49,107,.18)}
+.tl .top{display:flex;justify-content:space-between;align-items:flex-start}
+.tl .who{display:flex;align-items:center;gap:14px}
+.tl .av{width:64px;height:64px;border-radius:50%;background:#FFFFFF;border:1.5px dashed #10316B;display:flex;align-items:center;justify-content:center;font-family:Sora,sans-serif;font-weight:600;font-size:24px;overflow:hidden;box-sizing:border-box}
+.tl .av img{width:100%;height:100%;object-fit:cover;display:block}
+.tl .nm{display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:700}
+.tl .tg{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#FFFFFF}
+.tl .go{width:44px;height:44px;border-radius:50%;background:#10316B;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:18px}
+.tl h3{margin:0 0 14px;font-family:Sora,sans-serif;font-weight:600;font-size:30px;line-height:1.15;letter-spacing:-.025em}
+.tl blockquote{margin:0;font-size:18px;line-height:1.5}
+.tl.b1{background:#DCE7FB}.tl.b2{background:#BFD3F6}.tl.gr{background:#E9EBEF}
+.tl.reel{width:260px;height:420px;padding:0;overflow:hidden;color:#FFFFFF;background:#10316B}
+.tl.reel>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tl.reel::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 48%,rgba(0,0,0,.72) 100%);z-index:1}
+.tl.reel>*:not(img){position:relative;z-index:2}
+.rl-top{display:flex;justify-content:space-between;align-items:center;padding:20px 20px 0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.rl-play{position:absolute !important;left:50%;top:46%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(255,255,255,.92);color:#10316B;display:flex;align-items:center;justify-content:center}
+.rl-bot{padding:0 22px 24px;display:flex;flex-direction:column;gap:10px}
+.rl-bot h3{margin:0;color:#FFFFFF;font-size:22px;line-height:1.2}
+.rl-who{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700}
+.rl-who .av{width:36px;height:36px;font-size:14px;background:#FFE867;border:0;color:#10316B}
+.pbw{position:relative;overflow:hidden;color:#FFFFFF;padding:112px 56px}
+.pbw .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(.95)}
+.pbw .shade{position:absolute;inset:0;background:rgba(18,20,24,.58)}
+.pbw .in{position:relative}
+.glass{padding:40px 36px;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.1);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+/* ===== mobile (phones) ===== */
+@media (max-width:600px){
+  img{max-width:100%}
+  section[style*="height: 760px"]{height:620px !important}
+  section[style*="height: 760px"]>div[aria-hidden="true"]{background:linear-gradient(180deg,rgba(0,0,0,.42) 0%,rgba(0,0,0,.1) 28%,rgba(0,0,0,.1) 42%,rgba(0,0,0,.48) 66%,rgba(0,0,0,.68) 100%) !important}
+  .hero-in{padding:28px 20px 32px !important}
+  .hero-in>div[style*="align-self: flex-end"]{align-self:stretch !important;max-width:none !important}
+  .hero-h,[style*="font-size: 112px"]{font-size:46px !important}
+  [style*="font-size: 72px"]{font-size:46px !important}
+  [style*="font-size: 64px"],[style*="font-size: 60px"],[style*="font-size: 56px"]{font-size:34px !important}
+  [style*="font-size: 52px"]{font-size:31px !important}
+  [style*="font-size: 48px"],[style*="font-size: 44px"],[style*="font-size: 40px"]{font-size:28px !important}
+  [style*="font-size: 36px"],[style*="font-size: 34px"],[style*="font-size: 32px"],[style*="font-size: 30px"]{font-size:25px !important}
+  [style*="font-size: 28px"],[style*="font-size: 26px"]{font-size:22px !important}
+  [style*="font-size: 15px"],[style*="font-size: 16px"],[style*="font-size: 17px"],[style*="font-size: 18px"],[style*="font-size: 19px"]{font-size:16px !important}
+  [style*="grid-template-columns"]:not(.tt-grid):not(.keep-grid){grid-template-columns:minmax(0,1fr) !important}
+  [style*="border-right: 1px solid #10316B"]{border-right:0 !important}
+  [style*="border-left: 1px solid #10316B"]{border-left:0 !important}
+  section[style*="padding:"],section[style*="padding: "]{padding-left:20px !important;padding-right:20px !important;padding-top:52px !important;padding-bottom:52px !important}
+  div[style*="padding: 72px"],div[style*="padding: 80px"],div[style*="padding: 88px"],div[style*="padding: 64px"],div[style*="padding: 56px"],div[style*="padding: 48px"],div[style*="padding: 40px 36px"]{padding:36px 20px !important}
+  [style*="gap: 48px"],[style*="gap: 56px"],[style*="gap: 64px"]{gap:28px !important}
+  [style*="max-width: 440px"]{max-width:none !important}
+  .cell{border-bottom:1px solid #10316B}
+  ol.tiles li{padding:22px 20px !important;min-height:0 !important}
+  .step img{order:-1;min-height:260px !important;height:260px !important}
+  .tiles{margin:0 -20px !important;padding:24px 20px 40px !important;gap:16px !important;scroll-padding-left:20px !important}
+  .tl{width:300px !important;height:auto !important;min-height:340px;padding:22px !important}
+  .tl.reel{width:220px !important;height:340px !important;min-height:0;padding:0 !important}
+  .tl h3{font-size:22px !important}
+  .tl blockquote,.tl .qt{font-size:16px !important}
+  .tl .av{width:52px;height:52px;font-size:20px}
+  .carousel{padding-right:20px !important;gap:24px !important}
+  .cc{flex-basis:240px !important}
+  .cc-th{height:210px !important}
+  p[style*="width: "]{width:auto !important;height:auto !important}
+  ol.tiles li span[aria-hidden="true"]{font-size:46px !important}
+  ol.tiles li:first-child{border-top:0 !important}
+  .stack>.cell[style*="padding: 72px 56px 56px"]{padding:36px 20px 24px !important;gap:24px !important}
+  .stack>.cell[style*="padding: 72px 56px 56px"]>img{height:220px !important}
+  .jumps{grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:10px !important;padding:24px 16px !important}
+  .jump{max-width:none !important}
+  .jump span{font-size:16px !important;text-underline-offset:4px !important}
+  .pbw{padding:52px 20px !important}
+  .pbw .in{gap:24px !important}
+  .glass{padding:26px 20px !important}
+  .xps{grid-template-columns:minmax(0,1fr) !important}
+  .xp{height:300px !important}
+  .xp-tx{left:20px !important;right:20px !important;bottom:20px !important;height:auto !important}
+  .xp-h{font-size:34px !important}
+  .xp-k{font-size:16px !important}
+  .xp-b{font-size:15px !important}
+  #programmes{padding:48px 0 44px 20px !important}
+  .fas{gap:16px !important;padding-right:20px !important}
+  .fa{flex-basis:200px !important}
+  .fa-t{font-size:19px !important}
+  #first [style*="font-size: 120px"]{font-size:84px !important}
+  .opt-r b{font-size:28px !important}
+  .incl li{font-size:16px !important}
+}
+</style>
+</helmet>
+
+<div style="font-family: Figtree, system-ui, sans-serif; color: #10316B; background: #FFFFFF">
+
+  <dc-import name="SiteHeader" active="membership" hint-size="100%,66px"></dc-import>
+
+  <!-- HERO -->
+  <section style="position: relative; overflow: hidden; height: 760px; color: #FFFFFF; border-bottom: 1px solid #10316B">
+    <img src="/assets/76b31ce52549187adc83d3868fe8c601.jpg" alt="A coach spotting a student one-on-one on the reformer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 65% 50%">
+    <div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 70% 60% at 0% 0%, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 100%), radial-gradient(ellipse 50% 55% at 100% 100%, rgba(0,0,0,.6) 0%, rgba(0,0,0,0) 100%)"></div>
+    <div class="hero-in" style="position: relative; height: 100%; box-sizing: border-box; padding: 72px 72px 64px; display: flex; flex-direction: column; justify-content: space-between">
+      <div style="display: flex; flex-direction: column; gap: 24px">
+        <h1 class="hero-h" style="margin: 0; max-width: 980px; font-family: Sora, sans-serif; font-weight: 600; font-size: 112px; line-height: .98; letter-spacing: -0.045em">Built entirely around you.</h1>
+      </div>
+      <div style="align-self: flex-end; max-width: 440px; display: flex; flex-direction: column; align-items: flex-start; gap: 18px">
+        <p style="margin: 0; font-size: 17px; line-height: 1.6">A one-on-one assessment finds the root cause of your pain, or the gap holding you back. Then we build a programme for your body, your pace and your goals.</p>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeKM3qCkqwNZnWBYL75meTKcmIjwcEHrU_jXVPcSMaJ2EGmvA/viewform" style="background: #FFE867; color: #10316B; text-decoration: none; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 15px 26px; border-radius: 999px">Book your $97 trial</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY PT -->
+  <section class="stack" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: #F2F7FF; border-bottom: 1px solid #10316B">
+    <div class="cell" style="display: flex; flex-direction: column; justify-content: space-between; gap: 48px; padding: 72px 56px 56px; border-right: 1px solid #10316B">
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Why personal training</span>
+        <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 48px; line-height: 1.1; letter-spacing: -0.03em; max-width: 600px">One coach. One plan focused on your needs.</h2>
+      </div>
+      <img src="/assets/f6c8ddcf69cd40e9aa692ea570158cb8.jpg" alt="A coach guiding a student on the reformer" style="display: block; width: 100%; height: 300px; object-fit: cover">
+    </div>
+    <ol class="tiles" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr))">
+        <li style="display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 300px; padding: 36px 36px 32px;"><span aria-hidden="true" style="font-family: Sora, sans-serif; font-weight: 600; font-size: 72px; line-height: .8; letter-spacing: -0.04em">1</span><span style="display: flex; flex-direction: column; gap: 10px"><b style="font-family: Sora, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2; letter-spacing: -0.02em">Faster results, less guesswork</b><span style="font-size: 16px; line-height: 1.55">Private coaching cuts the fluff and goes straight to what works for you. You get better, faster.</span></span></li>
+        <li style="display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 300px; padding: 36px 36px 32px; border-left: 1px solid #10316B;"><span aria-hidden="true" style="font-family: Sora, sans-serif; font-weight: 600; font-size: 72px; line-height: .8; letter-spacing: -0.04em">2</span><span style="display: flex; flex-direction: column; gap: 10px"><b style="font-family: Sora, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2; letter-spacing: -0.02em">Assess, don't guess</b><span style="font-size: 16px; line-height: 1.55">We test movement quality, strength and stability, so we know exactly what your body needs.</span></span></li>
+        <li style="display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 300px; padding: 36px 36px 32px; border-top: 1px solid #10316B;"><span aria-hidden="true" style="font-family: Sora, sans-serif; font-weight: 600; font-size: 72px; line-height: .8; letter-spacing: -0.04em">3</span><span style="display: flex; flex-direction: column; gap: 10px"><b style="font-family: Sora, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2; letter-spacing: -0.02em">Long-term health over quick fixes</b><span style="font-size: 16px; line-height: 1.55">This isn't a bootcamp. It's a long game: smarter training for a body that's built to last.</span></span></li>
+        <li style="display: flex; flex-direction: column; justify-content: space-between; gap: 28px; min-height: 300px; padding: 36px 36px 32px; border-left: 1px solid #10316B; border-top: 1px solid #10316B;"><span aria-hidden="true" style="font-family: Sora, sans-serif; font-weight: 600; font-size: 72px; line-height: .8; letter-spacing: -0.04em">4</span><span style="display: flex; flex-direction: column; gap: 10px"><b style="font-family: Sora, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2; letter-spacing: -0.02em">Confidence in every movement</b><span style="font-size: 16px; line-height: 1.55">We teach you the why behind the work, so you move with intent, not insecurity.</span></span></li>
+    </ol>
+  </section>
+
+  <!-- EXPERTISE -->
+  <section style="padding: 88px 56px 96px; border-bottom: 1px solid #10316B">
+    <div style="display: flex; flex-direction: column; gap: 14px; margin-bottom: 40px">
+      <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">What we train</span>
+      <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 52px; line-height: 1.05; letter-spacing: -0.03em">Three ways we work with you</h2>
+    </div>
+    <div class="xps">
+      <a class="xp" href="/rehab"><img src="/assets/fc246499d1c145cb0f76111d1e4468b6.jpg" alt="A coach adjusting a student's position"><span class="xp-tx"><span class="xp-h">Rehab</span><span class="xp-k">Get back into action.</span><span class="xp-b">For injuries, surgery and pain that won't settle.</span><span class="xp-l">Explore Rehab →</span></span></a>
+      <a class="xp" href="/prehab"><img src="/assets/5da2cfba264cfa16815fc09232896902.jpg" alt="Reformer springs, close up"><span class="xp-tx"><span class="xp-h">Prehab</span><span class="xp-k">Get stronger for life.</span><span class="xp-b">For strength, balance and control that keep injuries away.</span><span class="xp-l">Explore Prehab →</span></span></a>
+      <a class="xp" href="/performance"><img src="/assets/5844b806f79598f52eef6423f7fb8a9e.jpg" alt="Two students holding an L-sit on gymnastics rings"><span class="xp-tx"><span class="xp-h">Performance</span><span class="xp-k">Get new skills unlocked.</span><span class="xp-b">For handstands, flips, rings and your sport.</span><span class="xp-l">Explore Performance →</span></span></a>
+    </div>
+  </section>
+
+  <!-- SPECIALIST PROGRAMMES -->
+  <section id="programmes" style="background: #F2F7FF; padding: 88px 0 80px 56px; border-bottom: 1px solid #10316B">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; padding-right: 56px; margin-bottom: 40px">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Specialised focus areas</span>
+        <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 52px; line-height: 1.05; letter-spacing: -0.03em">Train for what matters to you</h2>
+      </div>
+      <span aria-hidden="true" style="display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Scroll for more <span style="width: 44px; height: 44px; border-radius: 50%; background: #FFE867; display: flex; align-items: center; justify-content: center; font-size: 18px">→</span></span>
+    </div>
+    <div class="fas" tabindex="0" aria-label="Focus areas">
+      <div class="fa"><span class="fa-arch"><img src="/assets/fb4c9e16331bb53bbd7325559f79a093.jpg" alt="A student working on the wunda chair"></span><span class="fa-k">Prehab</span><span class="fa-t">Bone density</span><span class="fa-l">Weighted strength and low-impact jumps to rebuild bone.</span></div>
+      <div class="fa"><span class="fa-arch"><img src="/assets/06906a30bc09c56ca2761473d9a90e37.jpg" alt="A student extending one leg on the chair"></span><span class="fa-k">Prehab</span><span class="fa-t">Women's wellness</span><span class="fa-l">Prenatal, postnatal, ab separation and pelvic floor care.</span></div>
+      <div class="fa"><span class="fa-arch"><img src="/assets/6dadc8a35bb3d2519501d336691e3dcd.jpg" alt="A coach steadying a student's lower back on the spine corrector"></span><span class="fa-k">Prehab</span><span class="fa-t">Scoliosis</span><span class="fa-l">Exercises tailored to your curve, to ease the aches.</span></div>
+      <div class="fa"><span class="fa-arch"><img src="/assets/c4007b8ea533904cd727f76a95374f5d.jpg" alt="A relaxed mat class in the studio"></span><span class="fa-k">Prehab</span><span class="fa-t">Hypermobility</span><span class="fa-l">Strength and control for joints that feel unstable.</span></div>
+      <div class="fa"><span class="fa-arch"><img src="/assets/234321b656771e6adfa9b3680ab458e1.jpg" alt="A group class extending their legs on the reformers"></span><span class="fa-k">Performance</span><span class="fa-t">Strength and conditioning</span><span class="fa-l">Deep strength for dynamic training and any sport.</span></div>
+      <div class="fa"><span class="fa-arch"><img src="/assets/f6c8ddcf69cd40e9aa692ea570158cb8.jpg" alt="A coach guiding a student on the reformer"></span><span class="fa-k">Performance</span><span class="fa-t">Handstands and calisthenics</span><span class="fa-l">Get upside down safely, from wall to freestanding.</span></div>
+      <div class="fa"><span class="fa-arch"><img src="/assets/4add03aff8a0a68087549c15513e2c1f.jpg" alt="The team celebrating together in the studio"></span><span class="fa-k">Performance</span><span class="fa-t">Tumbling and flips</span><span class="fa-l">Cartwheels to handsprings, with control, not luck.</span></div>
+      <div class="fa"><span class="fa-arch"><img src="/assets/31c3163c92f5c53e34413d3ba7465615.jpg" alt="Three students on reformers lifting one leg high in a bridge"></span><span class="fa-k">Performance</span><span class="fa-t">Mobility</span><span class="fa-l">Active flexibility for bigger, easier ranges of motion.</span></div>
+    </div>
+  </section>
+
+  <!-- FIRST SESSION + AFTER -->
+  <section id="first" class="pbw" style="border-bottom: 1px solid #10316B">
+    <img class="bg" src="/assets/76b31ce52549187adc83d3868fe8c601.jpg" alt="">
+    <div class="shade" aria-hidden="true"></div>
+    <div class="in stack" style="display: grid; grid-template-columns: 3fr 2fr; gap: 56px; align-items: center">
+    <div style="display: flex; flex-direction: column; gap: 22px">
+      <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #FFE867">Start here · Your first session</span>
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 120px; line-height: .9; letter-spacing: -0.05em; color: #FFE867">$97</span></div>
+        <span style="font-size: 14px; opacity: .8">(+$20 for founder coaches)</span>
+      </div>
+      
+      <ul class="incl"><li>A full movement assessment and goal-setting</li><li>Your first rehab, prehab or performance programme</li><li>Stability, mobility and strength work built for your body</li><li>Coaching on how to progress safely from here</li></ul>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSeKM3qCkqwNZnWBYL75meTKcmIjwcEHrU_jXVPcSMaJ2EGmvA/viewform" style="align-self: flex-start; margin-top: 6px; background: #FFE867; color: #10316B; text-decoration: none; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 15px 26px; border-radius: 999px">Book your $97 trial</a>
+    </div>
+    <div class="glass" style="display: flex; flex-direction: column; gap: 22px">
+      <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Other PT options</span>
+      <h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 30px; line-height: 1.15; letter-spacing: -0.02em">If this is more your flow:</h3>
+      <div class="opt-r"><b>From $117</b><span>Duet class for two (trial class)</span></div>
+      <div class="opt-r"><b>$730</b><span>Bundle Pack: 3 sessions + 10 group classes</span></div>
+      <div class="opt-r" style="border-bottom: 0"><b style="font-size: 22px">Other PT packs</b><span>Reach out to us directly for more info. <a href="https://wa.me/6580602612">WhatsApp us →</a></span></div>
+    </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section style="position: relative; overflow: hidden; background: #FFFFFF; padding: 88px 48px 40px; border-bottom: 1px solid #10316B">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Stories</span>
+        <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 52px; line-height: 1.05; letter-spacing: -0.03em">One-on-one, in their words</h2>
+      </div>
+      <div style="display: flex; align-items: center; gap: 28px"><a href="/about#stories" style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Read more stories →</a><span aria-hidden="true" style="display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Scroll for more <span style="width: 44px; height: 44px; border-radius: 50%; background: #FFE867; display: flex; align-items: center; justify-content: center; font-size: 18px">→</span></span></div>
+    </div>
+    <div class="tiles" tabindex="0" aria-label="Client stories">
+      <article class="tl b1" style="--r:-1.5deg; --y:0px">
+        <span class="top"><span class="who"><span class="av" aria-hidden="true">W</span><span class="nm">Woon Beng<span class="tg">Basketball</span></span></span></span>
+        <span><h3>Knee pain, well-managed.</h3><blockquote>"My knee pain is now very well-managed."</blockquote></span>
+      </article>
+      <a class="tl reel" href="#reel" aria-label="Watch the case study reel" style="--r:1.5deg; --y:44px">
+        <img src="/assets/5844b806f79598f52eef6423f7fb8a9e.jpg" alt="Placeholder cover for a client case study reel">
+        <span class="rl-top"><span>Case study</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><path d="M3 9h18M9 3l3 6M15 3l3 6"></path><path d="M10.5 12.5v5l4-2.5z" fill="#FFFFFF"></path></svg></span>
+        <span class="rl-play" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+        <span class="rl-bot"><h3>Zero gymnastics to muscle-ups in under a year.</h3><span class="rl-who"><span class="av" aria-hidden="true">M</span>Melvyn · Performance</span></span>
+      </a>
+      <article class="tl gr" style="--r:1deg; --y:10px">
+        <span class="top"><span class="who"><span class="av" aria-hidden="true">E</span><span class="nm">Ezra<span class="tg">1:1 with Jay</span></span></span></span>
+        <span><h3>Four years in, still progressing.</h3><blockquote>Significant progress in strength and mobility.</blockquote></span>
+      </article>
+      <article class="tl b2" style="--r:-1deg; --y:56px">
+        <span class="top"><span class="who"><span class="av" aria-hidden="true">C</span><span class="nm">Charmain<span class="tg">1:1 with Jasmine</span></span></span></span>
+        <span><h3>Every lesson tailored to you.</h3><blockquote>Built around your goals and particular needs.</blockquote></span>
+      </article>
+    </div>
+  </section>
+
+  <div id="book"></div>
+  <dc-import name="SiteFooter" hint-size="100%,240px"></dc-import>
+
+  <dc-import name="WhatsAppFab" hint-size="150px,56px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

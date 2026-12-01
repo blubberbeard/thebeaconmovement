@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/b1631abb896ba553b23785261a8856d5.jpg">
+<title>Group classes · The Beacon Movement</title>
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600&amp;family=Figtree:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:inherit}a:hover{opacity:.85}
+.eyebrow{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.h2{margin:0;font-family:Sora,sans-serif;font-weight:600;font-size:52px;line-height:1.05;letter-spacing:-.03em}
+.btn-y{display:inline-block;background:#FFE867;color:#10316B;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:15px 26px;border-radius:999px}
+.btn-o{display:inline-block;border:1.5px solid currentColor;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:14px 26px;border-radius:999px}
+
+/* ticker */
+.ticker{overflow:hidden;border-bottom:1px solid #10316B;white-space:nowrap;font-size:14px;padding:14px 0}
+.ticker .track{display:inline-block;animation:tick 40s linear infinite}
+.ticker span{margin:0 14px}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* jump cards */
+.jumps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;padding:64px 72px 72px;background:#FFFFFF;border-bottom:1px solid #10316B}
+.jumps>div{display:flex;justify-content:center}
+.jump{position:relative;display:block;width:100%;max-width:380px;aspect-ratio:3/4;border-radius:999px 999px 0 0;overflow:hidden;text-decoration:none;color:#FFFFFF}
+.jump img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.jump::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.28);transition:background .4s}
+.jump span{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);z-index:1;text-align:center;font-family:Sora,sans-serif;font-weight:600;font-size:26px;letter-spacing:-.02em;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1.5px}
+.jump:hover{opacity:1}
+.jump:hover::after{background:rgba(0,0,0,.4)}
+.jump:hover img{transform:scale(1.05)}
+
+/* classes */
+.classes{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);background:#F2F7FF;border-bottom:1px solid #10316B}
+.classes .pic{padding:72px 0 72px 64px}
+.classes .pic img{position:sticky;top:48px;display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.classes .list{padding:72px 64px 80px;display:flex;flex-direction:column;gap:20px}
+.grp{margin-top:22px;display:flex;justify-content:space-between;align-items:baseline;padding-bottom:10px;border-bottom:1.5px solid #10316B}
+.grp b{font-family:Sora,sans-serif;font-weight:600;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.grp span{font-size:13px}
+.cl{border-bottom:1px solid rgba(16,49,107,.3)}
+.cl summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;padding:18px 0}
+.cl summary::-webkit-details-marker{display:none}
+.cl .nm{flex:1;font-family:Sora,sans-serif;font-weight:600;font-size:21px;letter-spacing:-.01em}
+.cl .lv{font-size:12px;font-weight:500;padding:4px 10px;border-radius:999px;border:1px solid rgba(16,49,107,.35)}
+.cl .chev{width:10px;height:10px;border-right:1.5px solid #10316B;border-bottom:1.5px solid #10316B;transform:rotate(45deg) translateY(-3px);transition:transform .25s}
+.cl[open] .chev{transform:rotate(-135deg) translateY(-3px)}
+.cl .body{padding:0 0 22px;font-size:16px;line-height:1.6;max-width:600px}
+.cl .body p{margin:0 0 10px}
+.cl .ln{font-weight:700}
+.cl ul{margin:0 0 10px;padding-left:18px}
+.cl li{margin:4px 0}
+.cl .who{color:#0B409C}
+
+/* pricing */
+.pricing{position:relative;overflow:hidden;color:#FFFFFF;padding:112px 56px 72px;border-bottom:1px solid #10316B}
+.pricing .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(.95)}
+.pricing .shade{position:absolute;inset:0;background:rgba(18,20,24,.55)}
+.pricing .in{position:relative;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.packs{display:grid;grid-template-columns:repeat(3,minmax(0,280px));gap:24px;margin-top:36px}
+.pack{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;padding:40px 28px 32px;border:1px solid rgba(255,255,255,.55);border-radius:0;background:rgba(255,255,255,.08);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.pack.hi{background:rgba(255,255,255,.16);border-color:#FFE867}
+.best{position:absolute;top:-13px;background:#FFE867;color:#10316B;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.pn{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.pp{font-family:Sora,sans-serif;font-weight:600;font-size:64px;line-height:1;letter-spacing:-.04em;margin-top:6px}
+.per{font-size:16px;opacity:.85}
+.pd{font-size:15px;line-height:1.5;opacity:.85;max-width:200px;margin:6px 0 10px}
+.pbtn{margin-top:auto;background:#FFE867;color:#10316B;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:13px 24px;border-radius:999px}
+.trial{margin-top:40px;font-size:17px}
+.trial a{font-weight:700;text-underline-offset:4px}
+
+/* book */
+.book{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid #10316B}
+.opt{padding:72px 56px;display:flex;flex-direction:column;gap:18px}
+.opt+.opt{border-left:1px solid #10316B}
+.opt h3{margin:0;font-family:Sora,sans-serif;font-weight:600;font-size:34px;line-height:1.1;letter-spacing:-.03em}
+.opt p{margin:0;font-size:17px;line-height:1.6;max-width:520px}
+.opt ul{list-style:none;margin:0;padding:0;max-width:520px}
+.opt li{display:flex;gap:12px;padding:12px 0;border-top:1px solid rgba(16,49,107,.2);font-size:16px;line-height:1.45}
+.opt li::before{content:"";flex:none;width:8px;height:8px;margin-top:7px;border-radius:50%;background:#0B409C}
+.new{align-self:flex-start;background:#FFE867;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.chat{margin-top:8px;max-width:400px;display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:24px;background:#E9EFE6}
+.bub{max-width:85%;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.45;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.bub.in{align-self:flex-start;background:#FFFFFF;border-top-left-radius:4px}
+.bub.out{align-self:flex-end;background:#D9FDD3;border-top-right-radius:4px}
+.bub small{display:block;margin-top:4px;font-size:11px;opacity:.55;text-align:right}
+.bk{display:grid;grid-template-columns:6fr 5fr;align-items:center;gap:64px;padding:96px 56px 88px;max-width:1328px;margin:0 auto}
+.bk-tx{display:flex;flex-direction:column;gap:18px}
+.bk-tx p{margin:0;font-size:18px;line-height:1.6;max-width:560px}
+.bk-l{list-style:none;margin:0;padding:0;max-width:560px}
+.bk-l li{display:flex;gap:12px;padding:12px 0;border-top:1px solid rgba(16,49,107,.2);font-size:16px;line-height:1.45}
+.bk-l li::before{content:"";flex:none;width:8px;height:8px;margin-top:7px;border-radius:50%;background:#0B409C}
+.bk-chat{background:#F2F7FF;padding:48px;display:flex;justify-content:center}
+.bk-chat .chat{margin:0;max-width:420px;width:100%}
+.bk-web{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:22px;padding:26px 28px;background:#DCE7FB;max-width:560px;box-sizing:border-box}
+.bk-web b{display:block;font-family:Sora,sans-serif;font-weight:600;font-size:22px;letter-spacing:-.02em;margin-bottom:6px}
+.bk-web span{font-size:15px;line-height:1.5;flex:1 1 260px}
+@media (max-width:860px){
+  .bk{grid-template-columns:minmax(0,1fr);gap:40px;padding:56px 24px}
+  .jump{max-width:320px !important}
+  .jumps,.classes{grid-template-columns:minmax(0,1fr)}
+  .opt+.opt{border-left:0;border-top:1px solid #10316B}
+  .classes .pic{padding:72px 0 72px 64px}
+  .classes .pic img{position:static;height:360px}
+  .classes .list,.opt{padding:48px 24px}
+  .packs{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){.ticker .track{animation:none}.jump img{transition:none}}
+/* timetable */
+.tt-wrap{display:grid;grid-template-columns:260px minmax(0,1fr);gap:48px;align-items:start}
+.tt-f{position:sticky;top:24px;display:flex;flex-direction:column;gap:24px}
+.fg{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.fg legend{padding:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.fx{display:flex;align-items:center;gap:12px;font-size:17px;cursor:pointer;min-height:32px}
+.fx input{position:absolute;opacity:0;width:1px;height:1px}
+.fx .bx{flex:none;width:20px;height:20px;border:1.5px solid #10316B;background:#FFFFFF;display:flex;align-items:center;justify-content:center}
+.fx input:checked+.bx{background:#10316B}
+.fx input:checked+.bx::after{content:"";width:9px;height:5px;border-left:2px solid #FFE867;border-bottom:2px solid #FFE867;transform:rotate(-45deg) translate(1px,-1px)}
+.fx input:focus-visible+.bx{outline:2px solid #0B409C;outline-offset:2px}
+.tt-clear{align-self:flex-start;background:none;border:0;padding:0;font:inherit;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px;color:#10316B;cursor:pointer}
+.tt-grid{display:grid;grid-template-columns:64px repeat(7,minmax(0,1fr));column-gap:8px;border-top:2px solid #10316B}
+.tt-d{padding:14px 0;text-align:center;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border-bottom:2px solid #10316B}
+.tt-t{display:flex;flex-direction:column;gap:2px;padding:12px 0;border-bottom:1px solid rgba(16,49,107,.15)}
+.tt-t b{font-family:Sora,sans-serif;font-weight:600;font-size:18px;letter-spacing:-.01em}
+.tt-t span{font-size:11px;letter-spacing:.12em;opacity:.6}
+.tt-cell{display:flex;flex-direction:column;gap:6px;padding:10px 0;border-bottom:1px solid rgba(16,49,107,.15);min-height:40px}
+.tt-c{display:flex;flex-direction:column;justify-content:center;gap:6px;min-height:76px;padding:10px 8px;background:#10316B;color:#FFFFFF;text-align:center;border-radius:6px;transition:opacity .3s}
+.tt-c.tp{background:#F2C744;color:#10316B}
+.tt-n{font-size:12px;font-weight:700;line-height:1.3;text-transform:uppercase}
+.tt-co{font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#FFE867}
+.tt-c.tp .tt-co{color:#10316B;opacity:.75}
+.tt-br{grid-column:1/-1;padding:12px 0;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.5;border-bottom:1px dashed rgba(16,49,107,.3)}
+@media (max-width:1100px){.tt-wrap{grid-template-columns:minmax(0,1fr)}.tt-f{position:static}.tt-grid{overflow-x:auto}}
+@media (prefers-reduced-motion:reduce){.tt-c{transition:none}}
+.tt-ill{display:block;margin:-6px auto -10px;max-width:100%;object-fit:contain;pointer-events:none}
+/* ===== mobile (phones) ===== */
+@media (max-width:600px){
+  img{max-width:100%}
+  section[style*="height: 760px"]{height:620px !important}
+  .hero-in{padding:28px 20px 32px !important}
+  .hero-in>div[style*="align-self: flex-end"]{align-self:stretch !important;max-width:none !important}
+  .hero-h,[style*="font-size: 112px"]{font-size:46px !important}
+  [style*="font-size: 72px"]{font-size:46px !important}
+  [style*="font-size: 64px"],[style*="font-size: 60px"],[style*="font-size: 56px"]{font-size:34px !important}
+  [style*="font-size: 52px"]{font-size:31px !important}
+  [style*="font-size: 48px"],[style*="font-size: 44px"],[style*="font-size: 40px"]{font-size:28px !important}
+  [style*="font-size: 36px"],[style*="font-size: 34px"],[style*="font-size: 32px"],[style*="font-size: 30px"]{font-size:25px !important}
+  [style*="font-size: 28px"],[style*="font-size: 26px"]{font-size:22px !important}
+  [style*="font-size: 15px"],[style*="font-size: 16px"],[style*="font-size: 17px"],[style*="font-size: 18px"],[style*="font-size: 19px"]{font-size:16px !important}
+  [style*="grid-template-columns"]:not(.tt-grid):not(.keep-grid){grid-template-columns:minmax(0,1fr) !important}
+  [style*="border-right: 1px solid #10316B"]{border-right:0 !important}
+  [style*="border-left: 1px solid #10316B"]{border-left:0 !important}
+  section[style*="padding:"],section[style*="padding: "]{padding-left:20px !important;padding-right:20px !important;padding-top:52px !important;padding-bottom:52px !important}
+  div[style*="padding: 72px"],div[style*="padding: 80px"],div[style*="padding: 88px"],div[style*="padding: 64px"],div[style*="padding: 56px"],div[style*="padding: 48px"],div[style*="padding: 40px 36px"]{padding:36px 20px !important}
+  [style*="gap: 48px"],[style*="gap: 56px"],[style*="gap: 64px"]{gap:28px !important}
+  [style*="max-width: 440px"]{max-width:none !important}
+  .cell{border-bottom:1px solid #10316B}
+  ol.tiles li{padding:22px 20px !important;min-height:0 !important}
+  .step img{order:-1;min-height:260px !important;height:260px !important}
+  .tiles{margin:0 -20px !important;padding:24px 20px 40px !important;gap:16px !important;scroll-padding-left:20px !important}
+  .tl{width:300px !important;height:auto !important;min-height:340px;padding:22px !important}
+  .tl.reel{width:220px !important;height:340px !important;min-height:0;padding:0 !important}
+  .tl h3{font-size:22px !important}
+  .tl blockquote,.tl .qt{font-size:16px !important}
+  .tl .av{width:52px;height:52px;font-size:20px}
+  .carousel{padding-right:20px !important;gap:24px !important}
+  .cc{flex-basis:240px !important}
+  .cc-th{height:210px !important}
+  p[style*="width: "]{width:auto !important;height:auto !important}
+  ol.tiles li span[aria-hidden="true"]{font-size:46px !important}
+  ol.tiles li:first-child{border-top:0 !important}
+  .stack>.cell[style*="padding: 72px 56px 56px"]{padding:36px 20px 24px !important;gap:24px !important}
+  .stack>.cell[style*="padding: 72px 56px 56px"]>img{height:220px !important}
+  .jumps{grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:10px !important;padding:24px 16px !important}
+  .jump{max-width:none !important}
+  .jump span{font-size:16px !important;text-underline-offset:4px !important}
+  .pbw{padding:52px 20px !important}
+  .pbw .in{gap:24px !important}
+  .glass{padding:26px 20px !important}
+  .classes{grid-template-columns:minmax(0,1fr) !important}
+  .classes .pic{padding:24px 20px 0 !important}
+  .classes .pic img{position:static !important;height:220px !important;aspect-ratio:auto !important}
+  .classes .list{padding:28px 20px 40px !important}
+  .cl .nm{font-size:18px !important}
+  .tt{padding:44px 16px 40px !important}
+  .tt .h2{font-size:28px !important}
+  .tt>div:first-child{margin-bottom:18px !important;gap:12px !important}
+  .tt-wrap{grid-template-columns:minmax(0,1fr) !important;gap:16px !important}
+  .tt-f{position:static !important;gap:10px !important}
+  .tt-f>p{display:none}
+  .fg{flex-direction:row !important;align-items:center;gap:6px !important;overflow-x:auto;scrollbar-width:none;margin:0 -16px !important;padding:0 16px !important}
+  .fg::-webkit-scrollbar{display:none}
+  .fg legend{float:left;flex:none;padding:0 4px 0 0 !important;font-size:10px !important;width:64px;line-height:1.2}
+  .fx{flex:none;font-size:13px !important;min-height:34px !important;padding:0 12px;border:1px solid #10316B;border-radius:999px;gap:6px !important;background:#FFFFFF;white-space:nowrap}
+  .fx .bx{display:none !important}
+  .fx:has(input:checked){background:#10316B;color:#FFFFFF}
+  .tt-clear{font-size:11px !important}
+  .tt-grid{display:grid !important;grid-template-columns:40px repeat(7,74px) !important;column-gap:4px !important;overflow-x:auto;margin:0 -16px;padding:0 16px;scrollbar-width:thin;border-top-width:1.5px}
+  .tt-d{position:sticky;top:0;padding:8px 0 !important;font-size:11px !important}
+  .tt-t{position:sticky;left:0;background:#FAF7F1;z-index:1;padding:6px 0 !important}
+  .tt-t b{font-size:12px !important}
+  .tt-t span{font-size:9px !important}
+  .tt-cell{padding:4px 0 !important;gap:4px !important;min-height:0 !important}
+  .tt-c{min-height:52px !important;padding:6px 4px !important;gap:3px !important;border-radius:4px !important}
+  .tt-n{font-size:9px !important;line-height:1.2 !important}
+  .tt-co{font-size:8px !important;letter-spacing:.08em !important}
+  .tt-br{padding:4px 0 !important;font-size:9px !important}
+  .tt-ill{height:52px !important;margin:0 auto !important}
+  .pricing{padding:52px 20px 44px !important}
+  .packs{grid-template-columns:minmax(0,1fr) !important;gap:14px !important;margin-top:22px !important}
+  .pack{padding:22px 20px !important;flex-direction:row !important;flex-wrap:wrap;justify-content:space-between;align-items:center !important;text-align:left;gap:4px 12px !important}
+  .pack .pp{font-size:36px !important;margin:0 !important}
+  .pack .pd{display:none}
+  .pack .pbtn{margin:6px 0 0 !important;width:100%;text-align:center}
+  .best{top:-11px !important;left:16px}
+  .bk{padding:44px 20px !important;gap:28px !important}
+  .bk-chat{padding:24px 16px !important}
+  .bk-web{padding:20px !important}
+  .classes .list>.eyebrow{display:none}
+  .h2{font-size:28px !important;line-height:1.1 !important}
+  .classes .list>a.btn-o[href="#timetable"]{display:none}
+  .bk-chat{display:none !important}
+  .fg{flex-wrap:wrap !important;overflow:visible !important;margin:0 !important;padding:0 !important;gap:5px !important}
+  .fg legend{float:none !important;width:100% !important;padding:0 0 2px !important}
+  .fx{font-size:12px !important;min-height:30px !important;padding:0 10px !important}
+  .tt-grid{grid-template-columns:28px repeat(7,minmax(0,1fr)) !important;column-gap:3px !important;overflow:visible !important;margin:0 !important;padding:0 !important}
+  .tt-t{position:static !important}
+  .tt-t b{font-size:10px !important;letter-spacing:-.02em}
+  .tt-t span{font-size:8px !important}
+  .tt-d{font-size:9px !important;letter-spacing:.06em !important}
+  .tt-c{height:66px !important;min-height:0 !important;box-sizing:border-box;overflow:hidden;justify-content:center !important;padding:4px 2px !important;border-radius:3px !important}
+  .tt-n{font-size:7.5px !important;line-height:1.15 !important;text-transform:none !important;letter-spacing:-.01em;word-break:break-word;hyphens:auto}
+  .tt-co{font-size:6.5px !important;letter-spacing:.04em !important}
+  .tt-ill{height:38px !important}
+}
+</style>
+</helmet>
+
+<div style="font-family: Figtree, system-ui, sans-serif; color: #10316B; background: #FFFFFF">
+
+  <dc-import name="SiteHeader" active="membership" hint-size="100%,66px"></dc-import>
+
+  <!-- JUMP LINKS -->
+  <nav class="jumps" aria-label="Group classes">
+    <div><a class="jump" href="#classes"><img src="/assets/234321b656771e6adfa9b3680ab458e1.jpg" alt=""><span>Classes</span></a></div>
+    <div><a class="jump" href="#timetable"><img src="/assets/31c3163c92f5c53e34413d3ba7465615.jpg" alt=""><span>Schedule</span></a></div>
+    <div><a class="jump" href="#pricing"><img src="/assets/5844b806f79598f52eef6423f7fb8a9e.jpg" alt=""><span>Pricing</span></a></div>
+  </nav>
+
+  <!-- CLASSES -->
+  <section id="classes" class="classes">
+    <div class="pic"><img src="/assets/f6c8ddcf69cd40e9aa692ea570158cb8.jpg" alt="A coach guiding a student on the reformer"></div>
+    <div class="list">
+      <span class="eyebrow">Twelve classes · Two disciplines</span>
+      <h2 class="h2">Find the class that fits your week.</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.6; max-width: 560px">Pilates precision and gymnastics power, in small groups at every level. Tap a class to see what it covers.</p>
+      <div>
+        <div class="grp"><b>Pilates</b><span>Max 8 per class</span></div>
+            <details class="cl"><summary><span class="nm">Unstuck: Fascia &amp; Mobility</span><span class="lv">All levels</span><span class="chev" aria-hidden="true"></span></summary>
+              <div class="body"><p class="ln">Release the tightness. Restore the ease.</p><p>Unlock deep tension, improve flexibility and restore effortless movement by working on your fascia, the connective tissue that shapes how you move and feel.</p><ul><li><b>Dynamic fascia release</b> · gentle, flowing movement and self-massage to loosen stuck tissue</li><li><b>Elastic strength and rebound</b> · bouncing, spiralling and wave-like motion for strength and ease</li><li><b>Nervous system reset</b> · breath and sensory-based movement to release stress and tightness</li></ul><p class="who"><b>Who it's for:</b> Anyone who feels stiff or restricted, desk workers, athletes, and yoga or Pilates lovers.</p></div>
+            </details>
+            <details class="cl"><summary><span class="nm">Pilates Dynamic Mobility</span><span class="lv">All levels</span><span class="chev" aria-hidden="true"></span></summary>
+              <div class="body"><p class="ln">Flexibility you can actually use.</p><p>Fluid, active mobility on the reformer, not static stretching, for flexibility that carries into daily life and sport.</p><ul><li><b>Dynamic flexibility</b> · more functional range than static stretching</li><li><b>Better posture</b> · core engagement and alignment habits you take out of class</li><li><b>Injury prevention</b> · safer movement through every range of motion</li><li><b>Circulation</b> · eases stiffness and speeds recovery after workouts</li></ul></div>
+            </details>
+            <details class="cl"><summary><span class="nm">Pilates Strength &amp; Control</span><span class="lv">All levels</span><span class="chev" aria-hidden="true"></span></summary>
+              <div class="body"><p class="ln">Core power. Stable joints.</p><p>Core-centric Pilates taken a level up, for a solid base that supports posture, balance and stability.</p><ul><li><b>Core power</b> · deep abdominals, obliques and back muscles</li><li><b>Stabilising muscles</b> · the small muscles around your joints, to cut overuse injuries</li><li><b>Balance and control</b> · stability work that lowers the risk of falls</li></ul></div>
+            </details>
+            <details class="cl"><summary><span class="nm">Athletic Pilates</span><span class="lv">Intermediate</span><span class="chev" aria-hidden="true"></span></summary>
+              <div class="body"><p class="ln">Pilates with a jump in it.</p><p>A high-energy, full-body reformer workout that fuses jumpboard training, strength and agility, intense but joint-friendly.</p><ul><li><b>Jumpboard plyometrics</b> · low-impact jumps for power, endurance and cardio</li><li><b>Strength and stability</b> · deep core and functional strength with reformer resistance</li><li><b>Coordination and control</b> · precision and balance to move stronger and faster</li></ul><p class="who"><b>Who it's for:</b> Pilates lovers ready for more intensity, and athletes building power without joint strain.</p></div>
+            </details>
+        <div class="grp"><b>Gymnastics</b><span>Max 10 per class</span></div>
+            <details class="cl"><summary><span class="nm">Handstands &amp; Parallel Bar</span><span class="lv">All levels</span><span class="chev" aria-hidden="true"></span></summary>
+              <div class="body"><p class="ln">Strength you can balance on.</p><p>Handstands and parallel bars for shoulders, arms, chest and core, with transitions that turn strength into skill.</p><ul><li><b>Full-body strength</b> · upper body, core and major muscle groups</li><li><b>Balance and coordination</b> · sharper body control and spatial awareness</li><li><b>Flow between movements</b> · transitions that make practice feel like an art</li><li><b>Mind-body connection</b> · focus on every muscle engagement</li></ul></div>
+            </details>
+            <details class="cl"><summary><span class="nm">Plyometrics &amp; Tumbling</span><span class="lv">All levels</span><span class="chev" aria-hidden="true"></span></summary>
+              <div class="body"><p class="ln">Build explosive power.</p><p>Quick, explosive jump training paired with tumbling, for speed, agility and control that carry into any sport.</p><ul><li><b>Explosive power</b> · fast-twitch training for sprinting, jumping and sport</li><li><b>Agility and coordination</b> · respond faster in any activity</li><li><b>Body awareness</b> · know where you are in space</li><li><b>Mental resilience</b> · push through challenging sequences</li></ul></div>
+            </details>
+            <details class="cl"><summary><span class="nm">Full-body Strength &amp; Mobility</span><span class="lv">All levels</span><span class="chev" aria-hidden="true"></span></summary>
+              <div class="body"><p class="ln">As strong as you are flexible.</p><p>Gymnastics-inspired strength with active stretching and balance work, to build a body as strong as it is flexible.</p><ul><li><b>Strength-building moves</b> · core, upper and lower body control</li><li><b>Active stretching</b> · bigger range that protects your joints</li><li><b>Balance and coordination</b> · stability for daily life and sport</li></ul><p class="who"><b>Who it's for:</b> Beginners and athletes alike, and anyone after strength and flexibility in balance.</p></div>
+            </details>
+            <details class="cl"><summary><span class="nm">Gymnastics Rings</span><span class="lv">All levels</span><span class="chev" aria-hidden="true"></span></summary>
+              <div class="body"><p class="ln">One tool. Your whole upper body.</p><p>Rings work your arms, shoulders, back, chest and core together, with progressions that keep every session new.</p><ul><li><b>Upper-body workout</b> · many muscle groups at once</li><li><b>Body control and balance</b> · better proprioception and spatial awareness</li><li><b>Functional patterns</b> · multi-joint moves that carry into real life</li><li><b>Progression and mastery</b> · new skills to chase every session</li></ul></div>
+            </details>
+            <details class="cl"><summary><span class="nm">Gymnastic Flips</span><span class="lv">Beginner</span><span class="chev" aria-hidden="true"></span></summary>
+              <div class="body"><p class="ln">Your first flips, coached safely.</p><p>Made for beginners curious about flipping: build strength and agility, and the confidence that comes with each new skill.</p><ul><li><b>You'll learn</b> · cartwheels, aerial cartwheels, front and back flips, front and back handsprings</li><li><b>Your pace</b> · patient coaches and a safe, welcoming space</li></ul></div>
+            </details>
+            <details class="cl"><summary><span class="nm">Handstand &amp; Bailout 101</span><span class="lv">Beginner</span><span class="chev" aria-hidden="true"></span></summary>
+              <div class="body"><p class="ln">Upside down, without the fear.</p><p>Scared of going upside down? Perfect. Learn to kick up, fall safely and bail out, and the fear goes with it.</p><ul><li><b>Cartwheel out</b> · exit a handstand like it's no big deal</li><li><b>Kick up</b> · the mechanics of a freestanding handstand</li><li><b>Bail out</b> · several safe techniques, so you never freeze</li><li><b>Confidence</b> · strength and trust to go upside down anywhere</li></ul><p class="who"><b>Who it's for:</b> All levels and all fears.</p></div>
+            </details>
+            <details class="cl"><summary><span class="nm">Human Flag 101</span><span class="lv">Beginner</span><span class="chev" aria-hidden="true"></span></summary>
+              <div class="body"><p class="ln">Defy gravity, one rep at a time.</p><p>The side lever isn't just for gymnasts. We break it into steps anyone can start on.</p><ul><li><b>Clear progressions</b> · even if you can't hold a side plank yet</li><li><b>Targeted drills</b> · obliques and lats</li><li><b>Joint care</b> · techniques that protect shoulders and spine</li><li><b>Your roadmap</b> · from first lean to full hold</li></ul></div>
+            </details>
+            <details class="cl"><summary><span class="nm">Core &amp; Backbend</span><span class="lv">All levels</span><span class="chev" aria-hidden="true"></span></summary>
+              <div class="body"><p class="ln">Bend deeper, with strength.</p><p>Strength, control and confidence through the spine: support deeper backbends with strength, not just flexibility.</p><ul><li><b>Core stability</b> · spinal strength that protects your back</li><li><b>Backbend progressions</b> · safe, step by step</li><li><b>Mobility</b> · shoulders and hips</li><li><b>Control through range</b> · awareness at every angle</li></ul><p class="who"><b>Who it's for:</b> Anyone improving backbends, easing stiffness or building long-term spine health.</p></div>
+            </details>
+      </div>
+      <a class="btn-o" href="#timetable" style="align-self: flex-start; margin-top: 12px">See this week's timetable</a>
+    </div>
+  </section>
+
+  <!-- TIMETABLE -->
+  <section id="timetable" class="tt" style="background: #FAF7F1; padding: 80px 56px 88px; border-bottom: 1px solid #10316B">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 40px">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <span class="eyebrow">Weekly timetable</span>
+        <h2 class="h2">Find your class, fast.</h2>
+      </div>
+      <div style="display: flex; gap: 20px; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase"><span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; background: #10316B"></span>Group class</span><span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; background: #F2C744"></span>Term pack</span></div>
+    </div>
+    <div class="tt-wrap">
+      <aside class="tt-f" aria-label="Filter the timetable">
+        <p style="margin: 0; font-size: 16px; line-height: 1.5">Tick what you're after. Classes that don't match fade back.</p>
+        <fieldset class="fg"><legend>Discipline</legend>
+          <label class="fx"><input type="checkbox" checked="{{f.pilates}}" onChange="{{t.pilates}}"><span class="bx" aria-hidden="true"></span>Pilates</label>
+          <label class="fx"><input type="checkbox" checked="{{f.gym}}" onChange="{{t.gym}}"><span class="bx" aria-hidden="true"></span>Gymnastics</label>
+          <label class="fx"><input type="checkbox" checked="{{f.term}}" onChange="{{t.term}}"><span class="bx" aria-hidden="true"></span>Term pack classes</label>
+        </fieldset>
+        <fieldset class="fg"><legend>I want to work on</legend>
+          <label class="fx"><input type="checkbox" checked="{{f.mobility}}" onChange="{{t.mobility}}"><span class="bx" aria-hidden="true"></span>Mobility &amp; flexibility</label>
+          <label class="fx"><input type="checkbox" checked="{{f.strength}}" onChange="{{t.strength}}"><span class="bx" aria-hidden="true"></span>Strength &amp; core</label>
+          <label class="fx"><input type="checkbox" checked="{{f.skills}}" onChange="{{t.skills}}"><span class="bx" aria-hidden="true"></span>Skills &amp; tricks</label>
+        </fieldset>
+        <fieldset class="fg"><legend>When</legend>
+          <label class="fx"><input type="checkbox" checked="{{f.day}}" onChange="{{t.day}}"><span class="bx" aria-hidden="true"></span>Weekday daytime</label>
+          <label class="fx"><input type="checkbox" checked="{{f.evening}}" onChange="{{t.evening}}"><span class="bx" aria-hidden="true"></span>Weekday evenings</label>
+          <label class="fx"><input type="checkbox" checked="{{f.weekend}}" onChange="{{t.weekend}}"><span class="bx" aria-hidden="true"></span>Weekends</label>
+        </fieldset>
+        <button type="button" class="tt-clear" onClick="{{clear}}">Clear all</button>
+      </aside>
+      <div class="tt-grid" role="table" aria-label="Group class timetable">
+        <div></div>
+        <div class="tt-d">Mon</div>
+        <div class="tt-d">Tue</div>
+        <div class="tt-d">Wed</div>
+        <div class="tt-d">Thu</div>
+        <div class="tt-d">Fri</div>
+        <div class="tt-d">Sat</div>
+        <div class="tt-d">Sun</div>
+        <div class="tt-t"><b>10:00</b><span>AM</span></div>
+        <div class="tt-cell"><img class="tt-ill" src="/assets/c3f1e4f82709a54175d4e4b20e12e0c5.png" alt="" style="height: 110px"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c00}}"><span class="tt-n">Handstands &amp; Parallel Bar</span><span class="tt-co">Jay</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c01}}"><span class="tt-n">Full-body Strength &amp; Mobility</span><span class="tt-co">Chen Xuan</span></div></div>
+        <div class="tt-t"><b>11:00</b><span>AM</span></div>
+        <div class="tt-cell"><div class="tt-c tp" style="opacity: {{o.c02}}"><span class="tt-n">Movement Longevity (Senior)</span><span class="tt-co">Chen Xuan</span></div></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"><img class="tt-ill" src="/assets/98fd872d70cd9aca9b1046347f20a2cd.png" alt="" style="height: 120px"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c03}}"><span class="tt-n">Plyometrics &amp; Tumbling</span><span class="tt-co">Jay</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c04}}"><span class="tt-n">Gymnastics Rings</span><span class="tt-co">Jay</span></div></div>
+        <div class="tt-t"><b>12:00</b><span>PM</span></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c05}}"><span class="tt-n">Unstuck: Fascia &amp; Mobility</span><span class="tt-co">Lydia</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c06}}"><span class="tt-n">Pilates Dynamic Mobility</span><span class="tt-co">Jasmine</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c07}}"><span class="tt-n">Handstands &amp; Bail Out 101</span><span class="tt-co">Jay</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c08}}"><span class="tt-n">Full-body Strength &amp; Mobility</span><span class="tt-co">Chen Xuan</span></div></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c09}}"><span class="tt-n">Pilates Strength &amp; Control</span><span class="tt-co">Mag</span></div></div>
+        <div class="tt-t"><b>12:30</b><span>PM</span></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"><img class="tt-ill" src="/assets/13c1fb827a11145cc6b923c2e2488806.png" alt="" style="height: 120px"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c10}}"><span class="tt-n">Pilates Dynamic Mobility</span><span class="tt-co">Mag</span></div></div>
+        <div class="tt-cell"></div>
+        <div class="tt-t"><b>1:00</b><span>PM</span></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c11}}"><span class="tt-n">Core &amp; Backbend: Full Bridge Fundamental</span><span class="tt-co">Mag</span></div></div>
+        <div class="tt-br">Break</div>
+        <div class="tt-t"><b>7:00</b><span>PM</span></div>
+        <div class="tt-cell"><div class="tt-c tp" style="opacity: {{o.c12}}"><span class="tt-n">Intermediate Gymnastics Rings</span><span class="tt-co">Jay</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c13}}"><span class="tt-n">Plyometrics &amp; Tumbling</span><span class="tt-co">Jay</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c14}}"><span class="tt-n">Full-body Strength &amp; Mobility</span><span class="tt-co">Marcus</span></div><div class="tt-c" style="opacity: {{o.c15}}"><span class="tt-n">Athletic Pilates</span><span class="tt-co">Jasmine</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c16}}"><span class="tt-n">Core &amp; Backbend: Bridge Kickover</span><span class="tt-co">Marcus</span></div><div class="tt-c tp" style="opacity: {{o.c17}}"><span class="tt-n">Handstands &amp; Tumbles</span><span class="tt-co">Jay</span></div></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"><img class="tt-ill" src="/assets/068c8aafe0b25e1a67e54c718673b1db.png" alt="" style="height: 110px"></div>
+        <div class="tt-t"><b>7:30</b><span>PM</span></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c18}}"><span class="tt-n">Unstuck: Fascia &amp; Mobility</span><span class="tt-co">Lydia</span></div></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-t"><b>8:00</b><span>PM</span></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c19}}"><span class="tt-n">Human Flag 101 Beginner</span><span class="tt-co">Jay</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c20}}"><span class="tt-n">Pilates Strength &amp; Control</span><span class="tt-co">Jasmine</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c21}}"><span class="tt-n">Gymnastics Flips: Backflip &amp; Cartwheels</span><span class="tt-co">Marcus</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c22}}"><span class="tt-n">Gymnastics Rings</span><span class="tt-co">Marcus</span></div><div class="tt-c tp" style="opacity: {{o.c23}}"><span class="tt-n">Scoliosis</span><span class="tt-co">Jasmine</span></div></div>
+        <div class="tt-cell"><img class="tt-ill" src="/assets/ee4d6aa4354c6a9ea585b84a9cf589df.png" alt="" style="height: 130px"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="pricing">
+    <img class="bg" src="/assets/5da2cfba264cfa16815fc09232896902.jpg" alt="">
+    <div class="shade" aria-hidden="true"></div>
+    <div class="in">
+      <span class="eyebrow" style="color: #FFE867">Pricing</span>
+      <h2 class="h2">Class packs</h2>
+      <p style="margin: 0; font-size: 17px; line-height: 1.6; max-width: 520px; opacity: .9">The more you train, the less you pay per class.</p>
+      <div class="packs">
+        <div class="pack">
+          <span class="pn">3 classes</span>
+          <span class="pp">$126</span>
+          <span class="per">$42 a class</span>
+          <span class="pd">Use on any Pilates or gymnastics group class.</span>
+          <a class="pbtn" href="https://docs.google.com/forms/d/e/1FAIpQLSe1Y7i62eIH24ftgHan2fztn5tZ3Bb_HaMScw_NcSJRHBc_Gw/viewform">Buy pack</a>
+        </div>
+        <div class="pack">
+          <span class="pn">5 classes</span>
+          <span class="pp">$200</span>
+          <span class="per">$40 a class</span>
+          <span class="pd">Use on any Pilates or gymnastics group class.</span>
+          <a class="pbtn" href="https://docs.google.com/forms/d/e/1FAIpQLSe1Y7i62eIH24ftgHan2fztn5tZ3Bb_HaMScw_NcSJRHBc_Gw/viewform">Buy pack</a>
+        </div>
+        <div class="pack hi"><span class="best">Best value</span>
+          <span class="pn">10 classes</span>
+          <span class="pp">$360</span>
+          <span class="per">$36 a class</span>
+          <span class="pd">Use on any Pilates or gymnastics group class.</span>
+          <a class="pbtn" href="https://docs.google.com/forms/d/e/1FAIpQLSe1Y7i62eIH24ftgHan2fztn5tZ3Bb_HaMScw_NcSJRHBc_Gw/viewform">Buy pack</a>
+        </div>
+      </div>
+      <p class="trial">First time here? Your first class is $27. <a href="https://docs.google.com/forms/d/e/1FAIpQLSe1Y7i62eIH24ftgHan2fztn5tZ3Bb_HaMScw_NcSJRHBc_Gw/viewform">Try now →</a></p>
+    </div>
+  </section>
+
+  <!-- BOOK A CLASS -->
+  <section id="book" style="border-bottom: 1px solid #10316B">
+    <div class="bk">
+      <div class="bk-tx">
+        <span class="new">New</span>
+        <span class="eyebrow">Book a class</span>
+        <h2 class="h2">Now you can book on WhatsApp.&nbsp; Just text.</h2>
+        <p>Connect your account to Vibe AI, our booking assistant on WhatsApp. Book, cancel or rebook a class just by replying. No app to open, no login.</p>
+        <ul class="bk-l"><li>Book, cancel or rebook group classes in the chat</li><li>Check your upcoming classes and pack balance</li><li>Get a reminder, and a nudge to book your next class</li></ul>
+        <a class="btn-y" href="#whatsapp" style="align-self: flex-start; margin-top: 6px">Book on WhatsApp</a>
+        <div class="bk-web"><span><b>Prefer the website?</b>Log in to your member's account to book. Book up to 14 days ahead.</span>
+          <a class="btn-o" href="#login">Members login</a>
+        </div>
+      </div>
+      <div class="bk-chat">
+        <div class="chat" aria-label="Example WhatsApp conversation with Vibe AI">
+          <div class="bub in">Hi Mei! Pilates Strength &amp; Control has a spot this Thursday, 8pm. Want me to book it for you?<small>18:02</small></div>
+          <div class="bub out">Yes please<small>18:03</small></div>
+          <div class="bub in">Done ✓ You're booked for Thu, 8pm. You have 4 classes left on your pack.<small>18:03</small></div>
+          <div class="bub out">Can I cancel Saturday's rings class?<small>18:05</small></div>
+          <div class="bub in">Cancelled ✓ Your class credit is back on your pack.<small>18:05</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="SiteFooter" hint-size="100%,240px"></dc-import>
+
+  <dc-import name="WhatsAppFab" hint-size="150px,56px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4200}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { sel: {} };
+  }
+  renderVals() {
+    const CLASSES = [{"k": "c00", "disc": "g", "tp": false, "foc": ["skills"], "w": "weekend"}, {"k": "c01", "disc": "g", "tp": false, "foc": ["strength", "mobility"], "w": "weekend"}, {"k": "c02", "disc": "g", "tp": true, "foc": ["strength", "mobility"], "w": "day"}, {"k": "c03", "disc": "g", "tp": false, "foc": ["skills"], "w": "weekend"}, {"k": "c04", "disc": "g", "tp": false, "foc": ["strength", "skills"], "w": "weekend"}, {"k": "c05", "disc": "p", "tp": false, "foc": ["mobility"], "w": "day"}, {"k": "c06", "disc": "p", "tp": false, "foc": ["mobility"], "w": "day"}, {"k": "c07", "disc": "g", "tp": false, "foc": ["skills"], "w": "day"}, {"k": "c08", "disc": "g", "tp": false, "foc": ["strength", "mobility"], "w": "day"}, {"k": "c09", "disc": "p", "tp": false, "foc": ["strength"], "w": "weekend"}, {"k": "c10", "disc": "p", "tp": false, "foc": ["mobility"], "w": "weekend"}, {"k": "c11", "disc": "g", "tp": false, "foc": ["mobility", "skills"], "w": "weekend"}, {"k": "c12", "disc": "g", "tp": true, "foc": ["strength", "skills"], "w": "evening"}, {"k": "c13", "disc": "g", "tp": false, "foc": ["skills"], "w": "evening"}, {"k": "c14", "disc": "g", "tp": false, "foc": ["strength", "mobility"], "w": "evening"}, {"k": "c15", "disc": "p", "tp": false, "foc": ["strength"], "w": "evening"}, {"k": "c16", "disc": "g", "tp": false, "foc": ["mobility", "skills"], "w": "evening"}, {"k": "c17", "disc": "g", "tp": true, "foc": ["skills"], "w": "evening"}, {"k": "c18", "disc": "p", "tp": false, "foc": ["mobility"], "w": "evening"}, {"k": "c19", "disc": "g", "tp": false, "foc": ["strength", "skills"], "w": "evening"}, {"k": "c20", "disc": "p", "tp": false, "foc": ["strength"], "w": "evening"}, {"k": "c21", "disc": "g", "tp": false, "foc": ["skills"], "w": "evening"}, {"k": "c22", "disc": "g", "tp": false, "foc": ["strength", "skills"], "w": "evening"}, {"k": "c23", "disc": "p", "tp": true, "foc": ["mobility"], "w": "evening"}];
+    const sel = this.state.sel;
+    const keys = ['pilates', 'gym', 'term', 'mobility', 'strength', 'skills', 'day', 'evening', 'weekend'];
+    const on = (k) => !!sel[k];
+    const disc = ['pilates', 'gym', 'term'].filter(on);
+    const foc = ['mobility', 'strength', 'skills'].filter(on);
+    const when = ['day', 'evening', 'weekend'].filter(on);
+    const o = {};
+    CLASSES.forEach((c) => {
+      const d = !disc.length || disc.some((k) => (k === 'term' ? c.tp : (k === 'pilates' ? c.disc === 'p' : c.disc === 'g')));
+      const f = !foc.length || foc.some((k) => c.foc.indexOf(k) > -1);
+      const w = !when.length || when.indexOf(c.w) > -1;
+      o[c.k] = d && f && w ? 1 : 0.25;
+    });
+    const f = {}, t = {};
+    keys.forEach((k) => {
+      f[k] = on(k);
+      t[k] = () => this.setState({ sel: Object.assign({}, this.state.sel, { [k]: !this.state.sel[k] }) });
+    });
+    return { o: o, f: f, t: t, clear: () => this.setState({ sel: {} }) };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/b1631abb896ba553b23785261a8856d5.jpg">
+<title>Term pack · The Beacon Movement</title>
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600&amp;family=Figtree:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+.eyebrow{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.h2{margin:0;font-family:Sora,sans-serif;font-weight:600;font-size:52px;line-height:1.05;letter-spacing:-.03em}
+.btn-y{display:inline-block;background:#FFE867;color:#10316B;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:15px 26px;border-radius:999px}
+.btn-o{display:inline-block;border:1.5px solid currentColor;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:14px 26px;border-radius:999px}
+
+/* ticker */
+.ticker{overflow:hidden;border-bottom:1px solid #10316B;white-space:nowrap;font-size:14px;padding:14px 0}
+.ticker .track{display:inline-block;animation:tick 40s linear infinite}
+.ticker span{margin:0 14px}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* jump cards */
+.jumps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;padding:64px 72px 72px;background:#FFFFFF;border-bottom:1px solid #10316B}
+.jumps>div{display:flex;justify-content:center}
+.jump{position:relative;display:block;width:100%;max-width:380px;aspect-ratio:3/4;border-radius:999px 999px 0 0;overflow:hidden;text-decoration:none;color:#FFFFFF}
+.jump img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.jump::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.28);transition:background .4s}
+.jump span{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);z-index:1;text-align:center;font-family:Sora,sans-serif;font-weight:600;font-size:26px;letter-spacing:-.02em;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1.5px}
+.jump:hover{opacity:1}
+.jump:hover::after{background:rgba(0,0,0,.4)}
+.jump:hover img{transform:scale(1.05)}
+
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #10316B}
+.why>div{padding:44px 40px 56px;display:flex;flex-direction:column;gap:16px}
+.why>div+div{border-left:1px solid #10316B}
+.why .k{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#0B409C}
+.why h3{margin:0;font-family:Sora,sans-serif;font-weight:600;font-size:34px;line-height:1.12;letter-spacing:-.03em}
+.why p{margin:0;font-size:17px;line-height:1.6}
+
+/* schedule */
+.sched{background:#10316B;color:#FFFFFF;padding:104px 56px 96px;border-bottom:1px solid #10316B}
+.sched .hd{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;margin-bottom:64px}
+.sched .t{margin:0;font-family:Sora,sans-serif;font-weight:600;font-size:60px;line-height:1;letter-spacing:-.035em}
+.sched .sub{font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;opacity:.85}
+.srow{display:grid;grid-template-columns:200px 280px minmax(0,1fr);align-items:center;gap:40px;max-width:1120px;margin:0 auto;padding:30px 0;border-top:1px solid rgba(255,255,255,.22)}
+.srow:last-of-type{border-bottom:1px solid rgba(255,255,255,.22)}
+.pill{justify-self:start;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:150px;padding:14px 24px;border:1px solid rgba(255,255,255,.6);border-radius:999px}
+.pill b{font-family:Sora,sans-serif;font-weight:600;font-size:22px;letter-spacing:-.01em}
+.pill span{font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.srow h3{margin:0;font-family:Sora,sans-serif;font-weight:600;font-size:24px;line-height:1.2;letter-spacing:-.02em}
+.srow .req{display:block;margin-top:6px;font-size:14px;opacity:.75}
+.dates{display:grid;grid-template-columns:auto 1fr;column-gap:24px;row-gap:8px;font-size:15px;letter-spacing:.04em}
+.dates dt{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#FFE867;padding-top:3px}
+.dates dd{margin:0;text-transform:uppercase;letter-spacing:.08em;font-size:14px}
+.sched .note{max-width:1120px;margin:20px auto 0;font-size:13px;opacity:.75}
+
+/* pricing + join */
+.pj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid #10316B}
+.pj>div{padding:80px 56px;display:flex;flex-direction:column;gap:22px}
+.pj>div+div{border-left:1px solid #10316B;background:#F2F7FF}
+.price{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.price b{font-family:Sora,sans-serif;font-weight:600;font-size:120px;line-height:.9;letter-spacing:-.05em}
+.price span{font-size:18px}
+.perks{list-style:none;margin:0;padding:0;font-size:16px;line-height:1.5}
+.perks li{display:flex;gap:12px;padding:12px 0;border-top:1px solid rgba(16,49,107,.2)}
+.perks li::before{content:"";flex:none;width:8px;height:8px;margin-top:7px;border-radius:50%;background:#0B409C}
+.more{margin-top:6px;border-top:1px solid #DCE7FB;padding-top:12px}
+.more summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.more summary::-webkit-details-marker{display:none}
+.more .pm{font-size:22px;line-height:1;transition:transform .2s}
+.more[open] .pm{transform:rotate(45deg)}
+.more .mb{padding-top:10px;font-size:15px;line-height:1.6}
+.more .mb p{margin:0 0 10px}
+.more .mb ul{margin:0 0 10px;padding-left:18px}
+.more .mb li{margin:4px 0}
+.rate{display:flex;flex-wrap:wrap;gap:8px 20px;padding-top:6px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.rate span{display:flex;align-items:center;gap:8px}
+.dots{display:inline-flex;gap:3px}
+.dots i{width:8px;height:8px;border-radius:50%;border:1px solid #10316B}
+.dots i.on{background:#10316B}
+@media (max-width:860px){
+  .jumps,.why,.pj{grid-template-columns:minmax(0,1fr)}
+  .why>div+div,.pj>div+div{border-left:0;border-top:1px solid #10316B}
+  .srow{grid-template-columns:minmax(0,1fr);gap:16px}
+  .price b{font-size:84px}
+}
+@media (prefers-reduced-motion:reduce){.ticker .track{animation:none}.jump img{transition:none}}
+body{margin:0;background:#FFFFFF}
+a{color:inherit}a:hover{opacity:.8}
+.term{border:1px solid #10316B;border-radius:0;overflow:hidden;display:flex;flex-direction:column;background:#FFFFFF}
+.term .hd{padding:28px 28px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.term h3{margin:0;font-family:Sora,sans-serif;font-weight:600;font-size:28px;line-height:1.15;letter-spacing:-.02em}
+.term .ln{margin:0;font-weight:700;font-size:17px;line-height:1.4}
+.term .pf{margin:0;font-size:16px;line-height:1.55}
+.term dl{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid #10316B}
+.term dl div{padding:16px 28px;display:flex;flex-direction:column;gap:4px}
+.term dl div+div{border-left:1px solid #10316B}
+.term dt{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.term dd{margin:0;font-size:16px;line-height:1.4}
+@media (max-width:860px){
+  .stack,.g2,.g3,.g4{grid-template-columns:minmax(0,1fr) !important}
+  .cell{border-right:0 !important;border-bottom:1px solid #10316B}
+  .hero-h{font-size:44px !important}
+}
+.pj-ph{position:relative;overflow:hidden;color:#FFFFFF}
+.pj-ph>*:not(.bg):not(.shade){position:relative}
+.pj-ph .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(.95)}
+.pj-ph .shade{position:absolute;inset:0;background:rgba(18,20,24,.6)}
+.pj-ph .price b{color:#FFE867}
+.pj-ph .perks li{border-top-color:rgba(255,255,255,.3)}
+.pj-ph .perks li::before{background:#FFE867}
+/* ===== mobile (phones) ===== */
+@media (max-width:600px){
+  img{max-width:100%}
+  section[style*="height: 760px"]{height:620px !important}
+  .hero-in{padding:28px 20px 32px !important}
+  .hero-in>div[style*="align-self: flex-end"]{align-self:stretch !important;max-width:none !important}
+  .hero-h,[style*="font-size: 112px"]{font-size:46px !important}
+  [style*="font-size: 72px"]{font-size:46px !important}
+  [style*="font-size: 64px"],[style*="font-size: 60px"],[style*="font-size: 56px"]{font-size:34px !important}
+  [style*="font-size: 52px"]{font-size:31px !important}
+  [style*="font-size: 48px"],[style*="font-size: 44px"],[style*="font-size: 40px"]{font-size:28px !important}
+  [style*="font-size: 36px"],[style*="font-size: 34px"],[style*="font-size: 32px"],[style*="font-size: 30px"]{font-size:25px !important}
+  [style*="font-size: 28px"],[style*="font-size: 26px"]{font-size:22px !important}
+  [style*="font-size: 15px"],[style*="font-size: 16px"],[style*="font-size: 17px"],[style*="font-size: 18px"],[style*="font-size: 19px"]{font-size:16px !important}
+  [style*="grid-template-columns"]:not(.tt-grid):not(.keep-grid){grid-template-columns:minmax(0,1fr) !important}
+  [style*="border-right: 1px solid #10316B"]{border-right:0 !important}
+  [style*="border-left: 1px solid #10316B"]{border-left:0 !important}
+  section[style*="padding:"],section[style*="padding: "]{padding-left:20px !important;padding-right:20px !important;padding-top:52px !important;padding-bottom:52px !important}
+  div[style*="padding: 72px"],div[style*="padding: 80px"],div[style*="padding: 88px"],div[style*="padding: 64px"],div[style*="padding: 56px"],div[style*="padding: 48px"],div[style*="padding: 40px 36px"]{padding:36px 20px !important}
+  [style*="gap: 48px"],[style*="gap: 56px"],[style*="gap: 64px"]{gap:28px !important}
+  [style*="max-width: 440px"]{max-width:none !important}
+  .cell{border-bottom:1px solid #10316B}
+  ol.tiles li{padding:22px 20px !important;min-height:0 !important}
+  .step img{order:-1;min-height:260px !important;height:260px !important}
+  .tiles{margin:0 -20px !important;padding:24px 20px 40px !important;gap:16px !important;scroll-padding-left:20px !important}
+  .tl{width:300px !important;height:auto !important;min-height:340px;padding:22px !important}
+  .tl.reel{width:220px !important;height:340px !important;min-height:0;padding:0 !important}
+  .tl h3{font-size:22px !important}
+  .tl blockquote,.tl .qt{font-size:16px !important}
+  .tl .av{width:52px;height:52px;font-size:20px}
+  .carousel{padding-right:20px !important;gap:24px !important}
+  .cc{flex-basis:240px !important}
+  .cc-th{height:210px !important}
+  p[style*="width: "]{width:auto !important;height:auto !important}
+  ol.tiles li span[aria-hidden="true"]{font-size:46px !important}
+  ol.tiles li:first-child{border-top:0 !important}
+  .stack>.cell[style*="padding: 72px 56px 56px"]{padding:36px 20px 24px !important;gap:24px !important}
+  .stack>.cell[style*="padding: 72px 56px 56px"]>img{height:220px !important}
+  .jumps{grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:10px !important;padding:24px 16px !important}
+  .jump{max-width:none !important}
+  .jump span{font-size:16px !important;text-underline-offset:4px !important}
+  .pbw{padding:52px 20px !important}
+  .pbw .in{gap:24px !important}
+  .glass{padding:26px 20px !important}
+  .why>div{padding:28px 20px 32px !important;gap:10px !important}
+  .why>div+div{border-left:0 !important;border-top:1px solid #10316B}
+  .why h3{font-size:24px !important}
+  .why p{font-size:16px !important}
+  #terms{padding:48px 20px !important}
+  .term .hd{padding:22px 20px 18px !important}
+  .term h3{font-size:22px !important}
+  .term dl div{padding:12px 20px !important}
+  .sched{padding:52px 20px 48px !important}
+  .sched .hd{margin-bottom:28px !important}
+  .sched .t{font-size:34px !important}
+  .srow{grid-template-columns:minmax(0,1fr) !important;gap:12px !important;padding:22px 0 !important}
+  .pill{min-width:0 !important;flex-direction:row !important;gap:10px !important;padding:8px 16px !important}
+  .pill b{font-size:16px !important}
+  .srow h3{font-size:20px !important}
+  .pj{grid-template-columns:minmax(0,1fr) !important}
+  .pj>div{padding:40px 20px !important;gap:16px !important}
+  .pj>div+div{border-left:0 !important;border-top:1px solid #10316B}
+  .price b{font-size:72px !important}
+  .why{border-top:0 !important}
+  #terms>div:first-child{margin-bottom:24px !important}
+  .h2{font-size:28px !important;line-height:1.1 !important}
+}
+</style>
+</helmet>
+
+<div style="font-family: Figtree, system-ui, sans-serif; color: #10316B; background: #FFFFFF">
+
+  <dc-import name="SiteHeader" active="membership" hint-size="100%,66px"></dc-import>
+
+  <!-- JUMP LINKS -->
+  <nav class="jumps" aria-label="Term packs">
+    <div><a class="jump" href="#terms"><img src="/assets/234321b656771e6adfa9b3680ab458e1.jpg" alt=""><span>Classes</span></a></div>
+    <div><a class="jump" href="#schedule"><img src="/assets/c4007b8ea533904cd727f76a95374f5d.jpg" alt=""><span>Schedule</span></a></div>
+    <div><a class="jump" href="#join"><img src="/assets/76b31ce52549187adc83d3868fe8c601.jpg" alt=""><span>Pricing</span></a></div>
+  </nav>
+
+  <!-- WHY A TERM -->
+  <section style="border-bottom: 1px solid #10316B">
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; padding: 88px 24px 56px">
+      <span class="eyebrow">Why a term pack</span>
+      <h2 class="h2">One goal. Five weeks. Six people.</h2>
+    </div>
+    <div class="why">
+      <div><span class="k">01 · Clear progress</span><h3>You want to see yourself getting closer.</h3><p>Every class builds on the last, following a planned progression toward one skill or health goal.</p></div>
+      <div style="background: #F2F7FF"><span class="k">02 · More of your coach</span><h3>You want corrections that are just for you.</h3><p>With six people at most, your coach can give precise feedback a bigger class can't.</p></div>
+      <div><span class="k">03 · No interruptions</span><h3>You want a group that stays together.</h3><p>No drop-ins, so the same people start and finish together and nobody slows the plan.</p></div>
+    </div>
+  </section>
+
+  <!-- THE TERMS -->
+  <section id="terms" style="background: #F2F7FF; padding: 80px 48px 96px; border-bottom: 1px solid #10316B">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 40px">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">The terms</span>
+        <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 52px; line-height: 1.05; letter-spacing: -0.03em">Pick your goal</h2>
+      </div>
+    </div>
+    <div class="g2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px">
+      <article class="term">
+        <img src="/assets/5844b806f79598f52eef6423f7fb8a9e.jpg" alt="Two students holding an L-sit on gymnastics rings" style="display: block; width: 100%; height: 260px; object-fit: cover; border-bottom: 1px solid #10316B">
+        <div class="hd"><span style="align-self: flex-start; background: #FFE867; font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px">Performance</span><h3>Intermediate Rings</h3><p class="ln">Move with, and around, the rings.</p><p class="pf">Holistic upper-body strength and coordination, plus a Pilates session to sharpen control and protect your joints.</p><details class="more"><summary>More about this term<span class="pm" aria-hidden="true">+</span></summary><div class="mb"><p>The gymnastics rings are one of the most useful and progressive tools for building holistic upper-body strength and coordination. Expect to work hard: each session explores different ways to move with and around the rings, and you'll leave with a fuller understanding of them.</p><p>A Pilates session is included to sharpen your mind-body connection and movement precision. It doubles as prehab, so you can push further in gymnastics, pain-free.</p><div class="rate"><span>Technicality <span class="dots" aria-label="3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span>Intensity <span class="dots" aria-label="3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span>Pace <span class="dots" aria-label="3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span></div></div></details></div>
+        <dl><div><dt>When</dt><dd>Mondays, 7pm</dd></div><div><dt>Entry requirement</dt><dd>2 pull-ups</dd></div></dl>
+      </article>
+      <article class="term">
+        <img src="/assets/f6c8ddcf69cd40e9aa692ea570158cb8.jpg" alt="A coach supporting a student's hips on the reformer" style="display: block; width: 100%; height: 260px; object-fit: cover; border-bottom: 1px solid #10316B">
+        <div class="hd"><span style="align-self: flex-start; background: #FFE867; font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px">Performance</span><h3>Handstands &amp; Tumbles</h3><p class="ln">Static holds meet dynamic flips.</p><p class="pf">Handstands and tumbling together for control, strength and balance, plus Pilates to prevent common handstand injuries.</p><details class="more"><summary>More about this term<span class="pm" aria-hidden="true">+</span></summary><div class="mb"><p>Learning tumbling alongside handstands builds body control, spatial awareness, strength, flexibility and balance together. Pairing dynamic tumbling with static holds gives you a wider skill set, a natural progression and more confidence in how you move.</p><p>A Pilates session is included to build mind-body awareness in your handstands, and to prevent common handstand injuries.</p><div class="rate"><span>Technicality <span class="dots" aria-label="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></span><span>Intensity <span class="dots" aria-label="3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></span><span>Pace <span class="dots" aria-label="2 of 5"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></span></div></div></details></div>
+        <dl><div><dt>When</dt><dd>Thursdays, 7pm</dd></div><div><dt>Entry requirement</dt><dd>Kick up to a wall handstand on your own</dd></div></dl>
+      </article>
+      <article class="term">
+        <img src="/assets/6dadc8a35bb3d2519501d336691e3dcd.jpg" alt="A coach steadying a student's lower back on the spine corrector" style="display: block; width: 100%; height: 260px; object-fit: cover; object-position: 50% 30%; border-bottom: 1px solid #10316B">
+        <div class="hd"><span style="align-self: flex-start; background: #DCE7FB; font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px">Prehab</span><h3>Scoliosis</h3><p class="ln">Train your curve, not around it.</p><p class="pf">Exercises tailored to your spine to ease neck and back aches, plus a gymnastics session for strength in dynamic positions.</p><details class="more"><summary>More about this term<span class="pm" aria-hidden="true">+</span></summary><div class="mb"><p>For you if you want to:</p><ul><li>Reduce neck and back aches</li><li>Improve sports performance limited by your curve</li><li>Build the strength to sit and stand taller</li></ul><p>You'll learn to bring your spine toward neutral in all three dimensions through balance, weights and exercise. This builds core stability and retrains your muscles, nerves and connective tissue to work together in a more natural position.</p><p>Scoliosis shouldn't stop you twisting and bending. We're 100% pro-movement, so a gymnastics session trains you to support yourself in dynamic movement and adapt to your curve.</p></div></details></div>
+        <dl><div><dt>When</dt><dd>Thursdays, 8pm</dd></div><div><dt>Entry requirement</dt><dd>None</dd></div></dl>
+      </article>
+      <article class="term">
+        <img src="/assets/fb4c9e16331bb53bbd7325559f79a093.jpg" alt="A student working on the wunda chair" style="display: block; width: 100%; height: 260px; object-fit: cover; border-bottom: 1px solid #10316B">
+        <div class="hd"><span style="align-self: flex-start; background: #DCE7FB; font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px">Prehab</span><h3>Movement Longevity</h3><p class="ln">Balance, strength and energy, at 60+.</p><p class="pf">Core and balance work for steadiness, strength for everyday tasks, and Pilates for flexibility.</p><details class="more"><summary>More about this term<span class="pm" aria-hidden="true">+</span></summary><div class="mb"><p>Every stage of life deserves to feel vibrant. This class is built for adults over 60.</p><ul><li><b>Better balance.</b> Core strength and proprioception work to keep you steady and confident on your feet.</li><li><b>Strength and energy.</b> Routines that make everyday tasks easier, and leave you with more energy for the things you enjoy.</li><li><b>Flexibility and mobility.</b> Pilates for a supple body, so reaching for the top shelf or tying your shoes feels easy.</li></ul></div></details></div>
+        <dl><div><dt>When</dt><dd>Mondays, 11am</dd></div><div><dt>Entry requirement</dt><dd>Adults over 60</dd></div></dl>
+      </article>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" class="sched">
+    <div class="hd">
+      <svg aria-hidden="true" width="120" height="44" viewBox="0 0 120 44"><g stroke="#FFE867" stroke-width="1.2" fill="none" stroke-linecap="round"><path d="M10 43h100"></path><path d="M60 42V4M60 42L36 10M60 42L84 10M60 42L18 24M60 42L102 24M60 42L46 6M60 42L74 6M60 42L26 16M60 42L94 16"></path></g></svg>
+      <h2 class="t">Term schedule</h2>
+      <span class="sub">Terms 34 – 36 · $225 a term · Max 6</span>
+    </div>
+    <div class="srow"><div class="pill"><b>Mon</b><span>7pm</span></div><div><h3>Intermediate Rings</h3><span class="req">Entry: 2 pull-ups</span></div><dl class="dates" style="margin: 0"><dt>Term 34</dt><dd>Aug 3, 10*, 17, 24, 31</dd><dt>Term 35</dt><dd>Sep 7, 14, 21, 28 · Oct 5</dd><dt>Term 36</dt><dd>Oct 12, 19 · Nov 2, 9, 16</dd></dl></div>
+    <div class="srow"><div class="pill"><b>Thu</b><span>7pm</span></div><div><h3>Handstands &amp; Tumbles</h3><span class="req">Entry: kick up to a wall handstand</span></div><dl class="dates" style="margin: 0"><dt>Term 34</dt><dd>Aug 6, 13, 20, 27 · Sep 3</dd><dt>Term 35</dt><dd>Sep 10, 17, 24 · Oct 1, 8</dd><dt>Term 36</dt><dd>Oct 15 · Nov 5, 12, 19, 26</dd></dl></div>
+    <div class="srow"><div class="pill"><b>Thu</b><span>8pm</span></div><div><h3>Scoliosis</h3><span class="req">No entry requirement</span></div><dl class="dates" style="margin: 0"><dt>Term 34</dt><dd>Aug 6, 13, 20, 27 · Sep 3</dd><dt>Term 35</dt><dd>Sep 10, 17, 24 · Oct 1, 8</dd><dt>Term 36</dt><dd>Oct 15 · Nov 5, 12, 19, 26</dd></dl></div>
+    <div class="srow"><div class="pill"><b>Mon</b><span>11am</span></div><div><h3>Movement Longevity</h3><span class="req">Adults over 60</span></div><dl class="dates" style="margin: 0"><dt>Term 34</dt><dd>Jul 20, 27 · Aug 3, 17, 24</dd><dt>Term 35</dt><dd>Aug 31 · Sep 7, 14, 21, 28</dd><dt>Term 36</dt><dd>Oct 5, 12, 19, 26 · Nov 2</dd></dl></div>
+    <p class="note">*This class runs at 10am because of the public holiday.</p>
+  </section>
+
+  <!-- PRICING + HOW TO JOIN -->
+  <section id="join" class="pj">
+    <div class="pj-ph">
+      <img class="bg" src="/assets/5844b806f79598f52eef6423f7fb8a9e.jpg" alt="">
+      <div class="shade" aria-hidden="true"></div>
+      <span class="eyebrow" style="color: #FFE867">Pricing</span>
+      <div class="price"><b>$225</b><span>a term</span></div>
+      <p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 520px">Five weekly classes with the same group of six or fewer, following one planned progression.&nbsp;</p>
+      <a class="btn-y" href="https://docs.google.com/forms/d/e/1FAIpQLSdNtpRU46zCp0-7nr0AERzNOdj_4KoeSKr-CmyNQ0R-ge7oPg/viewform?usp=send_form" style="align-self: flex-start">Get my spot</a>
+      <div style="margin-top: 18px; display: flex; flex-direction: column; gap: 10px">
+        <span class="eyebrow" style="color: #FFE867">Term perks</span>
+        <ul class="perks">
+          <li>5 group classes for $180 (usual $200)</li>
+          <li>Private training at $130 a session, or $145 with a founder (usual $170)</li>
+          <li>Up to 2 missed classes converted to group class credits</li>
+        </ul>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">How to join</span>
+      <h2 class="h2" style="font-size: 44px">Three steps to your spot</h2>
+      <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 18px">
+        <li style="display: flex; gap: 16px; align-items: flex-start; font-size: 18px; line-height: 1.5"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #FFE867; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 600; font-size: 14px">1</span>Fill in the registration form for your term.</li>
+        <li style="display: flex; gap: 16px; align-items: flex-start; font-size: 18px; line-height: 1.5"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #FFE867; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 600; font-size: 14px">2</span>Pay by PayNow and upload the screenshot in the form.</li>
+        <li style="display: flex; gap: 16px; align-items: flex-start; font-size: 18px; line-height: 1.5"><span style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #FFE867; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 600; font-size: 14px">3</span>Look out for our confirmation email within 12 hours (check your spam folder).</li>
+      </ol>
+      <p style="margin: 0; padding: 18px 20px; background: #FFFFFF; border-radius: 16px; font-size: 16px; line-height: 1.55">If a term isn't listed, it's full. Email <a href="mailto:thebeaconmovement@gmail.com">thebeaconmovement@gmail.com</a> to join the waitlist.</p>
+    </div>
+  </section>
+  <dc-import name="SiteFooter" hint-size="100%,240px"></dc-import>
+
+  <dc-import name="WhatsAppFab" hint-size="150px,56px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

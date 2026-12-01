@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/b1631abb896ba553b23785261a8856d5.jpg">
+<title>About us · The Beacon Movement</title>
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600&amp;family=Figtree:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:inherit}a:hover{opacity:.8}
+details>summary{list-style:none;cursor:pointer}
+details>summary::-webkit-details-marker{display:none}
+details[open] .pm{transform:rotate(45deg)}
+.flt{position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none}
+.chip{cursor:pointer;font-size:14px;font-weight:700;padding:10px 18px;border-radius:999px;border:1px solid #10316B;background:#FFFFFF;white-space:nowrap}
+.flt:focus-visible~.bar .chip{outline:2px solid #0B409C;outline-offset:2px}
+
+/* coach filter */
+#cf-all:checked~.bar .l-all,#cf-rehab:checked~.bar .l-rehab,#cf-spine:checked~.bar .l-spine,#cf-natal:checked~.bar .l-natal,#cf-skills:checked~.bar .l-skills,#cf-mob:checked~.bar .l-mob,#cf-food:checked~.bar .l-food{background:#10316B;color:#FFFFFF}
+#cf-rehab:checked~.cgrid .coach:not(.rehab),#cf-spine:checked~.cgrid .coach:not(.spine),#cf-natal:checked~.cgrid .coach:not(.natal),#cf-skills:checked~.cgrid .coach:not(.skills),#cf-mob:checked~.cgrid .coach:not(.mob),#cf-food:checked~.cgrid .coach:not(.food){display:none}
+
+.cgrid{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 48px 20px 0;margin-right:-48px;align-items:stretch;scrollbar-width:thin}
+.cgrid .coach{flex:0 0 300px;scroll-snap-align:start}
+.coach{background:#FFFFFF;border:1px solid #10316B;border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+.coach .ph{height:280px;border-bottom:1px dashed #10316B;background:#F2F7FF;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.coach .in{padding:26px 26px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.coach h3{margin:0;font-family:Sora,sans-serif;font-weight:600;font-size:24px;letter-spacing:-.02em}
+.coach .role{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.coach .bio{margin:0;font-size:16px;line-height:1.6;flex:1}
+.coach details{border-top:1px solid #10316B;padding-top:14px}
+.coach summary{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.coach details p{margin:10px 0 0;font-size:15px;line-height:1.55}
+.coach .hdr{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.coach .more{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid #10316B;background:#FFFFFF;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:24px;line-height:1;font-weight:500}
+.coach .more:hover{background:#10316B;color:#FFFFFF;opacity:1}
+.coach .kf{margin:0;font-size:17px;line-height:1.5;flex:1}
+.coach .kl{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#0B409C}
+.coach.fd{background:#FFE867}
+.coach.fd .ph{background:#FFF4B3}
+
+.tiles{display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:48px;margin:0 -48px;padding:36px 48px 56px;align-items:flex-start;scrollbar-width:thin}
+.tl{flex:none;position:relative;box-sizing:border-box;width:420px;height:420px;border-radius:28px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;color:#10316B;text-decoration:none;scroll-snap-align:start;transform:translateY(var(--y,0px)) rotate(var(--r,0deg));transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
+.tl:hover{opacity:1;transform:translateY(calc(var(--y,0px) - 8px)) rotate(0);box-shadow:0 20px 44px rgba(16,49,107,.18)}
+.tl .top{display:flex;justify-content:space-between;align-items:flex-start}
+.tl .who{display:flex;align-items:center;gap:14px}
+.tl .av{width:64px;height:64px;border-radius:50%;background:#FFFFFF;border:1.5px dashed #10316B;display:flex;align-items:center;justify-content:center;font-family:Sora,sans-serif;font-weight:600;font-size:24px;overflow:hidden;box-sizing:border-box}
+.tl .av img{width:100%;height:100%;object-fit:cover;display:block}
+.tl .nm{display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:700}
+.tl .tg{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#FFFFFF}
+.tl .go{width:44px;height:44px;border-radius:50%;background:#10316B;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:18px}
+.tl h3{margin:0 0 14px;font-family:Sora,sans-serif;font-weight:600;font-size:30px;line-height:1.15;letter-spacing:-.025em}
+.tl blockquote{margin:0;font-size:18px;line-height:1.5}
+.tl.b1{background:#DCE7FB}.tl.b2{background:#BFD3F6}.tl.gr{background:#E9EBEF}
+.tl.reel{width:260px;height:420px;padding:0;overflow:hidden;color:#FFFFFF;background:#10316B}
+.tl.reel>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tl.reel::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 48%,rgba(0,0,0,.72) 100%);z-index:1}
+.tl.reel>*:not(img){position:relative;z-index:2}
+.rl-top{display:flex;justify-content:space-between;align-items:center;padding:20px 20px 0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.rl-play{position:absolute !important;left:50%;top:46%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:rgba(255,255,255,.92);color:#10316B;display:flex;align-items:center;justify-content:center}
+.rl-bot{padding:0 22px 24px;display:flex;flex-direction:column;gap:10px}
+.rl-bot h3{margin:0;color:#FFFFFF;font-size:22px;line-height:1.2}
+.rl-who{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700}
+.rl-who .av{width:36px;height:36px;font-size:14px;background:#FFE867;border:0;color:#10316B}
+@media (max-width:860px){
+  .stack,.g2,.g3,.g5{grid-template-columns:minmax(0,1fr) !important}
+  .cell{border-right:0 !important;border-bottom:1px solid #10316B}
+  .hero-h{font-size:44px !important}
+  .bar [role=group]{overflow-x:auto}
+}
+.c-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.grp{flex:none;width:400px;height:250px;object-fit:cover;transform:rotate(2deg);border:10px solid #FFFFFF;box-shadow:0 12px 30px rgba(16,49,107,.15)}
+.line-wrap{overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:72px;margin:0 -48px;padding:0;scrollbar-width:thin}
+.cat{position:sticky;left:0;width:100%;height:0;pointer-events:none;z-index:0}
+.cat svg{position:absolute;left:0;top:12px;width:100%;height:44px;overflow:visible}
+.cat path{fill:none;stroke:#10316B;stroke-width:1.5;vector-effect:non-scaling-stroke;opacity:.6}
+.line{position:relative;display:flex;gap:28px;width:max-content;padding:0 72px 100px 72px}
+.pin{position:relative;flex:0 0 240px;scroll-snap-align:start;padding-top:calc(var(--d) + 30px);transform:translateY(var(--sag,0px));will-change:transform}
+.pin .str{position:absolute;left:50%;top:14px;width:1.5px;height:calc(var(--d) + 10px);background:#10316B;opacity:.55}
+.pin .peg{position:absolute;left:calc(50% - 7px);top:calc(var(--d) + 14px);width:14px;height:22px;border-radius:4px;background:#FFE867;border:1.5px solid #10316B;z-index:2}
+.pol{border:0;font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%;display:flex;flex-direction:column;gap:6px;padding:12px 12px 16px;background:#FFFFFF;text-decoration:none;box-shadow:0 10px 28px rgba(16,49,107,.14);rotate:calc(var(--r) + var(--sw,0deg));transform-origin:50% 0;translate:0 0;transition:translate .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.pol:hover,.pol:focus-visible{opacity:1;translate:0 -6px;box-shadow:0 18px 40px rgba(16,49,107,.22)}
+.pol-top{display:flex;justify-content:space-between;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.6}
+.pol-ph{display:block;aspect-ratio:6/7;overflow:hidden;background:#DCE7FB}
+.pol-ph img{display:block;width:100%;height:100%;object-fit:cover}
+.noph{display:flex;width:100%;height:100%;align-items:center;justify-content:center;font-size:12px;letter-spacing:.06em;text-transform:uppercase;border:1px dashed #10316B;box-sizing:border-box}
+.pol-n{margin-top:8px;font-family:Sora,sans-serif;font-weight:600;font-size:20px;letter-spacing:-.02em}
+.pol-r{font-size:14px}
+.pol-f{display:flex;justify-content:space-between;align-items:center;margin-top:8px;padding-top:10px;border-top:1px solid rgba(16,49,107,.2);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.go{width:30px;height:30px;border-radius:50%;background:#10316B;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-size:14px;letter-spacing:0}
+.pin.fd .pol{background:#FFE867}
+#cf-rehab:checked~.line-wrap .pin:not(.rehab),#cf-spine:checked~.line-wrap .pin:not(.spine),#cf-natal:checked~.line-wrap .pin:not(.natal),#cf-skills:checked~.line-wrap .pin:not(.skills),#cf-mob:checked~.line-wrap .pin:not(.mob),#cf-food:checked~.line-wrap .pin:not(.food){display:none}
+@media (prefers-reduced-motion:reduce){.pol{transition:none}.pin{transform:none}}
+@media (max-width:860px){.c-head{flex-direction:column;align-items:flex-start}.grp{width:100%;height:auto}}
+/* ===== mobile (phones) ===== */
+@media (max-width:600px){
+  img{max-width:100%}
+  section[style*="height: 760px"]{height:620px !important}
+  .hero-in{padding:28px 20px 32px !important}
+  .hero-in>div[style*="align-self: flex-end"]{align-self:stretch !important;max-width:none !important}
+  .hero-h,[style*="font-size: 112px"]{font-size:46px !important}
+  [style*="font-size: 72px"]{font-size:46px !important}
+  [style*="font-size: 64px"],[style*="font-size: 60px"],[style*="font-size: 56px"]{font-size:34px !important}
+  [style*="font-size: 52px"]{font-size:31px !important}
+  [style*="font-size: 48px"],[style*="font-size: 44px"],[style*="font-size: 40px"]{font-size:28px !important}
+  [style*="font-size: 36px"],[style*="font-size: 34px"],[style*="font-size: 32px"],[style*="font-size: 30px"]{font-size:25px !important}
+  [style*="font-size: 28px"],[style*="font-size: 26px"]{font-size:22px !important}
+  [style*="font-size: 15px"],[style*="font-size: 16px"],[style*="font-size: 17px"],[style*="font-size: 18px"],[style*="font-size: 19px"]{font-size:16px !important}
+  [style*="grid-template-columns"]:not(.tt-grid):not(.keep-grid){grid-template-columns:minmax(0,1fr) !important}
+  [style*="border-right: 1px solid #10316B"]{border-right:0 !important}
+  [style*="border-left: 1px solid #10316B"]{border-left:0 !important}
+  section[style*="padding:"],section[style*="padding: "]{padding-left:20px !important;padding-right:20px !important;padding-top:52px !important;padding-bottom:52px !important}
+  div[style*="padding: 72px"],div[style*="padding: 80px"],div[style*="padding: 88px"],div[style*="padding: 64px"],div[style*="padding: 56px"],div[style*="padding: 48px"],div[style*="padding: 40px 36px"]{padding:36px 20px !important}
+  [style*="gap: 48px"],[style*="gap: 56px"],[style*="gap: 64px"]{gap:28px !important}
+  [style*="max-width: 440px"]{max-width:none !important}
+  .cell{border-bottom:1px solid #10316B}
+  ol.tiles li{padding:22px 20px !important;min-height:0 !important}
+  .step img{order:-1;min-height:260px !important;height:260px !important}
+  .tiles{margin:0 -20px !important;padding:24px 20px 40px !important;gap:16px !important;scroll-padding-left:20px !important}
+  .tl{width:300px !important;height:auto !important;min-height:340px;padding:22px !important}
+  .tl.reel{width:220px !important;height:340px !important;min-height:0;padding:0 !important}
+  .tl h3{font-size:22px !important}
+  .tl blockquote,.tl .qt{font-size:16px !important}
+  .tl .av{width:52px;height:52px;font-size:20px}
+  .carousel{padding-right:20px !important;gap:24px !important}
+  .cc{flex-basis:240px !important}
+  .cc-th{height:210px !important}
+  p[style*="width: "]{width:auto !important;height:auto !important}
+  ol.tiles li span[aria-hidden="true"]{font-size:46px !important}
+  ol.tiles li:first-child{border-top:0 !important}
+  .stack>.cell[style*="padding: 72px 56px 56px"]{padding:36px 20px 24px !important;gap:24px !important}
+  .stack>.cell[style*="padding: 72px 56px 56px"]>img{height:220px !important}
+  .jumps{grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:10px !important;padding:24px 16px !important}
+  .jump{max-width:none !important}
+  .jump span{font-size:16px !important;text-underline-offset:4px !important}
+  .pbw{padding:52px 20px !important}
+  .pbw .in{gap:24px !important}
+  .glass{padding:26px 20px !important}
+  .stack>div[style*="padding: 56px 32px"][style*="background: #DCE7FB"]{display:none !important}
+  #philosophy>div:first-child{padding:52px 20px !important}
+  #philosophy>div:nth-child(2){padding:32px 20px 12px !important}
+  #coaches{padding:52px 20px 44px !important}
+  .c-head{flex-direction:column !important;align-items:flex-start !important;gap:20px !important}
+  .grp{width:100% !important;height:200px !important;transform:rotate(1deg) !important;border-width:6px !important}
+  #coaches .bar>div[style*="border-radius: 20px"]{padding:14px !important;gap:10px !important}
+  .line{padding:0 20px 60px 20px !important;gap:18px !important}
+  .pin{flex-basis:200px !important}
+  .pol-n{font-size:17px !important}
+  .line-wrap{margin:0 -20px !important}
+  .g5{border-top:0 !important;padding:0 20px 28px}
+  #philosophy>div:nth-child(2){padding:32px 20px 6px !important}
+  .val{padding:0 !important;background:none !important;border:0 !important;gap:0 !important}
+  .vbtn{pointer-events:auto;flex-direction:row;align-items:center;gap:12px;width:100%;box-sizing:border-box;padding:12px 0;cursor:pointer}
+  .vbtn>span:first-child{flex:none;width:30px !important;height:30px !important;font-size:11px !important}
+  .vbtn h3{font-size:19px !important}
+  .vpm{display:block;margin-left:auto;font-size:24px;line-height:1;font-weight:300}
+  .val>:not(.vbtn){display:none !important}
+  .val.on>:not(.vbtn){display:block !important;padding:0 0 12px 42px}
+  #coaches [role="group"]{flex-wrap:wrap !important;overflow:visible !important;margin:0 !important;padding:0 !important;gap:6px !important}
+  .chip{font-size:12px !important;padding:7px 12px !important}
+}
+.vbtn{all:unset;display:flex;flex-direction:column;align-items:flex-start;gap:14px;pointer-events:none}
+.vpm{display:none}
+</style>
+</helmet>
+
+<div style="font-family: Figtree, system-ui, sans-serif; color: #10316B; background: #FFFFFF">
+
+  <dc-import name="SiteHeader" active="about" hint-size="100%,66px"></dc-import>
+
+  <!-- HERO -->
+  <section class="stack" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-bottom: 1px solid #10316B">
+    <div class="cell" style="display: flex; flex-direction: column; justify-content: center; gap: 22px; padding: 80px 56px; border-right: 1px solid #10316B; position: relative">
+      <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">About us</span>
+      <h1 class="hero-h" style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 64px; line-height: 1.04; letter-spacing: -0.04em">Built by two coaches who rebuilt their own bodies.</h1>
+      <p style="margin: 0; font-size: 19px; line-height: 1.6; max-width: 520px; width: 585px; height: 135px">Jasmine and Jay opened The Beacon Movement in <b>[February 2023]</b> to be more than a fitness studio—by bringing Pilates and gymnastics under one roof as SEA"s first studio to do so, helping adults achieve peak performance while prioritising injury prevention and recovery.</p>
+      
+    </div>
+    <div style="position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 56px 32px; background: #DCE7FB">
+      <svg aria-hidden="true" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" style="position: absolute; inset: 0; width: 100%; height: 100%"></svg>
+      
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section id="philosophy" style="border-bottom: 1px solid #10316B">
+    <div style="background: #10316B; color: #FFFFFF; padding: 96px 56px; display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center">
+      <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #FFE867">Our philosophy</span>
+      <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 52px; line-height: 1.05; letter-spacing: -0.03em">A beacon for when you feel stuck.</h2>
+      <p style="margin: 0; max-width: 820px; font-size: 20px; line-height: 1.6; width: 874px">We believe physical freedom is for everyone. Whether you're recovering, strengthening or chasing a new skill, we guide you forward with proper form, safe progression and a plan built around your body. Any age, any gender, any body type. Every milestone counts.&nbsp;&nbsp;<br><br>We prioritise longevity and sustainability, ensuring every step of your journey is safe, mindful, and empowering. Proper form, alignment, and progression aren’t just techniques—they are our promise to help you build a body that feels capable, resilient, and free from limitations.</p>
+    </div>
+    <div style="padding: 56px 48px 24px"><span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Our values</span></div>
+    <div class="g5" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); border-top: 1px solid #10316B">
+      <div class="cell val {{vc.v1}}" style="padding: 36px 28px 44px; display: flex; flex-direction: column; gap: 14px; border-right: 1px solid #10316B"><button type="button" class="vbtn" onClick="{{vt.v1}}" aria-expanded="{{vo.v1}}"><span style="width: 36px; height: 36px; border-radius: 50%; background: #FFE867; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 600; font-size: 13px">01</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.02em">Empathy</h3><span class="vpm" aria-hidden="true">{{vs.v1}}</span></button><div style="margin: 0; font-size: 16px; line-height: 1.6">When you speak, we genuinely listen, understand and experience your feelings, providing you a strong support system at the same time.<div><br></div></div></div>
+      <div class="cell val {{vc.v2}}" style="padding: 36px 28px 44px; display: flex; flex-direction: column; gap: 14px; border-right: 1px solid #10316B; background: #F2F7FF"><button type="button" class="vbtn" onClick="{{vt.v2}}" aria-expanded="{{vo.v2}}"><span style="width: 36px; height: 36px; border-radius: 50%; background: #FFE867; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 600; font-size: 13px">02</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.02em">Overcome barriers</h3><span class="vpm" aria-hidden="true">{{vs.v2}}</span></button><p style="margin: 0; font-size: 16px; line-height: 1.6">Age, injury and doubt are starting points, not stop signs.&nbsp;We adjust according to how you learn and grow.</p></div>
+      <div class="cell val {{vc.v3}}" style="padding: 36px 28px 44px; display: flex; flex-direction: column; gap: 14px; border-right: 1px solid #10316B"><button type="button" class="vbtn" onClick="{{vt.v3}}" aria-expanded="{{vo.v3}}"><span style="width: 36px; height: 36px; border-radius: 50%; background: #FFE867; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 600; font-size: 13px">03</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.02em">Honesty</h3><span class="vpm" aria-hidden="true">{{vs.v3}}</span></button><p style="margin: 0; font-size: 16px; line-height: 1.6">We answer and guide you to the best of our capabilities; if there is something is out of our circle of competence, we will be honest as well.</p></div>
+      <div class="cell val {{vc.v4}}" style="padding: 36px 28px 44px; display: flex; flex-direction: column; gap: 14px; border-right: 1px solid #10316B; background: #F2F7FF"><button type="button" class="vbtn" onClick="{{vt.v4}}" aria-expanded="{{vo.v4}}"><span style="width: 36px; height: 36px; border-radius: 50%; background: #FFE867; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 600; font-size: 13px">04</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.02em">Accountability</h3><span class="vpm" aria-hidden="true">{{vs.v4}}</span></button><p style="margin: 0; font-size: 16px; line-height: 1.6">We are accountable for your progress and our own actions. Every session has a purpose, and we track your progress and guide you in the right direction.</p></div>
+      <div class="val {{vc.v5}}" style="padding: 36px 28px 44px; display: flex; flex-direction: column; gap: 14px; background: #DCE7FB"><button type="button" class="vbtn" onClick="{{vt.v5}}" aria-expanded="{{vo.v5}}"><span style="width: 36px; height: 36px; border-radius: 50%; background: #FFE867; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 600; font-size: 13px">05</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 24px; letter-spacing: -0.02em">Enjoyment</h3><span class="vpm" aria-hidden="true">{{vs.v5}}</span></button><p style="margin: 0; font-size: 16px; line-height: 1.6">We know there are days you don't feel 100% physically. But we'll do our best to keep it fun, with small wins and a few cold jokes along the way.</p></div>
+    </div>
+  </section>
+
+  <!-- COACHES -->
+  <section id="coaches" style="background: #F2F7FF; padding: 88px 48px 72px; border-bottom: 1px solid #10316B">
+    <input type="radio" name="cf" id="cf-all" class="flt" checked="">
+    <input type="radio" name="cf" id="cf-rehab" class="flt">
+    <input type="radio" name="cf" id="cf-spine" class="flt">
+    <input type="radio" name="cf" id="cf-natal" class="flt">
+    <input type="radio" name="cf" id="cf-skills" class="flt">
+    <input type="radio" name="cf" id="cf-mob" class="flt">
+    <input type="radio" name="cf" id="cf-food" class="flt">
+
+    <div class="bar" style="display: flex; flex-direction: column; gap: 28px; margin-bottom: 40px">
+      <div class="c-head"><div style="display: flex; flex-direction: column; gap: 14px">
+        <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Coaches</span>
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap"><h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 52px; line-height: 1.05; letter-spacing: -0.03em">Your coaches.</h2></div>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 720px">Pilates teachers, gymnastics coaches and dietitians, trained across rehab, women's health, scoliosis and adult skill work.</p>
+      </div>
+      <img class="grp" src="/assets/55dd088f93cb94533885861e73a3ef39.jpg" alt="The coaching team stretching over hurdles on a running track">
+      </div>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 18px 20px; background: #FFFFFF; border: 1px solid #10316B; border-radius: 20px">
+        <span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 18px; letter-spacing: -0.01em; margin-right: 6px">I'm looking for help with</span>
+        <div role="group" aria-label="Filter coaches by need" style="display: flex; flex-wrap: wrap; gap: 8px">
+          <label for="cf-all" class="chip l-all">Anything</label>
+          <label for="cf-rehab" class="chip l-rehab">[An injury]</label>
+          <label for="cf-spine" class="chip l-spine">[My back or spine]</label>
+          <label for="cf-natal" class="chip l-natal">[Pregnancy and after]</label>
+          <label for="cf-skills" class="chip l-skills">[A gymnastics skill]</label>
+          <label for="cf-mob" class="chip l-mob">[Mobility and ageing well]</label>
+          <label for="cf-food" class="chip l-food">[Nutrition]</label>
+        </div>
+      </div>
+    </div>
+
+    <div class="line-wrap" tabindex="0" aria-label="Coaches">
+      <div class="cat" aria-hidden="true"><svg viewBox="0 0 1000 44" preserveAspectRatio="none"><path d="M0 2 Q500 82 1000 2"></path></svg></div>
+      <div class="line">
+        <article class="pin fd rehab spine natal" style="--sag:18px; --r:-4deg; --d:18px">
+          <span class="str" aria-hidden="true"></span><span class="peg" aria-hidden="true"></span>
+          <button type="button" class="pol" onClick="{{op.c0}}" aria-label="View profile: Jasmine Lee">
+            <span class="pol-top"><span>Founder</span><span>#01</span></span>
+            <span class="pol-ph"><img src="/assets/1e1fbe1fbca306ac2574155a94bdee5f.webp" alt="Portrait of Jasmine Lee"></span>
+            <span class="pol-n">Jasmine Lee</span>
+            <span class="pol-r">Co-founder · Pilates</span>
+            <span class="pol-f"><span>View profile</span></span>
+          </button>
+        </article>
+        <article class="pin fd rehab skills" style="--sag:35px; --r:2.5deg; --d:40px">
+          <span class="str" aria-hidden="true"></span><span class="peg" aria-hidden="true"></span>
+          <button type="button" class="pol" onClick="{{op.c1}}" aria-label="View profile: Jay Ding">
+            <span class="pol-top"><span>Founder</span><span>#02</span></span>
+            <span class="pol-ph"><img src="/assets/3285d5aeeeccbad637a23b7f4f750b82.webp" alt="Portrait of Jay Ding"></span>
+            <span class="pol-n">Jay Ding</span>
+            <span class="pol-r">Co-founder · Gymnastics</span>
+            <span class="pol-f"><span>View profile</span></span>
+          </button>
+        </article>
+        <article class="pin mob" style="--sag:40px; --r:-1.5deg; --d:26px">
+          <span class="str" aria-hidden="true"></span><span class="peg" aria-hidden="true"></span>
+          <button type="button" class="pol" onClick="{{op.c2}}" aria-label="View profile: Lau Jia Qi">
+            <span class="pol-top"><span>Coach</span><span>#03</span></span>
+            <span class="pol-ph"><img src="/assets/c0af2bcefcf91be92a3b46f3d433cc58.webp" alt="Portrait of Lau Jia Qi"></span>
+            <span class="pol-n">Lau Jia Qi</span>
+            <span class="pol-r">Pilates</span>
+            <span class="pol-f"><span>View profile</span></span>
+          </button>
+        </article>
+        <article class="pin skills" style="--sag:34px; --r:3.5deg; --d:48px">
+          <span class="str" aria-hidden="true"></span><span class="peg" aria-hidden="true"></span>
+          <button type="button" class="pol" onClick="{{op.c3}}" aria-label="View profile: Marcus Teo">
+            <span class="pol-top"><span>Coach</span><span>#04</span></span>
+            <span class="pol-ph"><img src="/assets/c659c2c03ee9169af5772296c9d216de.webp" alt="Portrait of Marcus Teo"></span>
+            <span class="pol-n">Marcus Teo</span>
+            <span class="pol-r">Gymnastics</span>
+            <span class="pol-f"><span>View profile</span></span>
+          </button>
+        </article>
+        <article class="pin rehab natal mob" style="--sag:17px; --r:-3deg; --d:22px">
+          <span class="str" aria-hidden="true"></span><span class="peg" aria-hidden="true"></span>
+          <button type="button" class="pol" onClick="{{op.c4}}" aria-label="View profile: Wilda Kua">
+            <span class="pol-top"><span>Coach</span><span>#05</span></span>
+            <span class="pol-ph"><img src="/assets/62ae91ba707182075b8d8e8777da5144.webp" alt="Portrait of Wilda Kua"></span>
+            <span class="pol-n">Wilda Kua</span>
+            <span class="pol-r">Pilates</span>
+            <span class="pol-f"><span>View profile</span></span>
+          </button>
+        </article>
+        <article class="pin rehab spine natal" style="--sag:0px; --r:1.5deg; --d:44px">
+          <span class="str" aria-hidden="true"></span><span class="peg" aria-hidden="true"></span>
+          <button type="button" class="pol" onClick="{{op.c5}}" aria-label="View profile: Cheryl Lim">
+            <span class="pol-top"><span>Coach</span><span>#06</span></span>
+            <span class="pol-ph"><img src="/assets/3198ac031ae96cd26bd37f9184f4e0fe.webp" alt="Portrait of Cheryl Lim"></span>
+            <span class="pol-n">Cheryl Lim</span>
+            <span class="pol-r">Pilates</span>
+            <span class="pol-f"><span>View profile</span></span>
+          </button>
+        </article>
+        <article class="pin skills" style="--sag:0px; --r:-2.5deg; --d:30px">
+          <span class="str" aria-hidden="true"></span><span class="peg" aria-hidden="true"></span>
+          <button type="button" class="pol" onClick="{{op.c6}}" aria-label="View profile: Soon Chen Xuan">
+            <span class="pol-top"><span>Coach</span><span>#07</span></span>
+            <span class="pol-ph"><img src="/assets/4b3c4e7aee97e5e7185be300ef0e87c2.webp" alt="Portrait of Soon Chen Xuan"></span>
+            <span class="pol-n">Soon Chen Xuan</span>
+            <span class="pol-r">Gymnastics</span>
+            <span class="pol-f"><span>View profile</span></span>
+          </button>
+        </article>
+        <article class="pin mob" style="--sag:0px; --r:3deg; --d:52px">
+          <span class="str" aria-hidden="true"></span><span class="peg" aria-hidden="true"></span>
+          <button type="button" class="pol" onClick="{{op.c7}}" aria-label="View profile: Mag">
+            <span class="pol-top"><span>Coach</span><span>#08</span></span>
+            <span class="pol-ph"><img src="/assets/c728f546234a1f3337787d7a684098b4.webp" alt="Portrait of Mag"></span>
+            <span class="pol-n">Mag</span>
+            <span class="pol-r">Pilates</span>
+            <span class="pol-f"><span>View profile</span></span>
+          </button>
+        </article>
+        <article class="pin food" style="--sag:0px; --r:-1deg; --d:24px">
+          <span class="str" aria-hidden="true"></span><span class="peg" aria-hidden="true"></span>
+          <button type="button" class="pol" onClick="{{op.c8}}" aria-label="View profile: Sherllie Kartika">
+            <span class="pol-top"><span>Coach</span><span>#09</span></span>
+            <span class="pol-ph"><img src="/assets/5b252378202f787fc50b9b3d2ce23332.webp" alt="Portrait of Sherllie Kartika"></span>
+            <span class="pol-n">Sherllie Kartika</span>
+            <span class="pol-r">Dietitian</span>
+            <span class="pol-f"><span>View profile</span></span>
+          </button>
+        </article>
+      </div>
+    </div>
+    <p style="margin: 8px 0 0; font-size: 13px; letter-spacing: .06em; text-transform: uppercase">Tap a portrait for the full profile</p>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories" style="position: relative; padding: 88px 48px 40px; border-bottom: 1px solid #10316B; overflow: hidden">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Stories</span>
+        <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 52px; line-height: 1.05; letter-spacing: -0.03em">They started where you are.</h2>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6">In their own words, and on camera.</p>
+      </div>
+      <span aria-hidden="true" style="display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Scroll for more <span style="width: 44px; height: 44px; border-radius: 50%; background: #FFE867; display: flex; align-items: center; justify-content: center; font-size: 18px">→</span></span>
+    </div>
+    <div class="tiles" tabindex="0" aria-label="Client stories">
+      <article class="tl b1" style="--r:-1.5deg; --y:0px">
+        <span class="top"><span class="who"><span class="av" aria-hidden="true">E</span><span class="nm">Elfred<span class="tg">Rehab</span></span></span></span>
+        <span><h3>Running pain-free after a sprained ankle.</h3><blockquote>"Now, I can run like nobody's business without pain!"</blockquote></span>
+      </article>
+      <a class="tl reel" href="#reel" aria-label="Watch the case study reel" style="--r:1.5deg; --y:44px">
+        <img src="/assets/5844b806f79598f52eef6423f7fb8a9e.jpg" alt="Placeholder cover for a client case study reel">
+        <span class="rl-top"><span>Case study</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><path d="M3 9h18M9 3l3 6M15 3l3 6"></path><path d="M10.5 12.5v5l4-2.5z" fill="#FFFFFF"></path></svg></span>
+        <span class="rl-play" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span>
+        <span class="rl-bot"><h3>Zero gymnastics to muscle-ups in under a year.</h3><span class="rl-who"><span class="av" aria-hidden="true">M</span>Melvyn · Performance</span></span>
+      </a>
+      <article class="tl gr" style="--r:1deg; --y:10px">
+        <span class="top"><span class="who"><span class="av" aria-hidden="true">W</span><span class="nm">Wendy<span class="tg">Prehab</span></span></span></span>
+        <span><h3>Jogging again, with osteoporosis.</h3><blockquote>"I can now jog again, squat, and do a dead hang."</blockquote></span>
+      </article>
+      <article class="tl b2" style="--r:-1deg; --y:56px">
+        <span class="top"><span class="who"><span class="av" aria-hidden="true">L</span><span class="nm">Lindsey<span class="tg">Performance</span></span></span></span>
+        <span><h3>Front flips and handsprings, as a couple.</h3><blockquote>"My husband and I have gained so much strength."</blockquote></span>
+      </article>
+    </div>
+  </section>
+
+  <dc-import name="Closing" label="Try your first class · $27" href="/group-classes" hint-size="100%,480px"></dc-import>
+  <dc-import name="SiteFooter" hint-size="100%,240px"></dc-import>
+
+  <dc-import name="WhatsAppFab" hint-size="150px,56px"></dc-import>
+  <sc-if value="{{coachOpen}}" hint-placeholder-val="{{false}}">
+    <div role="presentation" style="position: fixed; inset: 0; z-index: 100; background: rgba(0,0,0,.6); overflow-y: auto">
+      <sc-if value="{{m.c0}}" hint-placeholder-val="{{false}}"><dc-import name="CoachJasmine" on-close="{{closeCoach}}" on-prev="{{prevCoach}}" on-next="{{nextCoach}}" hint-size="100%,720px"></dc-import></sc-if>
+      <sc-if value="{{m.c1}}" hint-placeholder-val="{{false}}"><dc-import name="CoachJay" on-close="{{closeCoach}}" on-prev="{{prevCoach}}" on-next="{{nextCoach}}" hint-size="100%,720px"></dc-import></sc-if>
+      <sc-if value="{{m.c2}}" hint-placeholder-val="{{false}}"><dc-import name="CoachJiaqi" on-close="{{closeCoach}}" on-prev="{{prevCoach}}" on-next="{{nextCoach}}" hint-size="100%,720px"></dc-import></sc-if>
+      <sc-if value="{{m.c3}}" hint-placeholder-val="{{false}}"><dc-import name="CoachMarcus" on-close="{{closeCoach}}" on-prev="{{prevCoach}}" on-next="{{nextCoach}}" hint-size="100%,720px"></dc-import></sc-if>
+      <sc-if value="{{m.c4}}" hint-placeholder-val="{{false}}"><dc-import name="CoachWilda" on-close="{{closeCoach}}" on-prev="{{prevCoach}}" on-next="{{nextCoach}}" hint-size="100%,720px"></dc-import></sc-if>
+      <sc-if value="{{m.c5}}" hint-placeholder-val="{{false}}"><dc-import name="CoachCheryl" on-close="{{closeCoach}}" on-prev="{{prevCoach}}" on-next="{{nextCoach}}" hint-size="100%,720px"></dc-import></sc-if>
+      <sc-if value="{{m.c6}}" hint-placeholder-val="{{false}}"><dc-import name="CoachChenxuan" on-close="{{closeCoach}}" on-prev="{{prevCoach}}" on-next="{{nextCoach}}" hint-size="100%,720px"></dc-import></sc-if>
+      <sc-if value="{{m.c7}}" hint-placeholder-val="{{false}}"><dc-import name="CoachMag" on-close="{{closeCoach}}" on-prev="{{prevCoach}}" on-next="{{nextCoach}}" hint-size="100%,720px"></dc-import></sc-if>
+      <sc-if value="{{m.c8}}" hint-placeholder-val="{{false}}"><dc-import name="CoachSherllie" on-close="{{closeCoach}}" on-prev="{{prevCoach}}" on-next="{{nextCoach}}" hint-size="100%,720px"></dc-import></sc-if>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7400}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { coach: -1 };
+  }
+  componentDidMount() {
+    const h = (window.location.hash || '').slice(1);
+    if (h) setTimeout(() => { const t = document.getElementById(h); if (t) t.scrollIntoView(); }, 300);
+    const wrap = document.querySelector('.line-wrap');
+    if (!wrap) return;
+    const calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const S = 40;
+    const st = [];
+    wrap.querySelectorAll('.pin').forEach((el, i) => st.push({ el, th: 0, w: 0, L: 0.85 + (i % 4) * 0.12 }));
+    let last = wrap.scrollLeft, vPrev = 0, raf = 0;
+    const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+    const step = () => {
+      raf = 0;
+      const sl = wrap.scrollLeft, v = sl - last, a = v - vPrev;
+      last = sl; vPrev = v;
+      const W = wrap.clientWidth, wl = wrap.getBoundingClientRect().left;
+      let live = Math.abs(v) > 0.05;
+      for (const s of st) {
+        const r = s.el.getBoundingClientRect();
+        if (!r.width) continue;
+        const u = clamp((r.left + r.width / 2 - wl) / W, 0, 1);
+        s.el.style.setProperty('--sag', (S * 4 * u * (1 - u)).toFixed(1) + 'px');
+        if (calm) continue;
+        const k = 0.05 / s.L;
+        s.w += k * (clamp(-v * 0.15, -3, 3) - s.th) - 0.07 * s.w - 0.17 * a / s.L;
+        s.th = clamp(s.th + s.w, -5, 5);
+        s.el.style.setProperty('--sw', s.th.toFixed(2) + 'deg');
+        if (Math.abs(s.th) > 0.04 || Math.abs(s.w) > 0.02) live = true;
+      }
+      if (live) raf = requestAnimationFrame(step);
+    };
+    const kick = () => { if (!raf) raf = requestAnimationFrame(step); };
+    wrap.addEventListener('scroll', kick, { passive: true });
+    window.addEventListener('resize', kick);
+    const sec = document.getElementById('coaches');
+    if (sec) sec.addEventListener('change', () => setTimeout(kick, 30));
+    kick();
+    setTimeout(kick, 400);
+  }
+  renderVals() {
+    const N = 9, cur = this.state.coach;
+    const go = (i) => this.setState({ coach: (i + N) % N });
+    const op = {}, m = {};
+    const vo = {}, vc = {}, vs = {}, vt = {}, vals = this.state.vals || {};
+    for (let i = 1; i <= 5; i++) {
+      const k = 'v' + i, isOn = !!vals[k];
+      vo[k] = isOn; vc[k] = isOn ? 'on' : ''; vs[k] = isOn ? '\u2212' : '+';
+      vt[k] = () => this.setState({ vals: Object.assign({}, this.state.vals || {}, { [k]: !((this.state.vals || {})[k]) }) });
+    }
+    for (let i = 0; i < N; i++) { op['c' + i] = () => go(i); m['c' + i] = cur === i; }
+    return {
+      op: op, m: m,
+      coachOpen: cur > -1,
+      vo: vo, vc: vc, vs: vs, vt: vt,
+      closeCoach: () => this.setState({ coach: -1 }),
+      prevCoach: () => go(cur - 1),
+      nextCoach: () => go(cur + 1)
+    };
+  }
+}
+</script>
+</body>
+</html>

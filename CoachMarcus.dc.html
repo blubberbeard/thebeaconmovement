@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Coach profile · Marcus Teo</title>
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600&amp;family=Figtree:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.cnav{flex:none;width:56px;height:56px;border-radius:50%;background:#FFFFFF;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.cnav:hover{opacity:1;background:#FFE867}
+a{color:inherit}
+.cr{margin:0;padding:0;list-style:none;font-size:14px;line-height:1.45}
+.cr li{padding:8px 0;border-top:1px solid #DCE7FB}
+@media (max-width:600px){
+.cwrap{padding:16px !important;flex-wrap:wrap;align-content:center;gap:12px !important}
+.cdlg{order:0;height:auto !important;max-height:calc(100vh - 100px);grid-template-columns:minmax(0,1fr) !important;overflow-y:auto}
+.cdlg>div:nth-child(2){height:auto}
+.cdlg>div:nth-child(2)>img{height:auto !important;object-fit:contain !important}
+.cdlg>div:nth-child(2)>div{height:300px !important}
+.cdlg>div:nth-child(3){padding:24px 20px 28px !important;overflow:visible !important}
+.cdlg h2{font-size:30px !important}
+.cdlg p{font-size:16px !important}
+.cnav{order:1;width:48px !important;height:48px !important}
+}
+</style>
+</helmet>
+<div class="cwrap" style="background: {{bg}}; font-family: Figtree, system-ui, sans-serif; color: #10316B; min-height: 100vh; box-sizing: border-box; padding: 40px; display: flex; align-items: center; justify-content: center; gap: 24px">
+  <sc-if value="{{alone}}" hint-placeholder-val="{{true}}"><a class="cnav" href="/about#coaches" aria-label="Previous coach: Lau Jia Qi"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19" fill="none" stroke="#10316B" stroke-width="2" stroke-linecap="round"></path></svg></a></sc-if><sc-if value="{{inside}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{prev}}" aria-label="Previous coach: Lau Jia Qi" class="cnav" style="border: 0; padding: 0; font: inherit; cursor: pointer; "><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19" fill="none" stroke="#10316B" stroke-width="2" stroke-linecap="round"></path></svg></button></sc-if>
+  <div class="cdlg" role="dialog" aria-modal="true" aria-label="Marcus Teo" style="position: relative; width: 100%; max-width: 880px; height: 640px; display: grid; grid-template-columns: 340px minmax(0, 1fr); background: #FFFFFF; box-shadow: 0 30px 80px rgba(0,0,0,.3)">
+    <sc-if value="{{alone}}" hint-placeholder-val="{{true}}"><a href="/about#coaches" aria-label="Close profile" style="position: absolute; top: 16px; right: 16px; z-index: 2; width: 44px; height: 44px; border-radius: 50%; background: #10316B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 22px">×</a></sc-if><sc-if value="{{inside}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{close}}" aria-label="Close profile" style="border: 0; padding: 0; font: inherit; cursor: pointer; position: absolute; top: 16px; right: 16px; z-index: 2; width: 44px; height: 44px; border-radius: 50%; background: #10316B; color: #FFFFFF; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 22px">×</button></sc-if>
+    <div style="position: relative; background: #DCE7FB"><img src="/assets/c659c2c03ee9169af5772296c9d216de.webp" alt="Portrait of Marcus Teo" style="display: block; width: 100%; height: 100%; object-fit: cover"><span style="position: absolute; left: 16px; top: 16px; background: #FFFFFF; font-size: 11px; font-weight: 700; letter-spacing: .14em; padding: 6px 10px">#04</span></div>
+    <div style="padding: 44px 44px 36px; overflow-y: auto; display: flex; flex-direction: column; gap: 18px">
+      <span style="font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #0B409C">Gymnastics</span>
+      <h2 style="margin: -6px 0 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 44px; line-height: 1.05; letter-spacing: -0.03em">Marcus Teo</h2>
+      <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase">Known for</span><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="font-size: 13px; font-weight: 700; padding: 7px 14px; border-radius: 999px; background: #FFE867">Handstands</span><span style="font-size: 13px; font-weight: 700; padding: 7px 14px; border-radius: 999px; background: #FFE867">Cartwheels</span><span style="font-size: 13px; font-weight: 700; padding: 7px 14px; border-radius: 999px; background: #FFE867">Backflips</span></div></div>
+      <p style="margin: 0; font-size: 17px; line-height: 1.6">A shy six-year-old who clung to his parents at his first class, Marcus went on to train in gymnastics for 11 years. He's a Singapore Gymnastics–accredited coach and NCSF personal trainer who has coached at UWC South East Asia and Tanglin Trust. His one rule: balance, never overtraining.</p>
+      
+      <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase">Credentials</span><ul class="cr"><li>Men's Artistic Gymnastics Intermediate Coach (Singapore Gymnastics)</li><li>Fundamental Gymnastic Coach Accreditation</li><li>General Gymnastics (Singapore Gymnastics)</li><li>Certified Personal Trainer (NCSF)</li><li>Coached at UWC South East Asia, Tanglin Trust School, Marvel Gymnastics</li></ul></div>
+      <a href="/personal-training" style="align-self: flex-start; margin-top: 4px; background: #FFE867; color: #10316B; text-decoration: none; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 13px 22px; border-radius: 999px">Train with Marcus</a>
+    </div>
+  </div>
+  <sc-if value="{{alone}}" hint-placeholder-val="{{true}}"><a class="cnav" href="/about#coaches" aria-label="Next coach: Wilda Kua"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19" fill="none" stroke="#10316B" stroke-width="2" stroke-linecap="round"></path></svg></a></sc-if><sc-if value="{{inside}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{next}}" aria-label="Next coach: Wilda Kua" class="cnav" style="border: 0; padding: 0; font: inherit; cursor: pointer; "><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19" fill="none" stroke="#10316B" stroke-width="2" stroke-linecap="round"></path></svg></button></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"onClose":{"editor":null},"onPrev":{"editor":null},"onNext":{"editor":null},"$preview":{"width":960,"height":720}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const inside = typeof this.props.onClose === 'function';
+    const noop = () => {};
+    return {
+      inside: inside,
+      alone: !inside,
+      bg: inside ? 'transparent' : 'rgba(0,0,0,.6)',
+      close: this.props.onClose || noop,
+      prev: this.props.onPrev || noop,
+      next: this.props.onNext || noop
+    };
+  }
+}
+</script>
+</body>
+</html>
