@@ -14,18 +14,32 @@
 body{margin:0}
 a{color:inherit}a:hover{opacity:.8}
 @media (max-width:860px){.stack{grid-template-columns:minmax(0,1fr) !important}.cell{border-right:0 !important;border-bottom:1px solid #10316B}}
+@media (max-width:600px){
+  #book>.cell{padding:32px 20px !important;gap:12px !important}
+  #book h2{font-size:29px !important;line-height:1.03 !important}
+  #book .cell>p{font-size:16px !important;line-height:1.4 !important}
+  #book .cta{flex-direction:column !important;align-items:stretch !important;gap:8px !important;margin-top:4px !important}
+  #book .cta>a{text-align:center;font-size:11px !important;padding:14px 16px !important}
+  #book .cta>a:nth-child(2){padding:13px 16px !important}
+  #book .cta>a.team{font-size:12px !important;padding:6px 0 !important;font-weight:400 !important;letter-spacing:0 !important;text-transform:none !important}
+  #book .find{padding:28px 20px !important;gap:12px !important;justify-content:flex-start !important}
+  #book .find>span{font-size:10px !important}
+  #book .find>div{gap:5px !important;font-size:14px !important;line-height:1.38 !important}
+  #book .find>div>span:first-child{font-size:16px !important;line-height:1.25 !important}
+}
 </style>
 </helmet>
 <section id="book" class="stack" style="font-family: Figtree, system-ui, sans-serif; color: #10316B; display: grid; grid-template-columns: 2fr 1fr; border-bottom: 1px solid #10316B">
   <div class="cell" style="background: #0B409C; color: #FFFFFF; padding: 72px 48px; display: flex; flex-direction: column; gap: 24px; border-right: 1px solid #10316B">
     <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 60px; line-height: 1.02; letter-spacing: -0.03em">The first step is the hardest. <span style="color: #FFE867">We'll spot you.</span></h2>
     <p style="margin: 0; font-size: 17px; line-height: 1.6; max-width: 560px">Not sure where to start? Book a $27 group class, or send us a question and a coach will point you to the right one.</p>
-    <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 8px">
+    <div class="cta" style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 8px">
       <a href="{{href}}" style="background: #FFE867; color: #10316B; text-decoration: none; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 15px 22px; border-radius: 999px">{{label}}</a>
       <a href="https://wa.me/6580602612" style="border: 1.5px solid #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 14px 22px; border-radius: 999px">WhatsApp a question</a>
+      <a class="team" href="/corporate-wellness" style="font-size: 14px">Bringing a team? Talk to us</a>
     </div>
   </div>
-  <div style="background: #F2F7FF; padding: 72px 40px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+  <div class="find" style="background: #F2F7FF; padding: 72px 40px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
     <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Find us</span>
     <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.45">
       <span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">11 Yan Kit Road, Level 3<br>Singapore 088263</span>
@@ -37,12 +51,12 @@ a{color:inherit}a:hover{opacity:.8}
   </div>
 </section>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"label":{"editor":"text","default":"Try your first class · $27"},"href":{"editor":"text","default":"/group-classes"},"$preview":{"width":1440,"height":480}}'>
+<script type="text/x-dc" data-dc-script data-props='{"label":{"editor":"text","default":"Try your first class · $27"},"href":{"editor":"text","default":"https://docs.google.com/forms/d/e/1FAIpQLSe1Y7i62eIH24ftgHan2fztn5tZ3Bb_HaMScw_NcSJRHBc_Gw/viewform"},"$preview":{"width":1440,"height":480}}'>
 class Component extends DCLogic {
   renderVals() {
     return {
       label: this.props.label ?? 'Try your first class · $27',
-      href: this.props.href ?? '/group-classes'
+      href: this.props.href ?? 'https://docs.google.com/forms/d/e/1FAIpQLSe1Y7i62eIH24ftgHan2fztn5tZ3Bb_HaMScw_NcSJRHBc_Gw/viewform'
     };
   }
 }

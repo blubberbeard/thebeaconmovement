@@ -36,6 +36,8 @@ a{color:inherit}a:hover{opacity:.85}
 .jump:hover{opacity:1}
 .jump:hover::after{background:rgba(0,0,0,.4)}
 .jump:hover img{transform:scale(1.05)}
+.jump img.z20{transform:scale(1.2)}
+.jump:hover img.z20{transform:scale(1.26)}
 
 /* classes */
 .classes{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);background:#F2F7FF;border-bottom:1px solid #10316B}
@@ -225,7 +227,7 @@ a{color:inherit}a:hover{opacity:.85}
   .bk-web{padding:20px !important}
   .classes .list>.eyebrow{display:none}
   .h2{font-size:28px !important;line-height:1.1 !important}
-  .classes .list>a.btn-o[href="#timetable"]{display:none}
+  .classes .list>a.btn-o[href="#timetable"]{display:none !important}
   .bk-chat{display:none !important}
   .fg{flex-wrap:wrap !important;overflow:visible !important;margin:0 !important;padding:0 !important;gap:5px !important}
   .fg legend{float:none !important;width:100% !important;padding:0 0 2px !important}
@@ -240,6 +242,17 @@ a{color:inherit}a:hover{opacity:.85}
   .tt-co{font-size:6.5px !important;letter-spacing:.04em !important}
   .tt-ill{height:38px !important}
 }
+@media (max-width:600px){
+  a[style*="border-radius: 999px"]:not(.fab):not(.gd-btn):not(.gd-link):not(.jump):not(.chip),a.btn-y,a.btn-o:not([href="#timetable"]){display:block !important;flex:1 1 100% !important;width:100% !important;max-width:none !important;box-sizing:border-box !important;align-self:stretch !important;text-align:center !important;font-size:11px !important;letter-spacing:0.08em !important;padding:14px 16px !important;margin-left:0 !important;margin-right:0 !important}
+  :is(div,p,span):not([style*="flex-direction: column"]):not(.list):not(.bk-tx):not(.pj-ph):not(.glass):has(> :is(a[style*="border-radius: 999px"]:not(.fab):not(.gd-btn):not(.gd-link):not(.jump):not(.chip),a.btn-y,a.btn-o)){flex-wrap:wrap !important}
+}
+.classes .pic .gcs{position:sticky;top:48px;display:block;width:100%;aspect-ratio:3/4;overflow:hidden;background:#DCE7FB}
+.classes .pic .gcs img{position:absolute !important;inset:0 !important;width:100% !important;height:100% !important;aspect-ratio:auto !important;object-fit:cover;opacity:0;animation:gcfade 7.5s linear infinite both}
+.classes .pic .gcs img:first-child{opacity:1}
+@keyframes gcfade{0%{opacity:0}3%{opacity:1}20%{opacity:1}23%{opacity:0}100%{opacity:0}}
+@media (max-width:860px){.classes .pic .gcs{position:static;aspect-ratio:auto;height:360px}}
+@media (max-width:600px){.classes .pic .gcs{height:220px !important}}
+@media (prefers-reduced-motion:reduce){.classes .pic .gcs img{animation:none;opacity:0}.classes .pic .gcs img:first-child{opacity:1}}
 </style>
 </helmet>
 
@@ -249,14 +262,14 @@ a{color:inherit}a:hover{opacity:.85}
 
   <!-- JUMP LINKS -->
   <nav class="jumps" aria-label="Group classes">
-    <div><a class="jump" href="#classes"><img src="/assets/234321b656771e6adfa9b3680ab458e1.jpg" alt=""><span>Classes</span></a></div>
-    <div><a class="jump" href="#timetable"><img src="/assets/31c3163c92f5c53e34413d3ba7465615.jpg" alt=""><span>Schedule</span></a></div>
-    <div><a class="jump" href="#pricing"><img src="/assets/5844b806f79598f52eef6423f7fb8a9e.jpg" alt=""><span>Pricing</span></a></div>
+    <div><a class="jump" href="#classes"><img class="z20" src="/assets/ad56fc40b1b4c5e737cf243e5efd49ef.jpg" alt="" style="object-position: 65% 50%"><span>Classes</span></a></div>
+    <div><a class="jump" href="#timetable"><img class="z20" src="/assets/f3af483ad698eb4324d638bf38b442bc.jpg" alt="" style="object-position: 50% 45%"><span>Schedule</span></a></div>
+    <div><a class="jump" href="#pricing"><img src="/assets/50788fe5ea65a322ee5c4baa33631747.jpg" alt="" style="object-position: 38% 50%"><span>Pricing</span></a></div>
   </nav>
 
   <!-- CLASSES -->
   <section id="classes" class="classes">
-    <div class="pic"><img src="/assets/f6c8ddcf69cd40e9aa692ea570158cb8.jpg" alt="A coach guiding a student on the reformer"></div>
+    <div class="pic"><div class="gcs" role="img" aria-label="Members training in group classes"><img src="/assets/51478642dddefd4d83038d8a813d371b.jpg" alt="Three members leaning out from the wall bars" style="animation-delay: 0.0s"><img src="/assets/0df26cced4245efa79ba301fab970a74.jpg" alt="A student pressing down on the wunda chair" style="animation-delay: 1.5s"><img src="/assets/c18716dcfb1bab0f1f05e7b9ff23c1ae.jpg" alt="Two members lunging on the reformers with bands overhead" style="animation-delay: 3.0s"><img src="/assets/828b9d3063ed6bcba7b6dda3f9d0e323.jpg" alt="A coach spotting a student's handstand" style="animation-delay: 4.5s"><img src="/assets/de1abb5d2d818120edaa6ce05019b8e4.jpg" alt="A student catching a ball on the reformer" style="animation-delay: 6.0s"></div></div>
     <div class="list">
       <span class="eyebrow">Twelve classes · Two disciplines</span>
       <h2 class="h2">Find the class that fits your week.</h2>
@@ -275,7 +288,7 @@ a{color:inherit}a:hover{opacity:.85}
             <details class="cl"><summary><span class="nm">Athletic Pilates</span><span class="lv">Intermediate</span><span class="chev" aria-hidden="true"></span></summary>
               <div class="body"><p class="ln">Pilates with a jump in it.</p><p>A high-energy, full-body reformer workout that fuses jumpboard training, strength and agility, intense but joint-friendly.</p><ul><li><b>Jumpboard plyometrics</b> · low-impact jumps for power, endurance and cardio</li><li><b>Strength and stability</b> · deep core and functional strength with reformer resistance</li><li><b>Coordination and control</b> · precision and balance to move stronger and faster</li></ul><p class="who"><b>Who it's for:</b> Pilates lovers ready for more intensity, and athletes building power without joint strain.</p></div>
             </details>
-        <div class="grp"><b>Gymnastics</b><span>Max 10 per class</span></div>
+        <div class="grp"><b>Gymnastics</b><span>Max 9 per class</span></div>
             <details class="cl"><summary><span class="nm">Handstands &amp; Parallel Bar</span><span class="lv">All levels</span><span class="chev" aria-hidden="true"></span></summary>
               <div class="body"><p class="ln">Strength you can balance on.</p><p>Handstands and parallel bars for shoulders, arms, chest and core, with transitions that turn strength into skill.</p><ul><li><b>Full-body strength</b> · upper body, core and major muscle groups</li><li><b>Balance and coordination</b> · sharper body control and spatial awareness</li><li><b>Flow between movements</b> · transitions that make practice feel like an art</li><li><b>Mind-body connection</b> · focus on every muscle engagement</li></ul></div>
             </details>
@@ -309,7 +322,7 @@ a{color:inherit}a:hover{opacity:.85}
   <section id="timetable" class="tt" style="background: #FAF7F1; padding: 80px 56px 88px; border-bottom: 1px solid #10316B">
     <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 40px">
       <div style="display: flex; flex-direction: column; gap: 14px">
-        <span class="eyebrow">Weekly timetable</span>
+        <span class="eyebrow">Weekly timetable · January 2027</span>
         <h2 class="h2">Find your class, fast.</h2>
       </div>
       <div style="display: flex; gap: 20px; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase"><span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; background: #10316B"></span>Group class</span><span style="display: flex; align-items: center; gap: 8px"><span style="width: 14px; height: 14px; background: #F2C744"></span>Term pack</span></div>
@@ -361,50 +374,50 @@ a{color:inherit}a:hover{opacity:.85}
         <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c04}}"><span class="tt-n">Gymnastics Rings</span><span class="tt-co">Jay</span></div></div>
         <div class="tt-t"><b>12:00</b><span>PM</span></div>
         <div class="tt-cell"></div>
-        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c05}}"><span class="tt-n">Unstuck: Fascia &amp; Mobility</span><span class="tt-co">Lydia</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c05}}"><span class="tt-n">Pilates Strength &amp; Control</span><span class="tt-co">Oris</span></div></div>
         <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c06}}"><span class="tt-n">Pilates Dynamic Mobility</span><span class="tt-co">Jasmine</span></div></div>
         <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c07}}"><span class="tt-n">Handstands &amp; Bail Out 101</span><span class="tt-co">Jay</span></div></div>
         <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c08}}"><span class="tt-n">Full-body Strength &amp; Mobility</span><span class="tt-co">Chen Xuan</span></div></div>
-        <div class="tt-cell"></div>
-        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c09}}"><span class="tt-n">Pilates Strength &amp; Control</span><span class="tt-co">Mag</span></div></div>
-        <div class="tt-t"><b>12:30</b><span>PM</span></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c09}}"><span class="tt-n">Pilates Dynamic Mobility</span><span class="tt-co">Mag</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c10}}"><span class="tt-n">Pilates Strength &amp; Control</span><span class="tt-co">Jia Qi</span></div></div>
+        <div class="tt-t"><b>1:00</b><span>PM</span></div>
         <div class="tt-cell"></div>
         <div class="tt-cell"></div>
         <div class="tt-cell"></div>
         <div class="tt-cell"><img class="tt-ill" src="/assets/13c1fb827a11145cc6b923c2e2488806.png" alt="" style="height: 120px"></div>
         <div class="tt-cell"></div>
-        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c10}}"><span class="tt-n">Pilates Dynamic Mobility</span><span class="tt-co">Mag</span></div></div>
-        <div class="tt-cell"></div>
-        <div class="tt-t"><b>1:00</b><span>PM</span></div>
-        <div class="tt-cell"></div>
-        <div class="tt-cell"></div>
-        <div class="tt-cell"></div>
-        <div class="tt-cell"></div>
-        <div class="tt-cell"></div>
         <div class="tt-cell"></div>
         <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c11}}"><span class="tt-n">Core &amp; Backbend: Full Bridge Fundamental</span><span class="tt-co">Mag</span></div></div>
+        <div class="tt-t"><b>2:00</b><span>PM</span></div>
+        <div class="tt-cell"><img class="tt-ill" src="/assets/5e32426c9fd285da11bf8d70bd25b219.png" alt="" style="height: 70px"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"><img class="tt-ill" src="/assets/187938c75600d1d740a447b6c70dc7f6.png" alt="" style="height: 60px"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c12}}"><span class="tt-n">Pilates Dynamic Mobility</span><span class="tt-co">Jia Qi</span></div></div>
         <div class="tt-br">Break</div>
         <div class="tt-t"><b>7:00</b><span>PM</span></div>
-        <div class="tt-cell"><div class="tt-c tp" style="opacity: {{o.c12}}"><span class="tt-n">Intermediate Gymnastics Rings</span><span class="tt-co">Jay</span></div></div>
-        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c13}}"><span class="tt-n">Plyometrics &amp; Tumbling</span><span class="tt-co">Jay</span></div></div>
-        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c14}}"><span class="tt-n">Full-body Strength &amp; Mobility</span><span class="tt-co">Marcus</span></div><div class="tt-c" style="opacity: {{o.c15}}"><span class="tt-n">Athletic Pilates</span><span class="tt-co">Jasmine</span></div></div>
-        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c16}}"><span class="tt-n">Core &amp; Backbend: Bridge Kickover</span><span class="tt-co">Marcus</span></div><div class="tt-c tp" style="opacity: {{o.c17}}"><span class="tt-n">Handstands &amp; Tumbles</span><span class="tt-co">Jay</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c13}}"><span class="tt-n">Gymnastics Rings</span><span class="tt-co">Jay</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c14}}"><span class="tt-n">Plyometrics &amp; Tumbling</span><span class="tt-co">Jay</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c15}}"><span class="tt-n">Full-body Strength &amp; Mobility</span><span class="tt-co">Marcus</span></div><div class="tt-c" style="opacity: {{o.c16}}"><span class="tt-n">Athletic Pilates</span><span class="tt-co">Jasmine</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c17}}"><span class="tt-n">Core &amp; Backbend: Bridge Kickover</span><span class="tt-co">Marcus</span></div><div class="tt-c tp" style="opacity: {{o.c18}}"><span class="tt-n">Handstands &amp; Tumbles</span><span class="tt-co">Jay</span></div></div>
         <div class="tt-cell"></div>
         <div class="tt-cell"></div>
         <div class="tt-cell"><img class="tt-ill" src="/assets/068c8aafe0b25e1a67e54c718673b1db.png" alt="" style="height: 110px"></div>
         <div class="tt-t"><b>7:30</b><span>PM</span></div>
-        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c18}}"><span class="tt-n">Unstuck: Fascia &amp; Mobility</span><span class="tt-co">Lydia</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c19}}"><span class="tt-n">Release &amp; Restore: Back &amp; Shoulders</span><span class="tt-co">Oris</span></div></div>
         <div class="tt-cell"></div>
         <div class="tt-cell"></div>
         <div class="tt-cell"></div>
-        <div class="tt-cell"></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c20}}"><span class="tt-n">Release &amp; Restore: Back &amp; Shoulders</span><span class="tt-co">Jia Qi</span></div></div>
         <div class="tt-cell"></div>
         <div class="tt-cell"></div>
         <div class="tt-t"><b>8:00</b><span>PM</span></div>
-        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c19}}"><span class="tt-n">Human Flag 101 Beginner</span><span class="tt-co">Jay</span></div></div>
-        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c20}}"><span class="tt-n">Pilates Strength &amp; Control</span><span class="tt-co">Jasmine</span></div></div>
-        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c21}}"><span class="tt-n">Gymnastics Flips: Backflip &amp; Cartwheels</span><span class="tt-co">Marcus</span></div></div>
-        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c22}}"><span class="tt-n">Gymnastics Rings</span><span class="tt-co">Marcus</span></div><div class="tt-c tp" style="opacity: {{o.c23}}"><span class="tt-n">Scoliosis</span><span class="tt-co">Jasmine</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c21}}"><span class="tt-n">Push &amp; Pull Mechanics</span><span class="tt-co">Jay</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c22}}"><span class="tt-n">Pilates Strength &amp; Control</span><span class="tt-co">Jasmine</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c23}}"><span class="tt-n">Gymnastics Flips: Backflip &amp; Cartwheels</span><span class="tt-co">Marcus</span></div></div>
+        <div class="tt-cell"><div class="tt-c" style="opacity: {{o.c24}}"><span class="tt-n">Gymnastics Rings</span><span class="tt-co">Marcus</span></div><div class="tt-c tp" style="opacity: {{o.c25}}"><span class="tt-n">Scoliosis</span><span class="tt-co">Jasmine</span></div></div>
         <div class="tt-cell"><img class="tt-ill" src="/assets/ee4d6aa4354c6a9ea585b84a9cf589df.png" alt="" style="height: 130px"></div>
         <div class="tt-cell"></div>
         <div class="tt-cell"></div>
@@ -414,7 +427,7 @@ a{color:inherit}a:hover{opacity:.85}
 
   <!-- PRICING -->
   <section id="pricing" class="pricing">
-    <img class="bg" src="/assets/5da2cfba264cfa16815fc09232896902.jpg" alt="">
+    <img class="bg" src="/assets/19ddcabe9beccb880f4607933407b530.jpg" alt="">
     <div class="shade" aria-hidden="true"></div>
     <div class="in">
       <span class="eyebrow" style="color: #FFE867">Pricing</span>
@@ -456,9 +469,9 @@ a{color:inherit}a:hover{opacity:.85}
         <h2 class="h2">Now you can book on WhatsApp.&nbsp; Just text.</h2>
         <p>Connect your account to Vibe AI, our booking assistant on WhatsApp. Book, cancel or rebook a class just by replying. No app to open, no login.</p>
         <ul class="bk-l"><li>Book, cancel or rebook group classes in the chat</li><li>Check your upcoming classes and pack balance</li><li>Get a reminder, and a nudge to book your next class</li></ul>
-        <a class="btn-y" href="#whatsapp" style="align-self: flex-start; margin-top: 6px">Book on WhatsApp</a>
+        <a class="btn-y" href="https://wa.me/6580602612" style="align-self: flex-start; margin-top: 6px">Book on WhatsApp</a>
         <div class="bk-web"><span><b>Prefer the website?</b>Log in to your member's account to book. Book up to 14 days ahead.</span>
-          <a class="btn-o" href="#login">Members login</a>
+          <a class="btn-o" href="/login">Members login</a>
         </div>
       </div>
       <div class="bk-chat">
@@ -485,7 +498,7 @@ class Component extends DCLogic {
     this.state = { sel: {} };
   }
   renderVals() {
-    const CLASSES = [{"k": "c00", "disc": "g", "tp": false, "foc": ["skills"], "w": "weekend"}, {"k": "c01", "disc": "g", "tp": false, "foc": ["strength", "mobility"], "w": "weekend"}, {"k": "c02", "disc": "g", "tp": true, "foc": ["strength", "mobility"], "w": "day"}, {"k": "c03", "disc": "g", "tp": false, "foc": ["skills"], "w": "weekend"}, {"k": "c04", "disc": "g", "tp": false, "foc": ["strength", "skills"], "w": "weekend"}, {"k": "c05", "disc": "p", "tp": false, "foc": ["mobility"], "w": "day"}, {"k": "c06", "disc": "p", "tp": false, "foc": ["mobility"], "w": "day"}, {"k": "c07", "disc": "g", "tp": false, "foc": ["skills"], "w": "day"}, {"k": "c08", "disc": "g", "tp": false, "foc": ["strength", "mobility"], "w": "day"}, {"k": "c09", "disc": "p", "tp": false, "foc": ["strength"], "w": "weekend"}, {"k": "c10", "disc": "p", "tp": false, "foc": ["mobility"], "w": "weekend"}, {"k": "c11", "disc": "g", "tp": false, "foc": ["mobility", "skills"], "w": "weekend"}, {"k": "c12", "disc": "g", "tp": true, "foc": ["strength", "skills"], "w": "evening"}, {"k": "c13", "disc": "g", "tp": false, "foc": ["skills"], "w": "evening"}, {"k": "c14", "disc": "g", "tp": false, "foc": ["strength", "mobility"], "w": "evening"}, {"k": "c15", "disc": "p", "tp": false, "foc": ["strength"], "w": "evening"}, {"k": "c16", "disc": "g", "tp": false, "foc": ["mobility", "skills"], "w": "evening"}, {"k": "c17", "disc": "g", "tp": true, "foc": ["skills"], "w": "evening"}, {"k": "c18", "disc": "p", "tp": false, "foc": ["mobility"], "w": "evening"}, {"k": "c19", "disc": "g", "tp": false, "foc": ["strength", "skills"], "w": "evening"}, {"k": "c20", "disc": "p", "tp": false, "foc": ["strength"], "w": "evening"}, {"k": "c21", "disc": "g", "tp": false, "foc": ["skills"], "w": "evening"}, {"k": "c22", "disc": "g", "tp": false, "foc": ["strength", "skills"], "w": "evening"}, {"k": "c23", "disc": "p", "tp": true, "foc": ["mobility"], "w": "evening"}];
+    const CLASSES = [{"k": "c00", "disc": "g", "tp": false, "foc": ["skills"], "w": "weekend"}, {"k": "c01", "disc": "g", "tp": false, "foc": ["strength", "mobility"], "w": "weekend"}, {"k": "c02", "disc": "g", "tp": true, "foc": ["strength", "mobility"], "w": "day"}, {"k": "c03", "disc": "g", "tp": false, "foc": ["skills"], "w": "weekend"}, {"k": "c04", "disc": "g", "tp": false, "foc": ["strength", "skills"], "w": "weekend"}, {"k": "c05", "disc": "p", "tp": false, "foc": ["strength"], "w": "day"}, {"k": "c06", "disc": "p", "tp": false, "foc": ["mobility"], "w": "day"}, {"k": "c07", "disc": "g", "tp": false, "foc": ["skills"], "w": "day"}, {"k": "c08", "disc": "g", "tp": false, "foc": ["strength", "mobility"], "w": "day"}, {"k": "c09", "disc": "p", "tp": false, "foc": ["mobility"], "w": "weekend"}, {"k": "c10", "disc": "p", "tp": false, "foc": ["strength"], "w": "weekend"}, {"k": "c11", "disc": "g", "tp": false, "foc": ["mobility", "skills"], "w": "weekend"}, {"k": "c12", "disc": "p", "tp": false, "foc": ["mobility"], "w": "weekend"}, {"k": "c13", "disc": "g", "tp": false, "foc": ["strength", "skills"], "w": "evening"}, {"k": "c14", "disc": "g", "tp": false, "foc": ["skills"], "w": "evening"}, {"k": "c15", "disc": "g", "tp": false, "foc": ["strength", "mobility"], "w": "evening"}, {"k": "c16", "disc": "p", "tp": false, "foc": ["strength"], "w": "evening"}, {"k": "c17", "disc": "g", "tp": false, "foc": ["mobility", "skills"], "w": "evening"}, {"k": "c18", "disc": "g", "tp": true, "foc": ["skills"], "w": "evening"}, {"k": "c19", "disc": "p", "tp": false, "foc": ["mobility"], "w": "evening"}, {"k": "c20", "disc": "p", "tp": false, "foc": ["mobility"], "w": "evening"}, {"k": "c21", "disc": "g", "tp": false, "foc": ["strength", "skills"], "w": "evening"}, {"k": "c22", "disc": "p", "tp": false, "foc": ["strength"], "w": "evening"}, {"k": "c23", "disc": "g", "tp": false, "foc": ["skills"], "w": "evening"}, {"k": "c24", "disc": "g", "tp": false, "foc": ["strength", "skills"], "w": "evening"}, {"k": "c25", "disc": "p", "tp": true, "foc": ["mobility"], "w": "evening"}];
     const sel = this.state.sel;
     const keys = ['pilates', 'gym', 'term', 'mobility', 'strength', 'skills', 'day', 'evening', 'weekend'];
     const on = (k) => !!sel[k];

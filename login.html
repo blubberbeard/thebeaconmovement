@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/assets/b1631abb896ba553b23785261a8856d5.jpg">
+<title>Members login · The Beacon Movement</title>
+<script src="/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600&amp;family=Figtree:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:inherit}a:hover{opacity:.8}
+.lg{font-family:Figtree,system-ui,sans-serif;color:#10316B;max-width:1100px;margin:0 auto;padding:64px 48px 88px;box-sizing:border-box;display:flex;flex-direction:column;gap:28px}
+.lg-hd{display:flex;flex-direction:column;gap:14px;max-width:680px}
+.lg-hd .eb{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.lg-hd h1{margin:0;font-family:Sora,sans-serif;font-weight:600;font-size:48px;line-height:1.04;letter-spacing:-.03em}
+.lg-hd p{margin:0;font-size:17px;line-height:1.55}
+.lg-box{border:1px solid #10316B;background:#FFFFFF;min-height:700px}
+.lg-box iframe{display:block;width:100%;min-height:700px;border:0}
+.vf-ph{min-height:700px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:40px;box-sizing:border-box;background:#F2F7FF}
+.vf-ph b{font-family:Sora,sans-serif;font-weight:600;font-size:22px}
+.vf-ph span{font-size:15px;line-height:1.5;max-width:420px}
+.lg-help{margin:0;font-size:15px;line-height:1.55}
+.lg-help a{font-weight:700;text-underline-offset:3px}
+@media (max-width:600px){.lg{padding:36px 20px 64px;gap:22px}.lg-hd h1{font-size:34px}.lg-hd p{font-size:16px}.lg-box{margin:0 -20px;border-left:0;border-right:0}}
+@media (hover:none){a:hover{opacity:1}}
+</style>
+</helmet>
+<div style="font-family: Figtree, system-ui, sans-serif; color: #10316B; background: #FFFFFF">
+  <dc-import name="SiteHeader" active="none" hint-size="100%,66px"></dc-import>
+  <main class="lg">
+    <div class="lg-hd">
+      <span class="eb">Members</span>
+      <h1>Book your next class.</h1>
+      <p>Log in with your Vibefam account to book, cancel or check your credits. New here? Sign up in the same window.</p>
+    </div>
+    <div class="lg-box">
+      <iframe data-vibefam="1" title="Vibefam class booking" src="https://bookings.vibefam.com/thebeaconmovement/classes#widget" width="100%" frameborder="0" height="700px" allow="payment; fullscreen; clipboard-read; clipboard-write" allowfullscreen=""></iframe>
+    </div>
+    <p class="lg-help">Trouble logging in? <a href="https://wa.me/6580602612">WhatsApp us</a> and we'll sort it out.</p>
+  </main>
+  <dc-import name="SiteFooter" hint-size="100%,240px"></dc-import>
+  <dc-import name="WhatsAppFab" hint-size="150px,56px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1300}}'>
+class Component extends DCLogic {
+  componentDidMount() {
+    if (document.querySelector('iframe[data-vibefam]') && !document.getElementById('vf-embed')) {
+      const s = document.createElement('script');
+      s.id = 'vf-embed';
+      s.src = 'https://bookings.vibefam.com/widget-embed.js';
+      document.body.appendChild(s);
+    }
+  }
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

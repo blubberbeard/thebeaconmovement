@@ -38,16 +38,27 @@ button{font-family:inherit}
 .ring.r2{transform-origin:270px -20px;animation-delay:-1.4s}
 @keyframes swing{from{transform:rotate(-3.5deg)}to{transform:rotate(3.5deg)}}
 @media (prefers-reduced-motion:reduce){.an-x .xa,.an-x .xb,.an-coil,.ring{animation:none}}
+.rtm-tr{display:flex;width:max-content;animation:rtmmove 44s linear infinite}
+.rtm-g{display:flex;align-items:center}
+.rtm-i{display:inline-flex;align-items:center;gap:.6em;color:#10316B}
+.rtm-i b{font-weight:700}
+.rtm-d{display:inline-block;width:5px;height:5px;border-radius:50%;background:#0B409C;margin:0 2.2em;opacity:.5}
+@keyframes rtmmove{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.rtm-tr{animation:none}}
+@media (hover:none){a:hover{opacity:1 !important}}
+#journey a,#ways~section a{-webkit-tap-highlight-color:transparent}
+.hero-pan{position:absolute !important;inset:auto !important;right:auto !important;bottom:auto !important;max-width:none !important;width:calc(var(--dz) * 100%) !important;height:calc(var(--dz) * 100%) !important;left:calc((1 - var(--dz)) * var(--dx)) !important;top:calc((1 - var(--dz)) * var(--dy)) !important;object-fit:cover !important;object-position:var(--dx) var(--dy) !important}
+@media (max-width:600px){.hero-pan{width:calc(var(--mz) * 100%) !important;height:calc(var(--mz) * 100%) !important;left:calc((1 - var(--mz)) * var(--mx)) !important;top:calc((1 - var(--mz)) * var(--my)) !important;object-position:var(--mx) var(--my) !important}}
 </style>
 </helmet>
 
 <div style="width: 100%; font-family: Figtree, system-ui, sans-serif; color: #10316B; background: #FFFFFF; overflow: hidden">
 
-  <dc-import name="SiteHeader" active="home" book-href="#members-login" hint-size="100%,66px"></dc-import>
+  <dc-import name="SiteHeader" active="home" book-href="/login" hint-size="100%,66px"></dc-import>
 
   <!-- 1 MASTHEAD -->
   <section id="top" style="position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 12px; color: #FFFFFF; overflow: hidden; padding: 0 20px 28px; box-sizing: border-box; height: 503px">
-    <img src="/assets/fc246499d1c145cb0f76111d1e4468b6.jpg" alt="A coach guiding a student's hips on the reformer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%">
+    <img class="hero-pan" src="/assets/fc246499d1c145cb0f76111d1e4468b6.jpg" alt="A coach guiding a student's hips on the reformer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; {{heroVars}}">
     <div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 120% 70% at 50% 78%, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.3) 55%, rgba(0,0,0,0) 100%)"></div>
     <h1 style="position: relative; margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 29px; line-height: 1.04; letter-spacing: -0.035em">Where pilates meets gymnastics, in the <br>heart of the CBD</h1>
     <p style="position: relative; margin: 0; font-size: 16px; line-height: 1.4">Combining the power of Gymnastics with the <br>precision of Pilates, guiding you to peak <br>performance and injury resilience.</p>
@@ -58,14 +69,14 @@ button{font-family:inherit}
   </section>
 
   <!-- PROOF STRIP -->
-  <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 12px; padding: 10px 16px; background: #DCE7FB; border-bottom: 1px solid #10316B; font-size: 9px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase">
-    <span>5.0 on Vibefam &amp; Google</span><span aria-hidden="true" style="width: 4px; height: 4px; border-radius: 50%; background: #10316B"></span><span>11 coaches</span><span aria-hidden="true" style="width: 4px; height: 4px; border-radius: 50%; background: #10316B"></span><span>Max 8 per class</span>
+  <div class="rtm" role="note" aria-label="Rated 5.0 out of 5 on Vibefam and Google" style="overflow: hidden; background: #DCE7FB; border-bottom: 1px solid #10316B; padding: 11px 0; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap">
+    <div class="rtm-tr" aria-hidden="true"><div class="rtm-g"><span class="rtm-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rtm-d" aria-hidden="true"></span><span class="rtm-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rtm-d" aria-hidden="true"></span><span class="rtm-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rtm-d" aria-hidden="true"></span><span class="rtm-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rtm-d" aria-hidden="true"></span><span class="rtm-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rtm-d" aria-hidden="true"></span><span class="rtm-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rtm-d" aria-hidden="true"></span></div><div class="rtm-g"><span class="rtm-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rtm-d" aria-hidden="true"></span><span class="rtm-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rtm-d" aria-hidden="true"></span><span class="rtm-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rtm-d" aria-hidden="true"></span><span class="rtm-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rtm-d" aria-hidden="true"></span><span class="rtm-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rtm-d" aria-hidden="true"></span><span class="rtm-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rtm-d" aria-hidden="true"></span></div></div>
   </div>
 
   <!-- 2 FUSION -->
-  <section id="about" style="background: #F2F7FF; border-bottom: 1px solid #10316B; height: 867px">
+  <section id="about" style="background: #F2F7FF; border-bottom: 1px solid #10316B; min-height: 925px">
     <div style="display: flex; justify-content: center; padding: 28px 20px 0">
-      <img src="/assets/6dadc8a35bb3d2519501d336691e3dcd.jpg" alt="A coach steadying a student on the spine corrector" style="display: block; width: 210px; height: 288px; object-fit: cover; object-position: 50% 30%; border-radius: 105px 105px 0 0; border: 1px solid #10316B">
+      <img src="/assets/6dadc8a35bb3d2519501d336691e3dcd.jpg" alt="A coach steadying a student on the spine corrector" style="display: block; width: 252px; height: 346px; object-fit: cover; object-position: 50% 30%; border-radius: 126px 126px 0 0; border: 1px solid #10316B">
     </div>
     <div style="display: flex; flex-direction: column; gap: 10px; padding: 24px 20px 28px">
       <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.06; letter-spacing: -0.03em">The fusion of pilates <br>and gymnastics</h2>
@@ -84,7 +95,7 @@ button{font-family:inherit}
   </section>
 
   <!-- 3 YOUR JOURNEY: tabs + one card -->
-  <section id="journey" style="background: #FFFFFF; border-bottom: 1px solid #10316B; height: 454px">
+  <section id="journey" style="background: #FFFFFF; border-bottom: 1px solid #10316B; min-height: 454px">
     <div style="display: flex; flex-direction: column; gap: 10px; padding: 32px 20px 18px">
       <span style="font-size: 10px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Our expertise</span>
       <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.06; letter-spacing: -0.03em">Personalise your journey</h2>
@@ -95,7 +106,7 @@ button{font-family:inherit}
         <button type="button" role="tab" aria-selected="{{t.current}}" onClick="{{t.pick}}" style="{{t.style}}"><span style="{{t.mark}}">{{t.label}}</span><span aria-hidden="true" style="{{t.bar}}"></span></button>
       </sc-for>
     </div>
-    <a href="{{jc.href}}" style="display: flex; flex-direction: column; text-decoration: none; background: #FFFFFF">
+    <a href="{{jc.href}}" onTouchStart="{{swStart}}" onTouchEnd="{{jSwipe}}" style="display: flex; flex-direction: column; text-decoration: none; background: #FFFFFF; touch-action: pan-y">
       <div style="position: relative; height: 110px; overflow: hidden">
         <sc-if value="{{jIs0}}" hint-placeholder-val="{{ true }}">
           <svg class="an-x" aria-hidden="true" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" style="position: absolute; inset: 0; width: 100%; height: 100%"><g fill="none" stroke="#DCE7FB" stroke-width="21" stroke-linecap="round"><g transform="translate(44 16)"><path class="xa" d="M-31 0 H31 M0 -31 V31"></path></g><g transform="translate(148 16)"><path class="xb" d="M-31 0 H31 M0 -31 V31"></path></g><g transform="translate(252 16)"><path class="xa" d="M-31 0 H31 M0 -31 V31"></path></g><g transform="translate(356 16)"><path class="xb" d="M-31 0 H31 M0 -31 V31"></path></g><g transform="translate(44 120)"><path class="xb" d="M-31 0 H31 M0 -31 V31"></path></g><g transform="translate(148 120)"><path class="xa" d="M-31 0 H31 M0 -31 V31"></path></g><g transform="translate(252 120)"><path class="xb" d="M-31 0 H31 M0 -31 V31"></path></g><g transform="translate(356 120)"><path class="xa" d="M-31 0 H31 M0 -31 V31"></path></g><g transform="translate(44 224)"><path class="xa" d="M-31 0 H31 M0 -31 V31"></path></g><g transform="translate(148 224)"><path class="xb" d="M-31 0 H31 M0 -31 V31"></path></g><g transform="translate(252 224)"><path class="xa" d="M-31 0 H31 M0 -31 V31"></path></g><g transform="translate(356 224)"><path class="xb" d="M-31 0 H31 M0 -31 V31"></path></g></g></svg>
@@ -133,7 +144,7 @@ button{font-family:inherit}
     </div>
     <div style="position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding: 6px 20px 24px">
       <div style="display: flex; flex-direction: column; gap: 3px"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 32px; line-height: 1; color: rgb(255, 232, 103)">8</span><span style="font-size: 10px; line-height: 1.3">max per <br>Pilates class</span></div>
-      <div style="display: flex; flex-direction: column; gap: 3px"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 32px; line-height: 1; color: rgb(255, 232, 103)">10</span><span style="font-size: 10px; line-height: 1.3">max per <br>Gymnastics class</span></div>
+      <div style="display: flex; flex-direction: column; gap: 3px"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 32px; line-height: 1; color: rgb(255, 232, 103)">9</span><span style="font-size: 10px; line-height: 1.3">max per <br>Gymnastics class</span></div>
       <div style="display: flex; flex-direction: column; gap: 3px"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 32px; line-height: 1; color: rgb(255, 232, 103)">6</span><span style="font-size: 10px; line-height: 1.3">max per <br>Term pack class</span></div>
     </div>
   </section><h2 id="membership" style="margin: 0; padding: 32px 20px 8px; background: #FFFFFF; font-family: Sora, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.06; letter-spacing: -0.03em; height: 14px; position: relative; padding-top: 20px; padding-bottom: 20px">Four ways to train</h2>
@@ -143,7 +154,7 @@ button{font-family:inherit}
         <button type="button" role="tab" aria-selected="{{t.current}}" onClick="{{t.pick}}" style="{{t.style}}"><span style="{{t.mark}}">{{t.label}}</span><span aria-hidden="true" style="{{t.bar}}"></span></button>
       </sc-for>
     </div>
-    <a href="{{wc.href}}" style="padding: {{wc.pad}}; display: flex; flex-direction: column; gap: 10px; text-decoration: none; background: {{wc.bg}}">
+    <a href="{{wc.href}}" onTouchStart="{{swStart}}" onTouchEnd="{{wSwipe}}" style="touch-action: pan-y; padding: {{wc.pad}}; display: flex; flex-direction: column; gap: 10px; text-decoration: none; background: {{wc.bg}}">
       <sc-if value="{{wc.hasImg}}" hint-placeholder-val="{{ true }}">
         <img src="{{wc.img}}" alt="{{wc.alt}}" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: {{wc.pos}}">
       </sc-if>
@@ -198,12 +209,17 @@ button{font-family:inherit}
   <section style="background: #F2F7FF; border-bottom: 1px solid #10316B; padding: 30px 0 26px 20px; display: flex; flex-direction: column; gap: 14px">
     <h2 style="margin: 0; padding-right: 20px; font-family: Sora, sans-serif; font-weight: 600; font-size: 26px; line-height: 1.06; letter-spacing: -0.03em">Inside the studio</h2>
     <div class="sw" style="padding-right: 20px; gap: 8px">
-      <img src="/assets/234321b656771e6adfa9b3680ab458e1.jpg" alt="Group class on the reformers" style="flex: none; width: 99px; height: 170px; object-fit: cover; border: 1px solid #10316B">
-      <img src="/assets/5da2cfba264cfa16815fc09232896902.jpg" alt="Reformer springs" style="flex: none; width: 99px; height: 170px; object-fit: cover; border: 1px solid #10316B">
-      <img src="/assets/fc246499d1c145cb0f76111d1e4468b6.jpg" alt="Coach adjusting a student" style="flex: none; width: 99px; height: 170px; object-fit: cover; border: 1px solid #10316B">
-      <img src="/assets/06906a30bc09c56ca2761473d9a90e37.jpg" alt="Leg extension on the chair" style="flex: none; width: 99px; height: 170px; object-fit: cover; border: 1px solid #10316B">
-      <img src="/assets/6dadc8a35bb3d2519501d336691e3dcd.jpg" alt="Spine corrector work" style="flex: none; width: 99px; height: 170px; object-fit: cover; border: 1px solid #10316B">
-      <img src="/assets/fb4c9e16331bb53bbd7325559f79a093.jpg" alt="Student on the wunda chair" style="flex: none; width: 99px; height: 170px; object-fit: cover; border: 1px solid #10316B">
+      <img src="/assets/de8b2b90b5769ea10ddb6f74d54cebe4.jpg" alt="A student on all fours on the mat as the coach watches" loading="lazy" style="flex: none; width: 124px; height: 220px; object-fit: cover; border: 1px solid #10316B">
+      <img src="/assets/ba5e95012e6eb9bf45d86684cc6833ab.jpg" alt="A student cartwheeling down the air track" loading="lazy" style="flex: none; width: 124px; height: 220px; object-fit: cover; border: 1px solid #10316B">
+      <img src="/assets/fdf861463077a141a6b91af67c10cc0a.jpg" alt="A trail runner training ankle balance on a wobble board" loading="lazy" style="flex: none; width: 124px; height: 220px; object-fit: cover; border: 1px solid #10316B">
+      <img src="/assets/97597ebbbe7b32b63b7be0327a29df77.jpg" alt="Reformer work for snowboarders and skiers" loading="lazy" style="flex: none; width: 124px; height: 220px; object-fit: cover; border: 1px solid #10316B">
+      <img src="/assets/c25d3b3993d0f41e661001d2199ae6da.jpg" alt="A class in a side bend with one arm reaching up" loading="lazy" style="flex: none; width: 124px; height: 220px; object-fit: cover; border: 1px solid #10316B">
+      <img src="/assets/d27e4dead1db4732446fa0da3dd38161.jpg" alt="A coach stretching a student's shoulders over a foam roller" loading="lazy" style="flex: none; width: 124px; height: 220px; object-fit: cover; border: 1px solid #10316B">
+      <img src="/assets/1ed62c1d48f691e41174f4a85590519c.jpg" alt="A coach checking a student's hips during scoliosis training" loading="lazy" style="flex: none; width: 124px; height: 220px; object-fit: cover; border: 1px solid #10316B">
+      <img src="/assets/9630a24fc8a5d28afe45d02e792c2d26.jpg" alt="A student on the reformer, recovering from a slipped disc" loading="lazy" style="flex: none; width: 124px; height: 220px; object-fit: cover; border: 1px solid #10316B">
+      <img src="/assets/e900752b29eab1913c2f33d47f7c0507.jpg" alt="A coach spotting a student hanging upside down on the wall bars" loading="lazy" style="flex: none; width: 124px; height: 220px; object-fit: cover; border: 1px solid #10316B">
+      <img src="/assets/f8099c876fbc4b0550d59b5f727f81ea.jpg" alt="A student on the mat during a simple ageing test" loading="lazy" style="flex: none; width: 124px; height: 220px; object-fit: cover; border: 1px solid #10316B">
+      <img src="/assets/d079b70505dae3ce2b0a2b827f170f97.jpg" alt="A coach spotting a student's straddle press handstand" loading="lazy" style="flex: none; width: 124px; height: 220px; object-fit: cover; border: 1px solid #10316B">
     </div>
     <a href="https://www.instagram.com/thebeaconmovement/" style="font-size: 10px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Follow on Instagram →</a>
   </section>
@@ -228,27 +244,7 @@ button{font-family:inherit}
     </div>
   </section>
 
-  <!-- 9 CLOSING -->
-  <section id="book" style="background: #0B409C; color: #FFFFFF; padding: 32px 20px; display: flex; flex-direction: column; gap: 12px; border-bottom: 1px solid #10316B">
-    <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 29px; line-height: 1.03; letter-spacing: -0.03em">The first step is the hardest. <span style="color: #FFE867">We'll spot you.</span></h2>
-    <p style="margin: 0; font-size: 16px; line-height: 1.4">Not sure where to start? Book a $27 group class, or send us a question and a coach will point you to the right one.</p>
-    <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 4px">
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLSe1Y7i62eIH24ftgHan2fztn5tZ3Bb_HaMScw_NcSJRHBc_Gw/viewform" style="background: #FFE867; color: #10316B; text-decoration: none; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 14px 16px; border-radius: 999px">Try your first class · $27</a>
-      <a href="https://wa.me/6580602612" style="border: 1.5px solid #FFFFFF; text-decoration: none; text-align: center; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 13px 16px; border-radius: 999px">WhatsApp a question</a>
-      <a href="/corporate-wellness" style="text-align: center; font-size: 12px; padding: 6px 0">Bringing a team? Talk to us</a>
-    </div>
-  </section>
-  <section id="contact" style="background: #F2F7FF; padding: 28px 20px; display: flex; flex-direction: column; gap: 12px; border-bottom: 1px solid #10316B">
-    <span style="font-size: 10px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Find us</span>
-    <div style="display: flex; flex-direction: column; gap: 5px; font-size: 14px; line-height: 1.38"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 16px; line-height: 1.25">11 Yan Kit Road, Level 3<br>Singapore 088263</span>
-      <span>5-minute walk from Tanjong Pagar MRT</span>
-      <span>Parking in front of the studio, at 20 Yan Kit Road, <br>or at Pinnacle@Duxton</span>
-      <span>Showers available · 7am - 9pm</span>
-    </div>
-    <dc-import name="Directions" hint-size="320px,44px"></dc-import>
-  </section>
-
-  <dc-import name="SiteFooter" hint-size="100%,520px"></dc-import>
+  <dc-import name="SiteFooter" show-find="true" hint-size="100%,760px"></dc-import>
 
   <!-- STICKY BOOK BAR (pinned to the bottom of the screen in the build) -->
   
@@ -256,8 +252,17 @@ button{font-family:inherit}
   <dc-import name="WhatsAppFab" hint-size="150px,56px"></dc-import>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":5600}}'>
+<script type="text/x-dc" data-dc-script data-props='{"heroMobileX": {"editor": "range", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50, "section": "Masthead photo · mobile"}, "heroMobileY": {"editor": "range", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50, "section": "Masthead photo · mobile"}, "heroMobileZoom": {"editor": "range", "min": 100, "max": 250, "step": 5, "unit": "%", "default": 100, "section": "Masthead photo · mobile"}, "$preview": {"width": 390, "height": 5600}}'>
 class Component extends DCLogic {
+  _swipe(e) {
+    const t = e.changedTouches && e.changedTouches[0];
+    if (!t || this._sx == null) return 0;
+    const dx = t.clientX - this._sx, dy = t.clientY - this._sy;
+    this._sx = null;
+    if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.2) return 0;
+    if (e.cancelable) e.preventDefault();
+    return dx < 0 ? 1 : -1;
+  }
   renderVals() {
     const st = this.state || {};
     const j = st.j ?? 0, w = st.w ?? 0, s = st.s ?? 0;
@@ -288,11 +293,17 @@ class Component extends DCLogic {
       { q: '"Climbing harder grades, injury-free."', name: 'Wei Fong', tag: 'Performance', bg: '#FFFFFF', fg: '#10316B', qColor: '#10316B', tagBg: '#FFE867', circle: 'rgba(16,49,107,0.08)' }
     ];
     const wc = Object.assign({}, W[w], { hasImg: !!W[w].img, noImg: !W[w].img, pad: W[w].bg === '#FFFFFF' ? '0' : '14px', hl: W[w].bg === '#FFE867' ? '#FFFFFF' : '#FFE867' });
+    const hv = (k, d) => (this.props[k] ?? d);
+    const heroVars = '--dx:' + hv('heroMobileX', 50) + '%;--dy:' + hv('heroMobileY', 50) + '%;--dz:' + (hv('heroMobileZoom', 100) / 100) + ';--mx:' + hv('heroMobileX', 50) + '%;--my:' + hv('heroMobileY', 50) + '%;--mz:' + (hv('heroMobileZoom', 100) / 100);
     return {
+      heroVars: heroVars,
       jTabs: J.map((x, i) => ({ label: x.title, current: i === j ? 'true' : 'false', style: textTab(i === j), mark: markStyle(i === j), bar: barStyle2(i === j), pick: () => this.setState({ j: i }) })),
       jc: J[j], jIs0: j === 0, jIs1: j === 1, jIs2: j === 2, jPos: (j + 1) + ' / 3',
       wTabs: W.map((x, i) => ({ label: x.label, current: i === w ? 'true' : 'false', style: textTab(i === w).replace('white-space: nowrap', 'white-space: pre-line; text-align: left; line-height: 1.15'), mark: markStyle(i === w), bar: barStyle2(i === w), pick: () => this.setState({ w: i }) })),
       wc: wc, wPos: (w + 1) + ' / 4',
+      swStart: (e) => { const t = e.touches && e.touches[0]; if (t) { this._sx = t.clientX; this._sy = t.clientY; } },
+      jSwipe: (e) => { const d = this._swipe(e); if (d) this.setState({ j: (j + d + J.length) % J.length }); },
+      wSwipe: (e) => { const d = this._swipe(e); if (d) this.setState({ w: (w + d + W.length) % W.length }); },
       jDots: J.map((x, i) => ({ style: i === j ? 'width: 18px; height: 6px; border-radius: 3px; background: #10316B' : 'width: 6px; height: 6px; border-radius: 3px; background: #B8C6E0' })),
       wDots: W.map((x, i) => ({ style: i === w ? 'width: 18px; height: 6px; border-radius: 3px; background: #10316B' : 'width: 6px; height: 6px; border-radius: 3px; background: #B8C6E0' })),
       sc: S[s],

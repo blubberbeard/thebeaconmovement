@@ -52,16 +52,26 @@ a{color:inherit}a:hover{opacity:.8}
 .tl.b1{background:#DCE7FB}.tl.b2{background:#BFD3F6}.tl.gr{background:#E9EBEF}
 .hm-mob{display:none}
 @media (max-width:600px){.hm-desk{display:none !important}.hm-mob{display:block}}
+.rt-tr{display:flex;width:max-content;animation:rtmove 56s linear infinite}
+.rt-g{display:flex;align-items:center}
+.rt-i{display:inline-flex;align-items:center;gap:.6em;color:#10316B}
+.rt-i b{font-weight:700}
+.rt-d{display:inline-block;width:6px;height:6px;border-radius:50%;background:#0B409C;margin:0 2.2em;opacity:.5}
+@keyframes rtmove{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.rt-tr{animation:none}}
+.studio-strip::-webkit-scrollbar{display:none}
+.hero-pan{position:absolute !important;inset:auto !important;right:auto !important;bottom:auto !important;max-width:none !important;width:calc(var(--dz) * 100%) !important;height:calc(var(--dz) * 100%) !important;left:calc((1 - var(--dz)) * var(--dx)) !important;top:calc((1 - var(--dz)) * var(--dy)) !important;object-fit:cover !important;object-position:var(--dx) var(--dy) !important}
+@media (max-width:600px){.hero-pan{width:calc(var(--mz) * 100%) !important;height:calc(var(--mz) * 100%) !important;left:calc((1 - var(--mz)) * var(--mx)) !important;top:calc((1 - var(--mz)) * var(--my)) !important;object-position:var(--mx) var(--my) !important}}
 </style>
 </helmet>
 
 <div class="hm-desk" style="font-family: Figtree, system-ui, sans-serif; color: #10316B; background: #FFFFFF">
 
-  <dc-import name="SiteHeader" active="home" book-href="#members-login" hint-size="100%,66px"></dc-import>
+  <dc-import name="SiteHeader" active="home" book-href="/login" hint-size="100%,66px"></dc-import>
 
   <!-- 1 MASTHEAD -->
   <section id="top" style="position: relative; min-height: 600px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; color: #FFFFFF; text-align: center; overflow: hidden; padding: 56px 24px 72px; height: 600px">
-    <img src="/assets/f6c8ddcf69cd40e9aa692ea570158cb8.jpg" alt="A coach guiding a student's hips on the reformer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%">
+    <img class="hero-pan" src="/assets/f6c8ddcf69cd40e9aa692ea570158cb8.jpg" alt="A coach guiding a student's hips on the reformer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 40%; {{heroVars}}">
     <div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 60% 55% at 50% 50%, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0.28) 50%, rgba(0,0,0,0) 100%)"></div>
     <h1 class="hero-h" style="position: relative; margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 60px; line-height: 1.02; letter-spacing: -0.04em; max-width: 960px">Where pilates meets gymnastics, in the heart of the CBD</h1>
     <p style="position: relative; margin: 0; font-size: 18px; line-height: 1.55; max-width: 580px">Combining the power of Gymnastics with the precision of Pilates, guiding you to peak performance and injury resilience.</p>
@@ -73,14 +83,14 @@ a{color:inherit}a:hover{opacity:.8}
   </section>
 
   <!-- PROOF STRIP -->
-  <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 22px; padding: 14px 24px; background: #DCE7FB; border-bottom: 1px solid #10316B; font-size: 12px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase">
-    <span>5.0 on Vibefam &amp; Google</span><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #10316B"></span><span>11 coaches</span><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #10316B"></span><span>Max 8 per class</span>
+  <div class="rt" role="note" aria-label="Rated 5.0 out of 5 on Vibefam and Google" style="overflow: hidden; background: #DCE7FB; border-bottom: 1px solid #10316B; padding: 14px 0; font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap">
+    <div class="rt-tr" aria-hidden="true"><div class="rt-g"><span class="rt-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rt-d" aria-hidden="true"></span><span class="rt-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rt-d" aria-hidden="true"></span><span class="rt-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rt-d" aria-hidden="true"></span><span class="rt-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rt-d" aria-hidden="true"></span><span class="rt-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rt-d" aria-hidden="true"></span><span class="rt-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rt-d" aria-hidden="true"></span></div><div class="rt-g"><span class="rt-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rt-d" aria-hidden="true"></span><span class="rt-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rt-d" aria-hidden="true"></span><span class="rt-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rt-d" aria-hidden="true"></span><span class="rt-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rt-d" aria-hidden="true"></span><span class="rt-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rt-d" aria-hidden="true"></span><span class="rt-i">★★★★★<b>5.0 on Vibefam &amp; Google</b></span><span class="rt-d" aria-hidden="true"></span></div></div>
   </div>
 
   <!-- 2 FUSION -->
   <section id="about" class="stack" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: #F2F7FF; border-bottom: 1px solid #10316B">
     <div class="cell" style="display: flex; align-items: center; justify-content: center; padding: 56px 32px; border-right: 1px solid #10316B">
-      <img src="/assets/6dadc8a35bb3d2519501d336691e3dcd.jpg" alt="A coach steadying a student on the spine corrector" style="display: block; width: 100%; max-width: 420px; height: 640px; object-fit: cover; object-position: 50% 30%; border-radius: 210px 210px 0 0; border: 1px solid #10316B">
+      <img src="/assets/6dadc8a35bb3d2519501d336691e3dcd.jpg" alt="A coach steadying a student on the spine corrector" style="display: block; width: 100%; max-width: 504px; height: 768px; object-fit: cover; object-position: 50% 30%; border-radius: 252px 252px 0 0; border: 1px solid #10316B">
     </div>
     <div style="display: flex; flex-direction: column; justify-content: center; gap: 20px; padding: 56px 48px">
       
@@ -156,7 +166,7 @@ a{color:inherit}a:hover{opacity:.8}
       </div>
       <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid #10316B; background: #F2F7FF">
         <div style="padding: 28px 20px; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid #10316B"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 60px; line-height: 1; color: #0B409C">8</span><span style="font-size: 14px">max per Pilates class</span></div>
-        <div style="padding: 28px 20px; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid #10316B"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 60px; line-height: 1; color: rgb(11, 64, 156)">10</span><span style="font-size: 14px">max per Gymnastics class</span></div>
+        <div style="padding: 28px 20px; display: flex; flex-direction: column; gap: 6px; border-right: 1px solid #10316B"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 60px; line-height: 1; color: rgb(11, 64, 156)">9</span><span style="font-size: 14px">max per Gymnastics class</span></div>
         <div style="padding: 28px 20px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 60px; line-height: 1; color: rgb(11, 64, 156)">6</span><span style="font-size: 14px">max per Term pack class</span></div>
       </div>
     </div>
@@ -238,18 +248,22 @@ a{color:inherit}a:hover{opacity:.8}
       <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 52px; line-height: 1.05; letter-spacing: -0.03em">Inside the studio</h2>
       <div style="display: flex; align-items: center; gap: 12px">
         <a href="https://www.instagram.com/thebeaconmovement/" style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-right: 12px">Follow on Instagram →</a>
-        <a href="https://www.instagram.com/thebeaconmovement?gwpx=YTg2N2MxeTEwMnl1" aria-label="Previous photos on Instagram" style="width: 48px; height: 48px; border-radius: 50%; border: 1px solid #10316B; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19" fill="none" stroke="#10316B" stroke-width="2" stroke-linecap="round"></path></svg></a>
-        <a href="https://www.instagram.com/thebeaconmovement?gwpx=YTg2N2MxeTEwMnl1" aria-label="Next photos on Instagram" style="width: 48px; height: 48px; border-radius: 50%; border: 1px solid #10316B; background: #10316B; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path></svg></a>
+        <button type="button" onClick="{{studioPrev}}" aria-label="Previous photos" style="cursor: pointer; padding: 0; width: 48px; height: 48px; border-radius: 50%; border: 1px solid #10316B; background: #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19" fill="none" stroke="#10316B" stroke-width="2" stroke-linecap="round"></path></svg></button>
+        <button type="button" onClick="{{studioNext}}" aria-label="Next photos" style="cursor: pointer; padding: 0; width: 48px; height: 48px; border-radius: 50%; border: 1px solid #10316B; background: #10316B; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></path></svg></button>
       </div>
     </div>
-    <div style="display: flex; gap: 14px; overflow: hidden">
-      <img src="/assets/234321b656771e6adfa9b3680ab458e1.jpg" alt="Group class on the reformers" style="flex: none; width: 240px; height: 300px; object-fit: cover; border: 1px solid #10316B">
-      <img src="/assets/5da2cfba264cfa16815fc09232896902.jpg" alt="Reformer springs" style="flex: none; width: 240px; height: 300px; object-fit: cover; border: 1px solid #10316B">
-      <img src="/assets/fc246499d1c145cb0f76111d1e4468b6.jpg" alt="Coach adjusting a student" style="flex: none; width: 240px; height: 300px; object-fit: cover; border: 1px solid #10316B">
-      <img src="/assets/06906a30bc09c56ca2761473d9a90e37.jpg" alt="Leg extension on the chair" style="flex: none; width: 240px; height: 300px; object-fit: cover; border: 1px solid #10316B">
-      <img src="/assets/6dadc8a35bb3d2519501d336691e3dcd.jpg" alt="Spine corrector work" style="flex: none; width: 240px; height: 300px; object-fit: cover; border: 1px solid #10316B">
-      <img src="/assets/fb4c9e16331bb53bbd7325559f79a093.jpg" alt="Student on the wunda chair" style="flex: none; width: 240px; height: 300px; object-fit: cover; border: 1px solid #10316B">
-      <img src="/assets/f6c8ddcf69cd40e9aa692ea570158cb8.jpg" alt="Coach guiding a student on the reformer" style="flex: none; width: 240px; height: 300px; object-fit: cover; border: 1px solid #10316B">
+    <div id="studio-strip" class="studio-strip" style="display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 0; padding-right: 48px; scrollbar-width: none">
+      <img src="/assets/de8b2b90b5769ea10ddb6f74d54cebe4.jpg" alt="A student on all fours on the mat as the coach watches" loading="lazy" style="flex: none; width: 240px; height: 427px; object-fit: cover; border: 1px solid #10316B; scroll-snap-align: start">
+      <img src="/assets/ba5e95012e6eb9bf45d86684cc6833ab.jpg" alt="A student cartwheeling down the air track" loading="lazy" style="flex: none; width: 240px; height: 427px; object-fit: cover; border: 1px solid #10316B; scroll-snap-align: start">
+      <img src="/assets/fdf861463077a141a6b91af67c10cc0a.jpg" alt="A trail runner training ankle balance on a wobble board" loading="lazy" style="flex: none; width: 240px; height: 427px; object-fit: cover; border: 1px solid #10316B; scroll-snap-align: start">
+      <img src="/assets/97597ebbbe7b32b63b7be0327a29df77.jpg" alt="Reformer work for snowboarders and skiers" loading="lazy" style="flex: none; width: 240px; height: 427px; object-fit: cover; border: 1px solid #10316B; scroll-snap-align: start">
+      <img src="/assets/c25d3b3993d0f41e661001d2199ae6da.jpg" alt="A class in a side bend with one arm reaching up" loading="lazy" style="flex: none; width: 240px; height: 427px; object-fit: cover; border: 1px solid #10316B; scroll-snap-align: start">
+      <img src="/assets/d27e4dead1db4732446fa0da3dd38161.jpg" alt="A coach stretching a student's shoulders over a foam roller" loading="lazy" style="flex: none; width: 240px; height: 427px; object-fit: cover; border: 1px solid #10316B; scroll-snap-align: start">
+      <img src="/assets/1ed62c1d48f691e41174f4a85590519c.jpg" alt="A coach checking a student's hips during scoliosis training" loading="lazy" style="flex: none; width: 240px; height: 427px; object-fit: cover; border: 1px solid #10316B; scroll-snap-align: start">
+      <img src="/assets/9630a24fc8a5d28afe45d02e792c2d26.jpg" alt="A student on the reformer, recovering from a slipped disc" loading="lazy" style="flex: none; width: 240px; height: 427px; object-fit: cover; border: 1px solid #10316B; scroll-snap-align: start">
+      <img src="/assets/e900752b29eab1913c2f33d47f7c0507.jpg" alt="A coach spotting a student hanging upside down on the wall bars" loading="lazy" style="flex: none; width: 240px; height: 427px; object-fit: cover; border: 1px solid #10316B; scroll-snap-align: start">
+      <img src="/assets/f8099c876fbc4b0550d59b5f727f81ea.jpg" alt="A student on the mat during a simple ageing test" loading="lazy" style="flex: none; width: 240px; height: 427px; object-fit: cover; border: 1px solid #10316B; scroll-snap-align: start">
+      <img src="/assets/d079b70505dae3ce2b0a2b827f170f97.jpg" alt="A coach spotting a student's straddle press handstand" loading="lazy" style="flex: none; width: 240px; height: 427px; object-fit: cover; border: 1px solid #10316B; scroll-snap-align: start">
     </div>
   </section>
 
@@ -275,42 +289,13 @@ a{color:inherit}a:hover{opacity:.8}
     </div>
   </section>
 
-  <!-- 9 CLOSING -->
-  <section id="book" class="stack" style="display: grid; grid-template-columns: 2fr 1fr; border-bottom: 1px solid #10316B">
-    <div class="cell" style="background: #0B409C; color: #FFFFFF; padding: 72px 48px; display: flex; flex-direction: column; gap: 24px; border-right: 1px solid #10316B">
-      <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 60px; line-height: 1.02; letter-spacing: -0.03em">The first step is the hardest. <span style="color: #FFE867">We'll spot you.</span></h2>
-      <p style="margin: 0; font-size: 17px; line-height: 1.6; max-width: 560px">Not sure where to start? Book a $27 group class, or send us a question and a coach will point you to the right one.</p>
-      <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 8px">
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSe1Y7i62eIH24ftgHan2fztn5tZ3Bb_HaMScw_NcSJRHBc_Gw/viewform" style="background: #FFE867; color: #10316B; text-decoration: none; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 15px 22px; border-radius: 999px">Try your first class · $27</a>
-        <a href="#whatsapp" style="border: 1.5px solid #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 14px 22px; border-radius: 999px">WhatsApp a question</a>
-        <a href="/corporate-wellness" style="font-size: 14px">Bringing a team? Talk to us</a>
-      </div>
-    </div>
-    <div id="contact" style="background: #F2F7FF; padding: 72px 40px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
-      <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Find us</span>
-      <div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.45"><span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">11 Yan Kit Road, Level 3<br>Singapore 088263</span>
-        <span>5-minute walk from Tanjong Pagar MRT</span>
-        <span>Parking in front of the studio, at 20 Yan Kit Road, or at Pinnacle@Duxton</span>
-        <span>Showers available · 7am - 9pm</span>
-      </div>
-      <dc-import name="Directions" hint-size="320px,44px"></dc-import>
-    </div>
-  </section>
-
-  <!-- FOOTER (mirrors site map) -->
-  <footer style="display: grid; grid-template-columns: 1fr repeat(4, minmax(0, 1fr)); gap: 32px; padding: 48px 32px; font-size: 13px" class="g4">
-    <img src="/assets/b1631abb896ba553b23785261a8856d5.jpg" alt="The Beacon Movement lighthouse mark" style="width: 86px; height: 86px; border-radius: 50%; object-fit: cover">
-    <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px">About us</span><a href="#about" style="text-decoration: none">Philosophy</a><a href="#coaches" style="text-decoration: none">Coaches</a><a href="#about-stories" style="text-decoration: none">Stories</a></div>
-    <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px">Expertise</span><a href="#rehab" style="text-decoration: none">Rehab</a><a href="#prehab" style="text-decoration: none">Prehab</a><a href="#performance" style="text-decoration: none">Performance</a></div>
-    <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px">Membership</span><a href="#group" style="text-decoration: none">Group classes</a><a href="#term" style="text-decoration: none">Term pack</a><a href="#pt" style="text-decoration: none">Personal training</a><a href="#corporate" style="text-decoration: none">Corporate wellness</a></div>
-    <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px">Connect</span><a href="#resources" style="text-decoration: none">Resources</a><a href="#login" style="text-decoration: none">Members login</a><a href="https://www.instagram.com/thebeaconmovement/" style="text-decoration: none">Instagram</a><a href="#whatsapp" style="text-decoration: none">WhatsApp</a></div>
-  </footer>
+  <dc-import name="SiteFooter" show-find="true" hint-size="100%,360px"></dc-import>
 
   <dc-import name="WhatsAppFab" hint-size="150px,56px"></dc-import>
 </div>
 <div class="hm-mob"><dc-import name="HomeMobile" hint-size="100%,5600px"></dc-import></div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6600}}'>
+<script type="text/x-dc" data-dc-script data-props='{"heroX": {"editor": "range", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50, "section": "Masthead photo · desktop"}, "heroY": {"editor": "range", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50, "section": "Masthead photo · desktop"}, "heroZoom": {"editor": "range", "min": 100, "max": 250, "step": 5, "unit": "%", "default": 100, "section": "Masthead photo · desktop"}, "heroMobileX": {"editor": "range", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50, "section": "Masthead photo · mobile"}, "heroMobileY": {"editor": "range", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50, "section": "Masthead photo · mobile"}, "heroMobileZoom": {"editor": "range", "min": 100, "max": 250, "step": 5, "unit": "%", "default": 100, "section": "Masthead photo · mobile"}, "$preview": {"width": 1440, "height": 6600}}'>
 class Component extends DCLogic {
   constructor(props) {
     super(props);
@@ -320,7 +305,12 @@ class Component extends DCLogic {
     const labels = ['Pup & Pilates', 'Family bundle', 'Women over 40', 'Group class trial'];
     const cur = this.state.promo;
     const go = (i) => this.setState({ promo: (i + labels.length) % labels.length });
+    const strip = (d) => { const el = document.getElementById('studio-strip'); if (el) el.scrollBy({ left: d * 508, behavior: 'smooth' }); };
+    const hv = (k, d) => (this.props[k] ?? d);
+    const heroVars = '--dx:' + hv('heroX', 50) + '%;--dy:' + hv('heroY', 50) + '%;--dz:' + (hv('heroZoom', 100) / 100) + ';--mx:' + hv('heroMobileX', 50) + '%;--my:' + hv('heroMobileY', 50) + '%;--mz:' + (hv('heroMobileZoom', 100) / 100);
     return {
+      heroVars: heroVars,
+      studioPrev: () => strip(-1), studioNext: () => strip(1),
       p1: cur === 0, p2: cur === 1, p3: cur === 2, p4: cur === 3,
       chips: labels.map((label, i) => ({
         label: label,
