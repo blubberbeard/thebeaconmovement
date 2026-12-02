@@ -250,8 +250,9 @@ a{color:inherit}a:hover{opacity:.85}
 .classes .pic .gcs img{position:absolute !important;inset:0 !important;width:100% !important;height:100% !important;aspect-ratio:auto !important;object-fit:cover;opacity:0;animation:gcfade 7.5s linear infinite both}
 .classes .pic .gcs img:first-child{opacity:1}
 @keyframes gcfade{0%{opacity:0}3%{opacity:1}20%{opacity:1}23%{opacity:0}100%{opacity:0}}
-@media (max-width:860px){.classes .pic .gcs{position:relative;aspect-ratio:auto;height:360px}}
-@media (max-width:600px){.classes .pic .gcs{height:220px !important}}
+@media (max-width:860px){.classes .pic .gcs{position:relative;top:auto;aspect-ratio:5/4;height:auto;width:100%;max-width:none}}
+@media (max-width:600px){.classes .pic .gcs{position:relative !important;top:auto !important;width:100% !important;max-width:none !important;height:auto !important;aspect-ratio:5/4 !important}}
+@media (max-width:600px){.classes .pic .gcs img:nth-child(1){object-position:50% 40%}.classes .pic .gcs img:nth-child(2){object-position:50% 18%}}
 @media (prefers-reduced-motion:reduce){.classes .pic .gcs img{animation:none;opacity:0}.classes .pic .gcs img:first-child{opacity:1}}
 </style>
 </helmet>

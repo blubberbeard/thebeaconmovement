@@ -40,7 +40,7 @@ a{color:inherit}a:hover{opacity:.8}
 .mm-sub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 16px;padding:4px 0 18px}
 .mm-sub a{text-decoration:none;font-size:18px;opacity:.8}
 .mm-book{margin-top:auto;background:#FFE867;color:#10316B;text-align:center;text-decoration:none;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:16px;border-radius:999px}
-@media (max-width:860px){.burger{display:flex !important}.hd-book{display:none !important}}
+@media (max-width:860px){.burger{display:flex}#hd-book{display:none !important}}
 </style>
 </helmet>
 <header style="position: relative; z-index: 30; font-family: Figtree, system-ui, sans-serif; color: #10316B; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 14px 32px; border-bottom: 1px solid #10316B; background: #FFFFFF">
@@ -83,7 +83,7 @@ a{color:inherit}a:hover{opacity:.8}
     <a href="/login" style="text-decoration: none; padding-bottom: 2px; border-bottom: 1.5px solid transparent">Members login</a>
   </nav>
   <div style="display: flex; align-items: center; gap: 10px">
-  <a class="hd-book" href="{{bookHref}}" style="background: #10316B; color: #FFFFFF; text-decoration: none; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 18px; border-radius: 999px">Book a class</a>
+  <a class="hd-book" id="hd-book" href="{{bookHref}}" style="background: #10316B; color: #FFFFFF; text-decoration: none; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 12px 18px; border-radius: 999px">Book a class</a>
   <button type="button" class="burger" onClick="{{mOpen}}" aria-label="Open menu" aria-expanded="{{mob}}"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7 H20 M4 12 H20 M4 17 H20" stroke="#10316B" stroke-width="2" stroke-linecap="round"></path></svg></button>
   </div>
 </header>
