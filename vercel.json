@@ -31,6 +31,14 @@
     {
       "source": "/corporate-wellness",
       "destination": "/corporate-wellness.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq.html"
+    },
+    {
+      "source": "/login",
+      "destination": "/login.html"
     }
   ]
 }

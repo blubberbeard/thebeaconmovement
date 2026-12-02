@@ -138,6 +138,21 @@ a{color:inherit}a:hover{opacity:.8}
   .opt-r b{font-size:28px !important}
   .incl li{font-size:16px !important}
 }
+@media (max-width:600px){
+  ol.tiles{height:auto !important;align-content:start !important;align-self:start !important;padding-top:0 !important;padding-bottom:0 !important;gap:0 !important}
+  ol.tiles li{padding:18px 20px !important;gap:14px !important;min-height:0 !important;border-left:0 !important;border-top:1px solid #10316B !important}
+  ol.tiles li:first-child{border-top:0 !important}
+  ol.tiles li[style*="align-items: flex-end"]{align-items:center !important}
+  ol.tiles li span[aria-hidden="true"]{font-size:40px !important}
+  ol.tiles li[style*="flex-direction: column"]{gap:10px !important}
+}
+@media (max-width:600px){
+  a[style*="border-radius: 999px"]:not(.fab):not(.gd-btn):not(.gd-link):not(.jump):not(.chip),a.btn-y,a.btn-o{display:block !important;flex:1 1 100% !important;width:100% !important;max-width:none !important;box-sizing:border-box !important;align-self:stretch !important;text-align:center !important;font-size:11px !important;letter-spacing:0.08em !important;padding:14px 16px !important;margin-left:0 !important;margin-right:0 !important}
+  :is(div,p,span):not([style*="flex-direction: column"]):not(.list):not(.bk-tx):not(.pj-ph):not(.glass):has(> :is(a[style*="border-radius: 999px"]:not(.fab):not(.gd-btn):not(.gd-link):not(.jump):not(.chip),a.btn-y,a.btn-o)){flex-wrap:wrap !important}
+}
+.hero-pan{position:absolute !important;inset:auto !important;right:auto !important;bottom:auto !important;max-width:none !important;width:calc(var(--dz) * 100%) !important;height:calc(var(--dz) * 100%) !important;left:calc((1 - var(--dz)) * var(--dx)) !important;top:calc((1 - var(--dz)) * var(--dy)) !important;object-fit:cover !important;object-position:var(--dx) var(--dy) !important}
+@media (max-width:600px){.hero-pan{width:calc(var(--mz) * 100%) !important;height:calc(var(--mz) * 100%) !important;left:calc((1 - var(--mz)) * var(--mx)) !important;top:calc((1 - var(--mz)) * var(--my)) !important;object-position:var(--mx) var(--my) !important}}
+@media (max-width:600px){html,body{overflow-x:clip}}
 </style>
 </helmet>
 
@@ -147,7 +162,7 @@ a{color:inherit}a:hover{opacity:.8}
 
   <!-- HERO -->
   <section style="position: relative; overflow: hidden; height: 760px; color: #FFFFFF; border-bottom: 1px solid #10316B">
-    <img src="/assets/76b31ce52549187adc83d3868fe8c601.jpg" alt="A coach spotting a student one-on-one on the reformer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 65% 50%">
+    <img class="hero-pan" src="/assets/76b31ce52549187adc83d3868fe8c601.jpg" alt="A coach spotting a student one-on-one on the reformer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 65% 50%; {{heroVars}}">
     <div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 70% 60% at 0% 0%, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 100%), radial-gradient(ellipse 50% 55% at 100% 100%, rgba(0,0,0,.6) 0%, rgba(0,0,0,0) 100%)"></div>
     <div class="hero-in" style="position: relative; height: 100%; box-sizing: border-box; padding: 72px 72px 64px; display: flex; flex-direction: column; justify-content: space-between">
       <div style="display: flex; flex-direction: column; gap: 24px">
@@ -186,7 +201,7 @@ a{color:inherit}a:hover{opacity:.8}
     <div class="xps">
       <a class="xp" href="/rehab"><img src="/assets/fc246499d1c145cb0f76111d1e4468b6.jpg" alt="A coach adjusting a student's position"><span class="xp-tx"><span class="xp-h">Rehab</span><span class="xp-k">Get back into action.</span><span class="xp-b">For injuries, surgery and pain that won't settle.</span><span class="xp-l">Explore Rehab →</span></span></a>
       <a class="xp" href="/prehab"><img src="/assets/5da2cfba264cfa16815fc09232896902.jpg" alt="Reformer springs, close up"><span class="xp-tx"><span class="xp-h">Prehab</span><span class="xp-k">Get stronger for life.</span><span class="xp-b">For strength, balance and control that keep injuries away.</span><span class="xp-l">Explore Prehab →</span></span></a>
-      <a class="xp" href="/performance"><img src="/assets/5844b806f79598f52eef6423f7fb8a9e.jpg" alt="Two students holding an L-sit on gymnastics rings"><span class="xp-tx"><span class="xp-h">Performance</span><span class="xp-k">Get new skills unlocked.</span><span class="xp-b">For handstands, flips, rings and your sport.</span><span class="xp-l">Explore Performance →</span></span></a>
+      <a class="xp" href="/performance"><img src="/assets/14977e8f047a4e942d4f6dfc2db9b24c.jpg" alt="Two students holding an L-sit on gymnastics rings"><span class="xp-tx"><span class="xp-h">Performance</span><span class="xp-k">Get new skills unlocked.</span><span class="xp-b">For handstands, flips, rings and your sport.</span><span class="xp-l">Explore Performance →</span></span></a>
     </div>
   </section>
 
@@ -213,7 +228,7 @@ a{color:inherit}a:hover{opacity:.8}
 
   <!-- FIRST SESSION + AFTER -->
   <section id="first" class="pbw" style="border-bottom: 1px solid #10316B">
-    <img class="bg" src="/assets/76b31ce52549187adc83d3868fe8c601.jpg" alt="">
+    <img class="bg" src="/assets/6752aeae8fbd53fafe5bee6f01502a00.jpg" alt="">
     <div class="shade" aria-hidden="true"></div>
     <div class="in stack" style="display: grid; grid-template-columns: 3fr 2fr; gap: 56px; align-items: center">
     <div style="display: flex; flex-direction: column; gap: 22px">
@@ -273,10 +288,13 @@ a{color:inherit}a:hover{opacity:.8}
   <dc-import name="WhatsAppFab" hint-size="150px,56px"></dc-import>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5000}}'>
+<script type="text/x-dc" data-dc-script data-props='{"heroX": {"editor": "range", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50, "section": "Masthead photo · desktop"}, "heroY": {"editor": "range", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50, "section": "Masthead photo · desktop"}, "heroZoom": {"editor": "range", "min": 100, "max": 250, "step": 5, "unit": "%", "default": 100, "section": "Masthead photo · desktop"}, "$preview": {"width": 1440, "height": 5000}}'>
 class Component extends DCLogic {
   renderVals() {
-    return {};
+    const hv = (k, d) => (this.props[k] ?? d);
+    const heroVars = '--dx:' + hv('heroX', 50) + '%;--dy:' + hv('heroY', 50) + '%;--dz:' + (hv('heroZoom', 100) / 100) + ';--mx:' + hv('heroMobileX', 50) + '%;--my:' + hv('heroMobileY', 50) + '%;--mz:' + (hv('heroMobileZoom', 100) / 100);
+    return {
+      heroVars: heroVars,};
   }
 }
 </script>

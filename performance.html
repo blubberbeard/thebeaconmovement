@@ -102,6 +102,21 @@ details[open] .pm{transform:rotate(45deg)}
   .faq summary{font-family:Figtree,system-ui,sans-serif !important;font-size:16px !important;font-weight:700 !important;line-height:1.4}
   .faq summary .pm{font-size:22px !important}
 }
+@media (max-width:600px){
+  ol.tiles{height:auto !important;align-content:start !important;align-self:start !important;padding-top:0 !important;padding-bottom:0 !important;gap:0 !important}
+  ol.tiles li{padding:18px 20px !important;gap:14px !important;min-height:0 !important;border-left:0 !important;border-top:1px solid #10316B !important}
+  ol.tiles li:first-child{border-top:0 !important}
+  ol.tiles li[style*="align-items: flex-end"]{align-items:center !important}
+  ol.tiles li span[aria-hidden="true"]{font-size:40px !important}
+  ol.tiles li[style*="flex-direction: column"]{gap:10px !important}
+}
+@media (max-width:600px){
+  a[style*="border-radius: 999px"]:not(.fab):not(.gd-btn):not(.gd-link):not(.jump):not(.chip),a.btn-y,a.btn-o{display:block !important;flex:1 1 100% !important;width:100% !important;max-width:none !important;box-sizing:border-box !important;align-self:stretch !important;text-align:center !important;font-size:11px !important;letter-spacing:0.08em !important;padding:14px 16px !important;margin-left:0 !important;margin-right:0 !important}
+  :is(div,p,span):not([style*="flex-direction: column"]):not(.list):not(.bk-tx):not(.pj-ph):not(.glass):has(> :is(a[style*="border-radius: 999px"]:not(.fab):not(.gd-btn):not(.gd-link):not(.jump):not(.chip),a.btn-y,a.btn-o)){flex-wrap:wrap !important}
+}
+.hero-pan{position:absolute !important;inset:auto !important;right:auto !important;bottom:auto !important;max-width:none !important;width:calc(var(--dz) * 100%) !important;height:calc(var(--dz) * 100%) !important;left:calc((1 - var(--dz)) * var(--dx)) !important;top:calc((1 - var(--dz)) * var(--dy)) !important;object-fit:cover !important;object-position:var(--dx) var(--dy) !important}
+@media (max-width:600px){.hero-pan{width:calc(var(--mz) * 100%) !important;height:calc(var(--mz) * 100%) !important;left:calc((1 - var(--mz)) * var(--mx)) !important;top:calc((1 - var(--mz)) * var(--my)) !important;object-position:var(--mx) var(--my) !important}}
+@media (max-width:600px){html,body{overflow-x:clip}}
 </style>
 </helmet>
 
@@ -111,7 +126,7 @@ details[open] .pm{transform:rotate(45deg)}
 
   <!-- HERO -->
   <section style="position: relative; overflow: hidden; height: 760px; color: #FFFFFF; border-bottom: 1px solid #10316B">
-    <img src="/assets/5844b806f79598f52eef6423f7fb8a9e.jpg" alt="Two students holding an L-sit on gymnastics rings, close up" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+    <img class="hero-pan" src="/assets/2946b4d19be2e2a6f5a09fe02ab61746.jpg" alt="Hands gripping wooden gymnastics rings in front of wall bars" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; {{heroVars}}">
     <div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 70% 60% at 0% 0%, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 100%), radial-gradient(ellipse 50% 55% at 100% 100%, rgba(0,0,0,.6) 0%, rgba(0,0,0,0) 100%)"></div>
     <div class="hero-in" style="position: relative; height: 100%; box-sizing: border-box; padding: 72px 72px 64px; display: flex; flex-direction: column; justify-content: space-between">
       <div style="display: flex; flex-direction: column; gap: 24px">
@@ -131,7 +146,7 @@ details[open] .pm{transform:rotate(45deg)}
         <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Welcome to our performance services</span>
         <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 48px; line-height: 1.1; letter-spacing: -0.03em; max-width: 600px">We help you take your physical abilities to the next level.</h2>
       </div>
-      <img src="/assets/fb4c9e16331bb53bbd7325559f79a093.jpg" alt="A student working on the wunda chair" style="display: block; width: 100%; height: 300px; object-fit: cover">
+      <img src="/assets/2ffcd274cfb3459349678ce8ad6543d3.jpg" alt="A class reaching back into a side stretch along the wall" style="display: block; width: 100%; height: 300px; object-fit: cover; object-position: 60% 50%">
     </div>
     <ol class="tiles" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: stretch">
         <li style="display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; min-height: 260px; padding: 32px 36px; background: transparent; color: #10316B;"><span style="font-size: 17px; line-height: 1.5; max-width: 260px">Optimise your athletic performance by building strength, speed, power and agility</span><span aria-hidden="true" style="flex: none; font-family: Sora, sans-serif; font-weight: 600; font-size: 88px; line-height: .8; letter-spacing: -0.04em; color: #10316B">1</span></li>
@@ -150,7 +165,7 @@ details[open] .pm{transform:rotate(45deg)}
     <div class="g2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid #10316B">
 
       <div class="cell" style="display: flex; flex-direction: column; border-right: 1px solid #10316B; border-bottom: 1px solid #10316B">
-        <img src="/assets/06906a30bc09c56ca2761473d9a90e37.jpg" alt="A student extending one leg on the wunda chair" style="display: block; width: 100%; height: 300px; object-fit: cover; border-bottom: 1px solid #10316B">
+        <img src="/assets/64f192dbdd2bcdc55b7d8888267cc094.jpg" alt="A member laughing as he holds himself up on the rings" style="display: block; width: 100%; height: 300px; object-fit: cover; object-position: 50% 34%; border-bottom: 1px solid #10316B">
         <div style="padding: 40px 44px 48px; display: flex; flex-direction: column; gap: 14px">
           <div style="display: flex; align-items: center; gap: 16px"><span style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #FFE867; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 600; font-size: 14px">01</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 40px; line-height: 1.05; letter-spacing: -0.03em">Strength and conditioning</h3></div>
           <p style="margin: 0; font-size: 17px; line-height: 1.6">We fix imbalances and wake up neglected muscles, so your joints take load without wearing down.</p>
@@ -161,7 +176,7 @@ details[open] .pm{transform:rotate(45deg)}
       </div>
 
       <div style="display: flex; flex-direction: column; border-bottom: 1px solid #10316B; background: #F2F7FF">
-        <img src="/assets/f6c8ddcf69cd40e9aa692ea570158cb8.jpg" alt="A coach supporting a student's hips on the reformer" style="display: block; width: 100%; height: 300px; object-fit: cover; border-bottom: 1px solid #10316B">
+        <img src="/assets/ff481f5d4b5ab98dbd5ace9801125b01.jpg" alt="Two members leaning into the wall in a hollow-body hold" style="display: block; width: 100%; height: 300px; object-fit: cover; object-position: 50% 60%; border-bottom: 1px solid #10316B">
         <div style="padding: 40px 44px 48px; display: flex; flex-direction: column; gap: 14px">
           <div style="display: flex; align-items: center; gap: 16px"><span style="flex: none; width: 40px; height: 40px; border-radius: 50%; background: #FFE867; display: flex; align-items: center; justify-content: center; font-family: Sora, sans-serif; font-weight: 600; font-size: 14px">02</span><h3 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 40px; line-height: 1.05; letter-spacing: -0.03em">Handstands and calisthenics</h3></div>
           <p style="margin: 0; font-size: 17px; line-height: 1.6">You learn to bail out before you learn to balance, then build the wrist, shoulder and core strength to hold it.</p>
@@ -234,9 +249,9 @@ details[open] .pm{transform:rotate(45deg)}
       <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 52px; line-height: 1.05; letter-spacing: -0.03em">Questions</h2>
     </div>
     <div style="padding: 40px 48px 56px">
-      <details open="" style="border-bottom: 1px solid #10316B; padding: 24px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 20px; font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">Am I too old to start gymnastics?<span class="pm" aria-hidden="true" style="flex: none; font-size: 28px; line-height: 1; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; max-width: 720px">No. Our coaches have trained adults from 30 to 80, many with no gymnastics background.</p></details>
-      <details style="border-bottom: 1px solid #10316B; padding: 24px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 20px; font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">Do I need experience?<span class="pm" aria-hidden="true" style="flex: none; font-size: 28px; line-height: 1; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; max-width: 720px">No. Our beginner classes start from the floor up. Term packs list a simple entry requirement, such as two pull-ups for Intermediate Rings.</p></details>
-      <details style="border-bottom: 1px solid #10316B; padding: 24px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 20px; font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">Is it safe?<span class="pm" aria-hidden="true" style="flex: none; font-size: 28px; line-height: 1; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; max-width: 720px">Yes. You learn to fall and bail out before you attempt a skill, and every term pack includes Pilates to protect your joints.</p></details>
+      <details open="" style="border-bottom: 1px solid #10316B; padding: 24px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 20px; font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">Am I too old to start gymnastics?<span class="pm" aria-hidden="true" style="flex: none; font-size: 28px; line-height: 1; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; max-width: 720px">Nope, many of our gymnastics students started as adults, and so did our coach Jay. We break every skill into steps you can manage, so you progress at your own pace. One member went “from jumps to cartwheels, push-ups to handstand push-ups, pull-ups to muscle-ups” in under a year.</p></details>
+      <details style="border-bottom: 1px solid #10316B; padding: 24px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 20px; font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">Do I need experience?<span class="pm" aria-hidden="true" style="flex: none; font-size: 28px; line-height: 1; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; max-width: 720px">No. Our beginner classes start from the floor up. Our 5-week term packs list a simple entry requirement, such as two pull-ups for Intermediate Rings.</p></details>
+      <details style="border-bottom: 1px solid #10316B; padding: 24px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 20px; font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">I play a sport. How will this help?<span class="pm" aria-hidden="true" style="flex: none; font-size: 28px; line-height: 1; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; max-width: 720px">We train the strength, power, balance and agility that carry into your sport, and the control that keeps you injury-free. Our members include climbers, runners, basketball and beach volleyball players, and foilers. Bring your goals to a one-to-one session and we'll build a plan around your season.</p></details>
     </div>
   </section>
   <dc-import name="SiteFooter" hint-size="100%,240px"></dc-import>
@@ -244,7 +259,7 @@ details[open] .pm{transform:rotate(45deg)}
   <dc-import name="WhatsAppFab" hint-size="150px,56px"></dc-import>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4500}}'>
+<script type="text/x-dc" data-dc-script data-props='{"heroX": {"editor": "range", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 0, "section": "Masthead photo · desktop"}, "heroY": {"editor": "range", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 0, "section": "Masthead photo · desktop"}, "heroZoom": {"editor": "range", "min": 100, "max": 250, "step": 5, "unit": "%", "default": 120, "section": "Masthead photo · desktop"}, "$preview": {"width": 1440, "height": 4500}}'>
 class Component extends DCLogic {
   componentDidMount() {
     if (window.matchMedia && window.matchMedia('(max-width: 600px)').matches) {
@@ -252,7 +267,10 @@ class Component extends DCLogic {
     }
   }
   renderVals() {
-    return {};
+    const hv = (k, d) => (this.props[k] ?? d);
+    const heroVars = '--dx:' + hv('heroX', 0) + '%;--dy:' + hv('heroY', 0) + '%;--dz:' + (hv('heroZoom', 120) / 100) + ';--mx:' + hv('heroMobileX', 30) + '%;--my:' + hv('heroMobileY', 50) + '%;--mz:' + (hv('heroMobileZoom', 100) / 100);
+    return {
+      heroVars: heroVars,};
   }
 }
 </script>

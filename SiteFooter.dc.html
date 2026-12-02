@@ -13,27 +13,42 @@
 <style>
 body{margin:0}
 a{color:inherit}a:hover{opacity:.8}
-@media (max-width:860px){.g4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
-@media (max-width:600px){.g4{gap:20px 16px !important;padding:28px 20px !important}.g4>img{grid-column:1/-1;width:52px !important;height:52px !important}}
+@media (max-width:860px){.g4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.g4>.fu{grid-column:1/-1;order:-2}.g4 .fu-in{grid-column:1/-1;order:-1;padding-left:0 !important;border-left:0 !important}}
+@media (max-width:600px){.g4{gap:20px 16px !important;padding:28px 20px !important}.g4>.fu{grid-column:1/-1;order:-2;padding-right:0 !important;gap:16px !important}.g4 .fu-in{grid-column:1/-1;order:-1;padding-left:0 !important;border-left:0 !important}.g4>.fu>img{width:52px !important;height:52px !important}.fu-in{gap:8px !important;padding-bottom:20px;border-bottom:1px solid #DCE7FB}.fu-in>span:nth-child(2){font-size:16px !important}.fu-in>span:nth-child(3){font-size:14px !important;gap:4px !important}}
 </style>
 </helmet>
 <footer style="font-family: Figtree, system-ui, sans-serif; color: #10316B; background: #FFFFFF">
-  <div class="g4 keep-grid" style="display: grid; grid-template-columns: 1fr repeat(4, minmax(0, 1fr)); gap: 32px; padding: 48px 32px; font-size: 14px">
-    <img src="/assets/b1631abb896ba553b23785261a8856d5.jpg" alt="The Beacon Movement lighthouse mark" style="width: 86px; height: 86px; border-radius: 50%; object-fit: cover">
+  <div class="g4 keep-grid" style="display: grid; grid-template-columns: {{cols}}; gap: 32px; padding: 48px 32px; font-size: 14px">
+    <div class="fu" style="display: flex; flex-direction: column; gap: 22px; padding-right: {{fuPad}}">
+      <img src="/assets/b1631abb896ba553b23785261a8856d5.jpg" alt="The Beacon Movement lighthouse mark" style="width: 86px; height: 86px; border-radius: 50%; object-fit: cover">
+    </div>
     <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px">About us</span><a href="/about#philosophy" style="text-decoration: none">Philosophy</a><a href="/about#coaches" style="text-decoration: none">Coaches</a><a href="/about#stories" style="text-decoration: none">Stories</a></div>
     <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px">Expertise</span><a href="/rehab" style="text-decoration: none">Rehab</a><a href="/prehab" style="text-decoration: none">Prehab</a><a href="/performance" style="text-decoration: none">Performance</a></div>
     <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px">Membership</span><a href="/group-classes" style="text-decoration: none">Group classes</a><a href="/term-pack" style="text-decoration: none">Term pack</a><a href="/personal-training" style="text-decoration: none">Personal training</a><a href="/corporate-wellness" style="text-decoration: none">Corporate wellness</a></div>
-    <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px">Connect</span><a href="#login" style="text-decoration: none">Members login</a><a href="#" style="text-decoration: none">FAQ</a><a href="https://www.instagram.com/thebeaconmovement/" style="text-decoration: none">Instagram</a><a href="https://wa.me/6580602612" style="text-decoration: none">WhatsApp</a></div>
+    <div style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 6px">Connect</span><a href="/login" style="text-decoration: none">Members login</a><a href="/faq" style="text-decoration: none">FAQ</a><a href="https://www.instagram.com/thebeaconmovement/" style="text-decoration: none">Instagram</a><a href="https://wa.me/6580602612" style="text-decoration: none">WhatsApp</a></div>
+      <sc-if value="{{find}}" hint-placeholder-val="{{false}}">
+        <div class="fu-in" style="display: flex; flex-direction: column; gap: 12px; padding-left: 32px; border-left: 1px solid #DCE7FB">
+          <span style="font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase">Find us</span>
+          <span style="font-family: Sora, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.25">11 Yan Kit Road, Level 3<br>Singapore 088263</span>
+          <span style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 1.45"><span>5-minute walk from Tanjong Pagar MRT</span><span>Parking in front of the studio, at 20 Yan Kit Road, or at Pinnacle@Duxton</span><span>Showers available · 7am - 9pm</span></span>
+          <dc-import name="Directions" hint-size="320px,44px"></dc-import>
+        </div>
+      </sc-if>
   </div>
   <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding: 18px 32px; border-top: 1px solid #10316B; font-size: 13px">
     <span>© 2026 The Beacon Movement</span>
   </div>
 </footer>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":240}}'>
+<script type="text/x-dc" data-dc-script data-props='{"showFind":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":240}}'>
 class Component extends DCLogic {
   renderVals() {
-    return {};
+    const find = this.props.showFind === true || this.props.showFind === 'true';
+    return {
+      find: find,
+      cols: find ? 'minmax(0, 0.7fr) repeat(4, minmax(0, 1fr)) minmax(0, 1.8fr)' : '1fr repeat(4, minmax(0, 1fr))',
+      fuPad: '0'
+    };
   }
 }
 </script>

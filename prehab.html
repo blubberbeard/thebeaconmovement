@@ -102,6 +102,21 @@ details[open] .pm{transform:rotate(45deg)}
   .faq summary{font-family:Figtree,system-ui,sans-serif !important;font-size:16px !important;font-weight:700 !important;line-height:1.4}
   .faq summary .pm{font-size:22px !important}
 }
+@media (max-width:600px){
+  ol.tiles{height:auto !important;align-content:start !important;align-self:start !important;padding-top:0 !important;padding-bottom:0 !important;gap:0 !important}
+  ol.tiles li{padding:18px 20px !important;gap:14px !important;min-height:0 !important;border-left:0 !important;border-top:1px solid #10316B !important}
+  ol.tiles li:first-child{border-top:0 !important}
+  ol.tiles li[style*="align-items: flex-end"]{align-items:center !important}
+  ol.tiles li span[aria-hidden="true"]{font-size:40px !important}
+  ol.tiles li[style*="flex-direction: column"]{gap:10px !important}
+}
+@media (max-width:600px){
+  a[style*="border-radius: 999px"]:not(.fab):not(.gd-btn):not(.gd-link):not(.jump):not(.chip),a.btn-y,a.btn-o{display:block !important;flex:1 1 100% !important;width:100% !important;max-width:none !important;box-sizing:border-box !important;align-self:stretch !important;text-align:center !important;font-size:11px !important;letter-spacing:0.08em !important;padding:14px 16px !important;margin-left:0 !important;margin-right:0 !important}
+  :is(div,p,span):not([style*="flex-direction: column"]):not(.list):not(.bk-tx):not(.pj-ph):not(.glass):has(> :is(a[style*="border-radius: 999px"]:not(.fab):not(.gd-btn):not(.gd-link):not(.jump):not(.chip),a.btn-y,a.btn-o)){flex-wrap:wrap !important}
+}
+.hero-pan{position:absolute !important;inset:auto !important;right:auto !important;bottom:auto !important;max-width:none !important;width:calc(var(--dz) * 100%) !important;height:calc(var(--dz) * 100%) !important;left:calc((1 - var(--dz)) * var(--dx)) !important;top:calc((1 - var(--dz)) * var(--dy)) !important;object-fit:cover !important;object-position:var(--dx) var(--dy) !important}
+@media (max-width:600px){.hero-pan{width:calc(var(--mz) * 100%) !important;height:calc(var(--mz) * 100%) !important;left:calc((1 - var(--mz)) * var(--mx)) !important;top:calc((1 - var(--mz)) * var(--my)) !important;object-position:var(--mx) var(--my) !important}}
+@media (max-width:600px){html,body{overflow-x:clip}}
 </style>
 </helmet>
 
@@ -111,7 +126,7 @@ details[open] .pm{transform:rotate(45deg)}
 
   <!-- HERO -->
   <section style="position: relative; overflow: hidden; height: 760px; color: #FFFFFF; border-bottom: 1px solid #10316B">
-    <img src="/assets/5da2cfba264cfa16815fc09232896902.jpg" alt="Reformer springs, close up" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">
+    <img class="hero-pan" src="/assets/55bc73e1c5a36e7c21d8b52cc07b6884.jpg" alt="Reformer springs, close up" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; {{heroVars}}">
     <div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 70% 60% at 0% 0%, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 100%), radial-gradient(ellipse 50% 55% at 100% 100%, rgba(0,0,0,.6) 0%, rgba(0,0,0,0) 100%)"></div>
     <div class="hero-in" style="position: relative; height: 100%; box-sizing: border-box; padding: 72px 72px 64px; display: flex; flex-direction: column; justify-content: space-between">
       <div style="display: flex; flex-direction: column; gap: 24px">
@@ -222,9 +237,9 @@ details[open] .pm{transform:rotate(45deg)}
       <h2 style="margin: 0; font-family: Sora, sans-serif; font-weight: 600; font-size: 52px; line-height: 1.05; letter-spacing: -0.03em">Questions</h2>
     </div>
     <div style="padding: 40px 48px 56px">
-      <details open="" style="border-bottom: 1px solid #10316B; padding: 24px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 20px; font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">I'm not injured. Is Prehab for me?<span class="pm" aria-hidden="true" style="flex: none; font-size: 28px; line-height: 1; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; max-width: 720px">Yes. Prehab is for anyone who wants to stay strong, mobile and pain-free, especially as the body changes with age.</p></details>
-      <details style="border-bottom: 1px solid #10316B; padding: 24px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 20px; font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">Can I train with osteoporosis or scoliosis?<span class="pm" aria-hidden="true" style="flex: none; font-size: 28px; line-height: 1; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; max-width: 720px">Yes. We adapt every exercise to your condition and add load gradually. Many of our students train with both.</p></details>
-      <details style="border-bottom: 1px solid #10316B; padding: 24px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 20px; font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">Group, term or private?<span class="pm" aria-hidden="true" style="flex: none; font-size: 28px; line-height: 1; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; max-width: 720px">Term packs suit a specific goal, with a maximum of 6. Private training gives you the most personal attention and the fastest results.</p></details>
+      <details open="" style="border-bottom: 1px solid #10316B; padding: 24px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 20px; font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">I'm not injured. Why would I need prehab?<span class="pm" aria-hidden="true" style="flex: none; font-size: 28px; line-height: 1; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; max-width: 720px">Prehab is how you stay that way. We strengthen the muscles that protect your joints and spine, and work on your mobility and balance, so you can keep doing what you love without pain. It suits desk workers with stiff backs and necks as much as weekend runners.</p></details>
+      <details style="border-bottom: 1px solid #10316B; padding: 24px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 20px; font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">Can you help with scoliosis, bone density or hypermobility?<span class="pm" aria-hidden="true" style="flex: none; font-size: 28px; line-height: 1; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; max-width: 720px">Yes, these are areas we work with often. Our Scoliosis term pack builds strength and mobility in a small group, and our coach Jasmine has scoliosis herself, so she knows what it's like and what can be achieved. For bone density, strength and impact training make all the difference.</p></details>
+      <details style="border-bottom: 1px solid #10316B; padding: 24px 0"><summary style="display: flex; justify-content: space-between; align-items: center; gap: 20px; font-family: Sora, sans-serif; font-weight: 600; font-size: 22px">I'm over 40. Is it too late to start?<span class="pm" aria-hidden="true" style="flex: none; font-size: 28px; line-height: 1; transition: transform .2s">+</span></summary><p style="margin: 14px 0 0; font-size: 17px; line-height: 1.6; max-width: 720px">Not at all. As your body changes, strength training matters more, not less. We run private training designed for women over 40, and some of our members in their 60s are jumping, running and even trying gymnastics for the first time.</p></details>
     </div>
   </section>
   <dc-import name="SiteFooter" hint-size="100%,240px"></dc-import>
@@ -232,7 +247,7 @@ details[open] .pm{transform:rotate(45deg)}
   <dc-import name="WhatsAppFab" hint-size="150px,56px"></dc-import>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4400}}'>
+<script type="text/x-dc" data-dc-script data-props='{"heroX": {"editor": "range", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50, "section": "Masthead photo · desktop"}, "heroY": {"editor": "range", "min": 0, "max": 100, "step": 1, "unit": "%", "default": 50, "section": "Masthead photo · desktop"}, "heroZoom": {"editor": "range", "min": 100, "max": 250, "step": 5, "unit": "%", "default": 100, "section": "Masthead photo · desktop"}, "$preview": {"width": 1440, "height": 4400}}'>
 class Component extends DCLogic {
   componentDidMount() {
     if (window.matchMedia && window.matchMedia('(max-width: 600px)').matches) {
@@ -240,7 +255,10 @@ class Component extends DCLogic {
     }
   }
   renderVals() {
-    return {};
+    const hv = (k, d) => (this.props[k] ?? d);
+    const heroVars = '--dx:' + hv('heroX', 50) + '%;--dy:' + hv('heroY', 50) + '%;--dz:' + (hv('heroZoom', 100) / 100) + ';--mx:' + hv('heroMobileX', 50) + '%;--my:' + hv('heroMobileY', 50) + '%;--mz:' + (hv('heroMobileZoom', 100) / 100);
+    return {
+      heroVars: heroVars,};
   }
 }
 </script>
